@@ -1,0 +1,41 @@
+{{ define "main" -}}
+<div class="areas-row">
+<div class="areas-side">
+<header><h1>{{ .Title }}</h1></header>
+{{ .Content }}
+{{- with (index hugo.Data site.Language.Lang).overview }}
+<figure>
+{{ .topic_trends | safeHTML }}
+<figcaption>{{ if gt (len (index hugo.Data site.Language.Lang).meta.areas) 1 }}Attack papers per year in each area. Choose one area with the buttons at the top to see its topics as lines.{{ else }}Attack papers per year in each topic, counting a paper in every topic it belongs to (main topic or tag). Colour and line style together identify a topic; hover a line, its label or a table row to pick it out.{{ end }}{{ partial "gap-note.html" . }}</figcaption>
+</figure>
+{{- end }}
+</div>
+<div class="scroll">
+<table class="areas-table">
+	<thead>
+	<tr>
+		{{ if gt (len (index hugo.Data site.Language.Lang).meta.areas) 1 }}<th class="l">Area</th>{{ end }}<th class="l">Topic</th>
+		<th class="l" data-nosort>What it covers</th>
+		<th class="l" data-nosort>Leading groups</th>
+		<th class="good" title="attack papers in this topic, as their main topic or as a secondary tag">Papers</th>
+	</tr>
+	</thead>
+	<tbody>
+	{{- $multi := gt (len (index hugo.Data site.Language.Lang).meta.areas) 1 }}
+	{{- $ts := (index hugo.Data site.Language.Lang).topics }}
+	{{- range $ar := (index hugo.Data site.Language.Lang).meta.areas }}
+	{{- range sort (where $ts "area" $ar.key) "total" "desc" }}
+	<tr data-area="{{ if $multi }}{{ .area }}{{ else }}{{ .key }}{{ end }}">
+		{{ if $multi }}<td class="l">{{ .area_name }}</td>{{ end }}
+		<td class="l"><a href="{{ printf "topics/%s/" .key | relLangURL }}">{{ .name }}</a></td>
+		<td class="l wrap-cell">{{ .description }}</td>
+		<td class="l wrap-cell">{{ partial "leaders.html" (dict "rows" .groups "section" "groups") }}</td>
+		<td class="total good">{{ .total }}</td>
+	</tr>
+	{{- end }}
+	{{- end }}
+	</tbody>
+</table>
+</div>
+</div>
+{{- end }}

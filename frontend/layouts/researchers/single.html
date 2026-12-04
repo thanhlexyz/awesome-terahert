@@ -1,0 +1,33 @@
+{{ define "main" -}}
+{{- $r := index (where (index hugo.Data site.Language.Lang).researchers "slug" .Params.key) 0 }}
+{{- with $r.photo }}<figure class="picture portrait"><img src="{{ . | relURL }}" alt="{{ $r.name }}"></figure>{{ end }}
+<p>{{ partial "swatch.html" $r }} <a href="{{ printf "groups/%s/" $r.group | relLangURL }}">{{ $r.group_name }}</a>{{ with cond site.Params.local $r.institution_local $r.institution }} &middot; {{ partial "flag.html" (cond site.Params.local $r.country_local $r.country) }} {{ . }}{{ end }}{{ with cond site.Params.local $r.institution_local_via $r.institution_via }}* <span class="note">(no affiliation on record: institution of {{ . }}, their likely supervisor)</span>{{ end }}{{ if site.Params.local }}{{ with $r.role }} <span class="note">({{ . }})</span>{{ end }}{{ end }}</p>
+<p class="links">{{ with $r.homepage }}<a href="{{ . }}">Homepage</a> &middot; {{ end }}{{ range $k, $d := $r.dblp }}{{ if $k }} &middot; {{ end }}<a href="{{ $d }}">dblp</a>{{ end }}{{ with $r.scholar }} &middot; <a href="https://scholar.google.com/citations?user={{ . }}">Google Scholar</a>{{ end }}{{ with $r.openreview }} &middot; <a href="https://openreview.net/profile?id={{ . }}">OpenReview</a>{{ end }}{{ with $r.orcid }} &middot; <a href="https://orcid.org/{{ . }}">ORCID</a>{{ end }}</p>
+<p>{{ $r.name }} has {{ $r.papers }} attack paper{{ if ne (int $r.papers) 1 }}s{{ end }} across the {{ len (index hugo.Data site.Language.Lang).meta.venues }} tracked conferences since {{ (index hugo.Data site.Language.Lang).meta.first_year }}, with an adjusted score of {{ printf "%.2f" $r.score }} and {{ $r.citations }} citations{{ if or $r.first_author $r.last_author }} ({{ $r.first_author }} as first author, {{ $r.last_author }} as last author){{ end }}.</p>
+{{ partial "award-line.html" (dict "x" $r "who" "researchers" "href" "researchers/#award-researchers") }}
+{{- if and site.Params.local $r.to_confirm }}<p class="flags">To confirm: {{ $r.to_confirm }}</p>{{ end }}
+<div class="scroll">
+<table>
+	<thead>
+	<tr>{{ range (index hugo.Data site.Language.Lang).meta.fields }}<th colspan="{{ len .venues }}" title="{{ .full_name }}">{{ .name }}</th>{{ end }}<th rowspan="2">Total</th></tr>
+	<tr>{{ range (index hugo.Data site.Language.Lang).meta.fields }}{{ range .names }}<th>{{ . }}</th>{{ end }}{{ end }}</tr>
+	</thead>
+	<tbody>
+	<tr>{{ range (index hugo.Data site.Language.Lang).meta.fields }}{{ range .venues }}{{ partial "num.html" (index $r.venues . | default 0) }}{{ end }}{{ end }}<td class="total">{{ $r.papers }}</td></tr>
+	</tbody>
+</table>
+</div>
+<h2>Topics</h2>
+<ul class="area-counts">
+{{- $multi := gt (len (index hugo.Data site.Language.Lang).meta.areas) 1 }}
+{{- range (index hugo.Data site.Language.Lang).meta.topics }}{{ $n := index $r.topics .key }}{{ if $n }}
+	<li><a href="{{ printf "topics/%s/" .key | relLangURL }}">{{ if $multi }}{{ (index (where (index hugo.Data site.Language.Lang).meta.areas "key" .area) 0).name }}: {{ end }}{{ .name }}</a>: {{ $n }}</li>
+{{- end }}{{ end }}
+</ul>
+{{- with $r.coauthors }}
+<h2>Listed co-authors</h2>
+<p>{{ range $k, $c := . }}{{ if $k }}, {{ end }}{{ partial "person.html" $c }} ({{ $c.papers }}){{ end }}</p>
+{{- end }}
+<h2>Papers</h2>
+{{ partial "paper-list.html" (dict "papers" $r.paper_list "self" $r.slug "tools" true) }}
+{{- end }}

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+backend/data/raw/
+backend/work/*
+!backend/work/papers.jsonl.gz
+!backend/work/coverage.json
+frontend/public/
+frontend/resources/
+frontend/.hugo_build.lock
+backend/data/pdf/
+frontend/data/
+frontend/generated/

@@ -1,0 +1,5 @@
+{{- $sel := slice }}{{ range (index hugo.Data site.Language.Lang).meta.areas }}{{ $sel = $sel | append .key }}{{ end }}
+{{- $show := false }}{{ range split (.Get 0) " " }}{{ if in $sel . }}{{ $show = true }}{{ end }}{{ end }}
+{{- if eq (.Get 1) "multi" }}{{ $show = and $show (gt (len $sel) 1) }}{{ end }}
+{{- if eq (.Get 1) "single" }}{{ $show = and $show (eq (len $sel) 1) }}{{ end }}
+{{- if $show }}{{ .Inner }}{{ end -}}

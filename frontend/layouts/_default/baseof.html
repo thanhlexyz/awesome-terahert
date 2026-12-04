@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>{{ partial "page-title.html" . }}</title>
+	<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+	<link rel="stylesheet" type="text/css" href="{{ "style.css" | relURL }}?v={{ readFile "static/style.css" | md5 | truncate 10 "" }}">
+	{{- $desc := partial "description.html" . }}
+	<meta name="description" content="{{ $desc }}">
+	<link rel="canonical" href="{{ .Permalink }}">
+	<meta property="og:site_name" content="{{ site.Title }}">
+	<meta property="og:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }}{{ end }}">
+	<meta property="og:description" content="{{ $desc }}">
+	<meta property="og:url" content="{{ .Permalink }}">
+	<meta property="og:type" content="{{ if eq .Section "researchers" }}profile{{ else }}website{{ end }}">
+	<meta name="twitter:card" content="summary">
+	<meta name="robots" content="{{ if site.Params.local }}noindex, nofollow{{ else }}index, follow{{ end }}">
+</head>
+<body>
+<nav>
+	<span class="lang">{{ partial "area-chips.html" . }}<button class="theme" type="button" title="Switch light and dark mode" aria-label="Switch light and dark mode">🌙</button></span>
+	<a class="site" href="{{ "" | relLangURL }}"><img class="site-logo" src="{{ "favicon.svg" | relURL }}" alt="" width="22" height="22">{{ site.Title }}</a>
+	<span class="links">
+	{{- range site.Menus.main }}
+	{{- if not (in (site.Params.hidden | default slice) .Identifier) }}
+	{{- $current := cond (eq .Identifier "groups") (or $.IsHome (eq $.Section "groups")) (hasPrefix $.RelPermalink .URL) }}
+	<a href="{{ .URL }}"{{ if $current }} class="current"{{ end }}>{{ .Name }}</a>
+	{{- end }}
+	{{- end }}
+	{{- range sort (where site.Pages "Params.local_tab" true) "Weight" }}
+	<a href="{{ .RelPermalink }}"{{ if eq $.RelPermalink .RelPermalink }} class="current"{{ end }}>{{ .Title }}</a>
+	{{- end }}
+	</span>
+</nav>
+<main{{ if eq .Layout "graph" }} class="wide"{{ else if and (eq .Section "topics") .IsSection }} class="wider"{{ end }}>
+{{- if not (and (eq .Section "topics") .IsSection) }}
+<header><h1>{{ block "title" . }}{{ .Title }}{{ end }}</h1></header>
+{{- end }}
+<article>
+{{ block "main" . }}
+{{ .Content }}
+{{ end }}
+</article>
+</main>
+<footer>
+	{{ with (index hugo.Data site.Language.Lang).meta }}Data from <a href="https://openalex.org">OpenAlex</a> (CC0), {{ .first_year }}&ndash;{{ .last_year }}, built {{ .generated_date }}.{{ end }}
+	<a href="{{ "about/" | relLangURL }}">Sources and rules</a> &middot; <a href="https://github.com/{{ site.Params.repository }}">Code and data</a>
+</footer>
+<script src="{{ "site.js" | relURL }}?v={{ readFile "static/site.js" | md5 | truncate 10 "" }}" defer></script>
+{{- with site.Params.goatcounter }}{{ if not site.Params.local }}
+<script data-goatcounter="https://{{ . }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+{{- end }}{{ end }}
+</body>
+</html>

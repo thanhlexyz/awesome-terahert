@@ -1,0 +1,4 @@
+{{- $f := .f }}
+{{- range .fl }}
+{{ partial "num.html" (index $f .key) }}
+{{- end }}

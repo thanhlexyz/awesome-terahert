@@ -1,0 +1,21 @@
+{{ define "title" -}}
+{{ site.Params.title }} groups, {{ (index hugo.Data site.Language.Lang).meta.first_year }}&ndash;{{ (index hugo.Data site.Language.Lang).meta.last_year }}
+{{- end }}
+{{ define "main" -}}
+{{ .Content }}
+{{ partial "groups-table.html" . }}
+{{ $aw := slice }}{{ range (index hugo.Data site.Language.Lang).groups }}{{ if and (gt (len .members) 1) (gt .awards 0) }}{{ $aw = $aw | append . }}{{ end }}{{ end }}
+{{ partial "award-table.html" (dict "rows" (sort $aw "award_rank") "id" "award-groups" "groups" true) }}
+{{- with (index hugo.Data site.Language.Lang).overview }}
+<div class="fig-row">
+<figure>
+{{ .years | safeHTML }}
+<figcaption>Papers per year across all {{ len (index hugo.Data site.Language.Lang).meta.venues }} tracked IEEE venues, broken down by category (includes all authors, not just listed researchers).</figcaption>
+</figure>
+<figure>
+{{ .topics | safeHTML }}
+<figcaption>All tracked papers by {{ if gt (len (index hugo.Data site.Language.Lang).meta.areas) 1 }}area{{ else }}primary topic{{ end }}, largest first (clockwise from the top).</figcaption>
+</figure>
+</div>
+{{- end }}
+{{- end }}

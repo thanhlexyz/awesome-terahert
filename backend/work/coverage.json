@@ -1,0 +1,751 @@
+{
+ "commag": {
+  "2019": {
+   "papers": 1,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2020": {
+   "papers": 8,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2021": {
+   "papers": 3,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2022": {
+   "papers": 8,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2024": {
+   "papers": 9,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2025": {
+   "papers": 1,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  }
+ },
+ "eucap": {
+  "2019": {
+   "papers": 9,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2020": {
+   "papers": 20,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2021": {
+   "papers": 25,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2022": {
+   "papers": 21,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2023": {
+   "papers": 33,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2024": {
+   "papers": 58,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2025": {
+   "papers": 60,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2026": {
+   "papers": 50,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  }
+ },
+ "globecom": {
+  "2019": {
+   "papers": 8,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2020": {
+   "papers": 8,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2021": {
+   "papers": 12,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2022": {
+   "papers": 12,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2023": {
+   "papers": 31,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2024": {
+   "papers": 17,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2025": {
+   "papers": 16,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  }
+ },
+ "icc": {
+  "2019": {
+   "papers": 6,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2020": {
+   "papers": 12,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2021": {
+   "papers": 11,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2022": {
+   "papers": 24,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2023": {
+   "papers": 21,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2024": {
+   "papers": 15,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2025": {
+   "papers": 7,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2026": {
+   "papers": 12,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  }
+ },
+ "irmmw": {
+  "2019": {
+   "papers": 50,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2020": {
+   "papers": 36,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2021": {
+   "papers": 41,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2022": {
+   "papers": 50,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2023": {
+   "papers": 44,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2024": {
+   "papers": 43,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2025": {
+   "papers": 63,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  }
+ },
+ "jsac": {
+  "2019": {
+   "papers": 1,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2020": {
+   "papers": 6,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2021": {
+   "papers": 23,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2022": {
+   "papers": 3,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2023": {
+   "papers": 3,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2024": {
+   "papers": 8,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2025": {
+   "papers": 6,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2026": {
+   "papers": 4,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  }
+ },
+ "pimrc": {
+  "2019": {
+   "papers": 4,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2020": {
+   "papers": 5,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2021": {
+   "papers": 9,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2022": {
+   "papers": 10,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2023": {
+   "papers": 12,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2024": {
+   "papers": 12,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2025": {
+   "papers": 9,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2026": {
+   "papers": 8,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  }
+ },
+ "tap": {
+  "2019": {
+   "papers": 15,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2020": {
+   "papers": 7,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2021": {
+   "papers": 7,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2022": {
+   "papers": 14,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2023": {
+   "papers": 18,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2024": {
+   "papers": 22,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2025": {
+   "papers": 18,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2026": {
+   "papers": 18,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  }
+ },
+ "tcom": {
+  "2020": {
+   "papers": 2,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2021": {
+   "papers": 9,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2022": {
+   "papers": 9,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2023": {
+   "papers": 12,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2024": {
+   "papers": 16,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2025": {
+   "papers": 16,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2026": {
+   "papers": 17,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  }
+ },
+ "tmtt": {
+  "2019": {
+   "papers": 9,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2020": {
+   "papers": 9,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2021": {
+   "papers": 16,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2022": {
+   "papers": 18,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2023": {
+   "papers": 37,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2024": {
+   "papers": 36,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2025": {
+   "papers": 45,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2026": {
+   "papers": 45,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  }
+ },
+ "ttst": {
+  "2019": {
+   "papers": 58,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2020": {
+   "papers": 63,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2021": {
+   "papers": 49,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2022": {
+   "papers": 48,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2023": {
+   "papers": 56,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2024": {
+   "papers": 78,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2025": {
+   "papers": 89,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2026": {
+   "papers": 118,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  }
+ },
+ "twc": {
+  "2019": {
+   "papers": 2,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2020": {
+   "papers": 3,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2021": {
+   "papers": 10,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2022": {
+   "papers": 14,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2023": {
+   "papers": 22,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2024": {
+   "papers": 25,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2025": {
+   "papers": 27,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2026": {
+   "papers": 22,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  }
+ },
+ "vtc": {
+  "2020": {
+   "papers": 3,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2021": {
+   "papers": 6,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2022": {
+   "papers": 17,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2023": {
+   "papers": 16,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2024": {
+   "papers": 27,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2025": {
+   "papers": 17,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2026": {
+   "papers": 18,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  }
+ },
+ "wpmc": {
+  "2019": {
+   "papers": 1,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2021": {
+   "papers": 4,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2022": {
+   "papers": 4,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2024": {
+   "papers": 4,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2025": {
+   "papers": 6,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  }
+ }
+}

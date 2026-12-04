@@ -1,0 +1,18 @@
+{{- $d := index hugo.Data site.Language.Lang }}
+{{- $sel := slice }}{{ range $d.meta.areas }}{{ $sel = $sel | append .key }}{{ end }}
+<span class="area-view" role="group" aria-label="Areas shown"><span class="group-label">Areas:</span>
+{{- range $d.meta.all_areas }}
+{{- $on := in $sel .key }}{{ $k := .key }}
+{{- $next := slice }}{{ range $d.meta.all_areas }}{{ if ne (in $sel .key) (eq .key $k) }}{{ $next = $next | append .key }}{{ end }}{{ end }}
+{{- $want := delimit $next "," }}
+{{- $tv := "" }}
+{{- if $next }}{{ range hugo.Sites }}{{ $ks := slice }}{{ range (index hugo.Data .Language.Lang).meta.areas }}{{ $ks = $ks | append .key }}{{ end }}{{ if eq (delimit $ks ",") $want }}{{ $tv = .Language.Lang }}{{ end }}{{ end }}{{ end }}
+{{- $target := "" }}
+{{- if $tv }}
+{{- range $.AllTranslations }}{{ if eq .Lang $tv }}{{ $target = .RelPermalink }}{{ end }}{{ end }}
+{{- if not $target }}{{ range hugo.Sites }}{{ if eq .Language.Lang $tv }}{{ with .GetPage $.Section }}{{ $target = .RelPermalink }}{{ end }}{{ if not $target }}{{ $target = .Home.RelPermalink }}{{ end }}{{ end }}{{ end }}{{ end }}
+{{- end }}
+{{- if $target }}<a class="chip" href="{{ $target }}" aria-pressed="{{ $on }}" title="{{ if $on }}Hide{{ else }}Show{{ end }} {{ .name }} attacks">{{ .name }}</a>
+{{- else }}<span class="chip" aria-pressed="{{ $on }}" aria-disabled="true" title="At least one area stays on">{{ .name }}</span>{{ end }}
+{{- end }}
+</span>

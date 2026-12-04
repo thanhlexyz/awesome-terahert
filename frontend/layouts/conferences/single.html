@@ -1,0 +1,19 @@
+{{ define "main" -}}
+{{- $v := index (where (index hugo.Data site.Language.Lang).venues "key" .Params.key) 0 }}
+<p>{{ $v.full_name }} ({{ $v.field_name }}). Since {{ (index hugo.Data site.Language.Lang).meta.first_year }}, {{ $v.papers }} out of {{ $v.all_papers }} main-track papers in dblp ({{ printf "%.1f" $v.share }}%) are about {{ site.Params.what }}.</p>
+<div class="scroll">
+<table>
+	<thead><tr><th class="l"></th>{{ range (index hugo.Data site.Language.Lang).meta.years }}<th>{{ . }}</th>{{ end }}</tr></thead>
+	<tbody>
+	<tr><td class="l">Attack papers</td>{{ range (index hugo.Data site.Language.Lang).meta.years }}{{ if in $v.not_held . }}<td class="na"></td>{{ else if in $v.missing . }}<td class="na">&ndash;</td>{{ else }}{{ partial "num.html" (index $v.years (string .)) }}{{ end }}{{ end }}</tr>
+	<tr><td class="l">All papers</td>{{ range (index hugo.Data site.Language.Lang).meta.years }}{{ if in $v.not_held . }}<td class="na"></td>{{ else if in $v.missing . }}<td class="na">&ndash;</td>{{ else }}{{ partial "num.html" (index $v.all_years (string .)) }}{{ end }}{{ end }}</tr>
+	</tbody>
+</table>
+</div>
+{{- with $v.researchers }}
+<h2>Leading researchers</h2>
+<ol>{{ range . }}<li>{{ partial "person.html" . }}: {{ .papers }}</li>{{ end }}</ol>
+{{- end }}
+<h2>Papers</h2>
+{{ partial "paper-list.html" (dict "papers" $v.paper_list) }}
+{{- end }}

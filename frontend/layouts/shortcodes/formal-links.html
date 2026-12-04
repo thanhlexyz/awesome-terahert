@@ -1,0 +1,2 @@
+{{- $as := (index hugo.Data site.Language.Lang).meta.areas }}{{ $n := len $as -}}
+{{- range $i, $a := $as }}{{ if gt $i 0 }}{{ if eq $i (sub $n 1) }} and {{ else }}, {{ end }}{{ end }}<a href="{{ printf "topics/%s/" $a.formal | relLangURL }}">{{ $a.name }} theory &amp; modeling</a>{{ end }} page{{ if gt $n 1 }}s{{ end -}}

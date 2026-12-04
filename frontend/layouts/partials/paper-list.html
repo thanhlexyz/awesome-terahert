@@ -1,0 +1,17 @@
+{{- $self := .self }}
+{{- if .tools }}
+{{- $aw := where .papers "pres" "ne" "" }}
+<p class="table-tools">{{ if gt (len $aw) 0 }}<span class="graph-view aw-view" role="group" aria-label="Papers shown" data-for="paper-ul"><button type="button" data-a="0" aria-pressed="true">All papers ({{ len .papers }})</button><button type="button" data-a="1" aria-pressed="false" title="Best paper award recipients">Best paper 🏆 ({{ len $aw }})</button></span>{{ end }}<span class="graph-view sort-view" role="group" aria-label="Order" data-for="paper-ul"><button type="button" data-s="d" aria-pressed="true">Newest</button><button type="button" data-s="c" aria-pressed="false">Most cited</button></span></p>
+{{- end }}
+<ul class="papers"{{ if .tools }} id="paper-ul"{{ end }}>
+	{{- range .papers }}
+	<li id="{{ .id }}"{{ if .pres }} data-aw{{ end }} data-c="{{ if ne .citations nil }}{{ .citations }}{{ else }}-1{{ end }}" data-d="{{ replace .date "-" "" }}">
+		<a class="tag-link" href="{{ printf "conferences/%s/" .venue | relLangURL }}"><span class="tag accepted">{{ .venue_name }} {{ .year }}</span></a>{{ with .pres }} <span class="tag other">{{ . }}</span> 🏆{{ end }}
+		<a class="tag-link" href="{{ printf "topics/%s/" .topic | relLangURL }}"><span class="tag other">{{ .topic_name }}</span></a>
+		{{- range .tags }}<a class="tag-link" href="{{ printf "topics/%s/" .key | relLangURL }}"><span class="tag own">{{ .name }}</span></a>{{ end }}
+		<a href="{{ .url }}">{{ partial "title.html" .title }}</a>{{ if .unofficial }} <span class="unofficial" title="Accepted according to an author's page; not yet in the conference's published list or dblp">unofficial</span>{{ end }}{{ with .arxiv }} <span class="note">(<a href="https://arxiv.org/abs/{{ . }}">arXiv</a>)</span>{{ end }}{{ if ne .citations nil }} <span class="note cites">&middot; {{ .citations }} citation{{ if ne (int .citations) 1 }}s{{ end }}</span>{{ end }}
+		<br><span class="authors">
+		{{- range $k, $a := .authors }}{{ if $k }}, {{ end }}{{ if and $self (eq $a.slug $self) }}<strong>{{ $a.name }}</strong>{{ else if $a.slug }}{{ partial "person.html" $a }}{{ else }}{{ $a.name }}{{ end }}{{ end }}</span>
+	</li>
+	{{- end }}
+</ul>

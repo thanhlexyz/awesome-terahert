@@ -1,0 +1,17 @@
+{{- $d := "" }}
+{{- if and (eq .Section "researchers") .Params.key }}
+{{- $r := index (where (index hugo.Data site.Language.Lang).researchers "slug" .Params.key) 0 }}
+{{- $d = printf "%s (%s): %d %s papers at top venues since %d." $r.name (delimit (slice $r.group_name $r.institution_short | complement (slice "")) ", ") (int $r.papers) site.Params.short (int (index hugo.Data site.Language.Lang).meta.first_year) }}
+{{- else if and (eq .Section "groups") .Params.key }}
+{{- $g := index (where (index hugo.Data site.Language.Lang).groups "slug" .Params.key) 0 }}
+{{- $d = printf "%s: %d researchers, %d %s papers at top venues." $g.name (len $g.members) (int $g.papers) site.Params.short }}
+{{- else if and (eq .Section "topics") .Params.key }}
+{{- $a := index (where (index hugo.Data site.Language.Lang).topics "key" .Params.key) 0 }}
+{{- $d = printf "%s: %s %d papers at top venues." $a.name $a.description (int $a.papers) }}
+{{- else if and (eq .Section "conferences") .Params.key }}
+{{- $v := index (where (index hugo.Data site.Language.Lang).venues "key" .Params.key) 0 }}
+{{- $d = printf "%s papers at %s: %d since %d." (strings.FirstUpper site.Params.short) $v.name (int $v.papers) (int (index hugo.Data site.Language.Lang).meta.first_year) }}
+{{- else }}
+{{- $d = .Params.description | default site.Params.description }}
+{{- end }}
+{{- $d | plainify -}}

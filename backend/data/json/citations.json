@@ -1,0 +1,8762 @@
+{
+ "openalex/W3198872585": {
+  "citations": 34,
+  "arxiv": ""
+ },
+ "openalex/W4281400650": {
+  "citations": 19,
+  "arxiv": ""
+ },
+ "openalex/W4395663382": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4410582004": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4293057524": {
+  "citations": 31,
+  "arxiv": ""
+ },
+ "openalex/W3196009743": {
+  "citations": 39,
+  "arxiv": ""
+ },
+ "openalex/W4378842653": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4292230729": {
+  "citations": 66,
+  "arxiv": ""
+ },
+ "openalex/W3000443118": {
+  "citations": 93,
+  "arxiv": ""
+ },
+ "openalex/W3161039344": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4378805712": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W2986285579": {
+  "citations": 72,
+  "arxiv": ""
+ },
+ "openalex/W3205465532": {
+  "citations": 23,
+  "arxiv": ""
+ },
+ "openalex/W3006237619": {
+  "citations": 42,
+  "arxiv": ""
+ },
+ "openalex/W4410583515": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4388082319": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4406266445": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4388040773": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4210599090": {
+  "citations": 46,
+  "arxiv": ""
+ },
+ "openalex/W3006564068": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4386590695": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4392309277": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4389544525": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W7225902384": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4281389881": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W2972315988": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W4404057467": {
+  "citations": 19,
+  "arxiv": ""
+ },
+ "openalex/W4410582870": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4210282003": {
+  "citations": 43,
+  "arxiv": ""
+ },
+ "openalex/W2944353863": {
+  "citations": 45,
+  "arxiv": ""
+ },
+ "openalex/W4378841960": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4410583917": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W3160057934": {
+  "citations": 25,
+  "arxiv": ""
+ },
+ "openalex/W4395678997": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W7202197609": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4410583697": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4410583499": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7202166167": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7167047303": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W2983101356": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W3032756725": {
+  "citations": 19,
+  "arxiv": ""
+ },
+ "openalex/W4410584312": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4392152299": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W3162414969": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4408970815": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W3014512893": {
+  "citations": 47,
+  "arxiv": ""
+ },
+ "openalex/W4417282252": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7148333434": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4378842606": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W3040838073": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4410583330": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4380839024": {
+  "citations": 35,
+  "arxiv": ""
+ },
+ "openalex/W7161839679": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4410583266": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4402125727": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W3009580490": {
+  "citations": 71,
+  "arxiv": ""
+ },
+ "openalex/W4402834760": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4389545406": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4413267399": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W3010347580": {
+  "citations": 56,
+  "arxiv": ""
+ },
+ "openalex/W4395663816": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4285274804": {
+  "citations": 22,
+  "arxiv": ""
+ },
+ "openalex/W7202213092": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4378841812": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W3083222227": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W2912510451": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W3134821084": {
+  "citations": 118,
+  "arxiv": ""
+ },
+ "openalex/W4378842112": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7202183716": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4206556708": {
+  "citations": 37,
+  "arxiv": ""
+ },
+ "openalex/W4410583091": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W3095776768": {
+  "citations": 60,
+  "arxiv": ""
+ },
+ "openalex/W4407213180": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W4381804327": {
+  "citations": 137,
+  "arxiv": ""
+ },
+ "openalex/W4410581901": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W2972604916": {
+  "citations": 49,
+  "arxiv": ""
+ },
+ "openalex/W7136964842": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7225644771": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7140099817": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4285129448": {
+  "citations": 34,
+  "arxiv": ""
+ },
+ "openalex/W4317419784": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4405844410": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W7128442742": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4395661888": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4413967300": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W7202198308": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4406458574": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W4388901663": {
+  "citations": 55,
+  "arxiv": ""
+ },
+ "openalex/W4312513114": {
+  "citations": 20,
+  "arxiv": ""
+ },
+ "openalex/W3135388062": {
+  "citations": 34,
+  "arxiv": ""
+ },
+ "openalex/W4290996253": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W3047345760": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4378842008": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W3142214569": {
+  "citations": 18,
+  "arxiv": ""
+ },
+ "openalex/W4384162036": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W3160604917": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W3135219947": {
+  "citations": 46,
+  "arxiv": ""
+ },
+ "openalex/W4391934449": {
+  "citations": 25,
+  "arxiv": ""
+ },
+ "openalex/W4400810689": {
+  "citations": 23,
+  "arxiv": ""
+ },
+ "openalex/W3045648521": {
+  "citations": 41,
+  "arxiv": ""
+ },
+ "openalex/W7202196278": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4402155877": {
+  "citations": 21,
+  "arxiv": ""
+ },
+ "openalex/W4408325914": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4378842402": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W3092288581": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W3046152724": {
+  "citations": 31,
+  "arxiv": ""
+ },
+ "openalex/W4206265370": {
+  "citations": 31,
+  "arxiv": ""
+ },
+ "openalex/W4395678831": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4406259835": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4415003039": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W3015405221": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W3080154794": {
+  "citations": 43,
+  "arxiv": ""
+ },
+ "openalex/W7202193595": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4410553351": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4410582168": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4386825177": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W7220732677": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4392172805": {
+  "citations": 84,
+  "arxiv": ""
+ },
+ "openalex/W3159312405": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4413156065": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4413156220": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4408727676": {
+  "citations": 18,
+  "arxiv": ""
+ },
+ "openalex/W4402968291": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W3037916886": {
+  "citations": 44,
+  "arxiv": ""
+ },
+ "openalex/W3208274227": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W4395664584": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4410552941": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4385800951": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4383960694": {
+  "citations": 25,
+  "arxiv": ""
+ },
+ "openalex/W4285035784": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W4410582177": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W3020774083": {
+  "citations": 26,
+  "arxiv": ""
+ },
+ "openalex/W4410584095": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4380839236": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W3134877843": {
+  "citations": 28,
+  "arxiv": ""
+ },
+ "openalex/W7136881234": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2981709308": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4395028926": {
+  "citations": 42,
+  "arxiv": ""
+ },
+ "openalex/W4410582152": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7220690917": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4391696921": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W7202158413": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7202162902": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4410584119": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4414757924": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W7242258903": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4408358877": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W7202186736": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4395678890": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W2963647387": {
+  "citations": 50,
+  "arxiv": ""
+ },
+ "openalex/W4378842284": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W4395661910": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4403938285": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W4388878363": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W4394677090": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W4395662326": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4395663387": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W3129201551": {
+  "citations": 30,
+  "arxiv": ""
+ },
+ "openalex/W4410582462": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4410583458": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W3041697026": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W4395685333": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4414693315": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4395662013": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4395662341": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4392152822": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4410553414": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4410582918": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4385815461": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W7213258747": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7225857979": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4416747259": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4417283003": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7202198291": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4402834752": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4404293889": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4408324548": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W4378841994": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W3211595679": {
+  "citations": 20,
+  "arxiv": ""
+ },
+ "openalex/W4395664838": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4402834927": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4400350604": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W7123339603": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4395678963": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4378842274": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4395663399": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W4406266801": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4412871009": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4402157332": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4387883769": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4382998920": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W4387870067": {
+  "citations": 37,
+  "arxiv": ""
+ },
+ "openalex/W4315629909": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4410583834": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4415086949": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4395662389": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4410584097": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4391934430": {
+  "citations": 130,
+  "arxiv": ""
+ },
+ "openalex/W4387871005": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4281264376": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4392152305": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4410949994": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7118418776": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7138840615": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7202170902": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7202212496": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4395662336": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4414539721": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4378841939": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4400578858": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W4408100009": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4407008844": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4410986297": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4392158132": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W3206357361": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W4390119989": {
+  "citations": 29,
+  "arxiv": ""
+ },
+ "openalex/W4404132516": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4410552978": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4407450105": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4315778267": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4411171629": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W7220903854": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4410583318": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4379117127": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4411086229": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4406267333": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W2998455160": {
+  "citations": 19,
+  "arxiv": ""
+ },
+ "openalex/W7163206704": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7225898177": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4399768375": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4415366460": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4406266861": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4395662028": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4415594454": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4389252556": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W2955358892": {
+  "citations": 97,
+  "arxiv": ""
+ },
+ "openalex/W4312891740": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W4389545213": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4397026247": {
+  "citations": 30,
+  "arxiv": ""
+ },
+ "openalex/W4406267395": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4412837241": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4409152851": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4403058986": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4296916245": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W3189834324": {
+  "citations": 40,
+  "arxiv": ""
+ },
+ "openalex/W4391934439": {
+  "citations": 25,
+  "arxiv": ""
+ },
+ "openalex/W4401567227": {
+  "citations": 38,
+  "arxiv": ""
+ },
+ "openalex/W4395678987": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W7161137528": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4387870638": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4398226132": {
+  "citations": 51,
+  "arxiv": ""
+ },
+ "openalex/W2981943324": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W7113895454": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W4408324415": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7119037078": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7202155019": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7204215550": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4388286189": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W4408357914": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W7202196835": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7143495804": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4388084684": {
+  "citations": 18,
+  "arxiv": ""
+ },
+ "openalex/W4409580921": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4395662179": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7211918858": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7214948229": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2975463139": {
+  "citations": 34,
+  "arxiv": ""
+ },
+ "openalex/W2912799838": {
+  "citations": 29,
+  "arxiv": ""
+ },
+ "openalex/W4414646951": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4384787236": {
+  "citations": 31,
+  "arxiv": ""
+ },
+ "openalex/W3191565443": {
+  "citations": 45,
+  "arxiv": ""
+ },
+ "openalex/W3080127019": {
+  "citations": 32,
+  "arxiv": ""
+ },
+ "openalex/W4281485302": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W7131080991": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4393394789": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4395661907": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W3161587538": {
+  "citations": 18,
+  "arxiv": ""
+ },
+ "openalex/W4319990050": {
+  "citations": 33,
+  "arxiv": ""
+ },
+ "openalex/W4392158174": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4399416255": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4315629948": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W3135173359": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W7225907351": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7220723907": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4395684931": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4402835125": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4412795758": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4409723776": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4378841849": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4281563789": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W3017224107": {
+  "citations": 71,
+  "arxiv": ""
+ },
+ "openalex/W4390204436": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W4387789939": {
+  "citations": 33,
+  "arxiv": ""
+ },
+ "openalex/W7170062698": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7225989601": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4388692611": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W3210524622": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4409326087": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W7167801311": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4416961482": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4320713024": {
+  "citations": 21,
+  "arxiv": ""
+ },
+ "openalex/W3004857376": {
+  "citations": 23,
+  "arxiv": ""
+ },
+ "openalex/W7151413768": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4395662129": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W7171973310": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4403636077": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4402125353": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4401726489": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W3088251353": {
+  "citations": 46,
+  "arxiv": ""
+ },
+ "openalex/W3162206985": {
+  "citations": 28,
+  "arxiv": ""
+ },
+ "openalex/W4400727769": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4408914068": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4413967237": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4378841864": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4415883597": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7137902147": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4281493376": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4360897666": {
+  "citations": 19,
+  "arxiv": ""
+ },
+ "openalex/W2973171638": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W7166564166": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4386766736": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4405974442": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4387449058": {
+  "citations": 27,
+  "arxiv": ""
+ },
+ "openalex/W3214178353": {
+  "citations": 45,
+  "arxiv": ""
+ },
+ "openalex/W3162545465": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W4318586061": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W4403446690": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W3110359847": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W7161731455": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4293094617": {
+  "citations": 20,
+  "arxiv": ""
+ },
+ "openalex/W4394773621": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W4285271510": {
+  "citations": 118,
+  "arxiv": ""
+ },
+ "openalex/W3123496624": {
+  "citations": 19,
+  "arxiv": ""
+ },
+ "openalex/W4387245346": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W2914031523": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W4404411784": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W4417170397": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W3127669997": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4416922641": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4281392759": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W3110173372": {
+  "citations": 80,
+  "arxiv": ""
+ },
+ "openalex/W4387870695": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4395662020": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4388505446": {
+  "citations": 28,
+  "arxiv": ""
+ },
+ "openalex/W3212677559": {
+  "citations": 464,
+  "arxiv": ""
+ },
+ "openalex/W4313120768": {
+  "citations": 21,
+  "arxiv": ""
+ },
+ "openalex/W7202172446": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4395662639": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W2973226854": {
+  "citations": 100,
+  "arxiv": ""
+ },
+ "openalex/W2799834948": {
+  "citations": 88,
+  "arxiv": ""
+ },
+ "openalex/W3160661311": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4399125982": {
+  "citations": 26,
+  "arxiv": ""
+ },
+ "openalex/W4296079385": {
+  "citations": 84,
+  "arxiv": ""
+ },
+ "openalex/W4378841758": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W3126485115": {
+  "citations": 347,
+  "arxiv": ""
+ },
+ "openalex/W4281555534": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W2972137186": {
+  "citations": 114,
+  "arxiv": ""
+ },
+ "openalex/W4387717638": {
+  "citations": 29,
+  "arxiv": ""
+ },
+ "openalex/W4410582514": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4281400606": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4400071100": {
+  "citations": 23,
+  "arxiv": ""
+ },
+ "openalex/W3040156564": {
+  "citations": 61,
+  "arxiv": ""
+ },
+ "openalex/W2954884961": {
+  "citations": 20,
+  "arxiv": ""
+ },
+ "openalex/W4399728211": {
+  "citations": 69,
+  "arxiv": ""
+ },
+ "openalex/W2991956142": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W3216117987": {
+  "citations": 49,
+  "arxiv": ""
+ },
+ "openalex/W3041301949": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W3158704943": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W3163450414": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W4395662331": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4404952847": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W3154003107": {
+  "citations": 169,
+  "arxiv": ""
+ },
+ "openalex/W4405231811": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W4401507826": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4404238219": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4378842457": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W4395662153": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2972152258": {
+  "citations": 151,
+  "arxiv": ""
+ },
+ "openalex/W2969774384": {
+  "citations": 69,
+  "arxiv": ""
+ },
+ "openalex/W4361858306": {
+  "citations": 84,
+  "arxiv": ""
+ },
+ "openalex/W4390724577": {
+  "citations": 108,
+  "arxiv": ""
+ },
+ "openalex/W4382657643": {
+  "citations": 56,
+  "arxiv": ""
+ },
+ "openalex/W4409257438": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W3089065083": {
+  "citations": 324,
+  "arxiv": ""
+ },
+ "openalex/W4294310794": {
+  "citations": 73,
+  "arxiv": ""
+ },
+ "openalex/W4392207572": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W3107346599": {
+  "citations": 200,
+  "arxiv": ""
+ },
+ "openalex/W3162263069": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W4395662137": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7202213618": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4312930219": {
+  "citations": 26,
+  "arxiv": ""
+ },
+ "openalex/W4319068763": {
+  "citations": 26,
+  "arxiv": ""
+ },
+ "openalex/W4312451709": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W2922405712": {
+  "citations": 146,
+  "arxiv": ""
+ },
+ "openalex/W7202210250": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3005380840": {
+  "citations": 23,
+  "arxiv": ""
+ },
+ "openalex/W3154707999": {
+  "citations": 224,
+  "arxiv": ""
+ },
+ "openalex/W2973423254": {
+  "citations": 479,
+  "arxiv": ""
+ },
+ "openalex/W4308341201": {
+  "citations": 127,
+  "arxiv": ""
+ },
+ "openalex/W4226019069": {
+  "citations": 172,
+  "arxiv": ""
+ },
+ "openalex/W4402809771": {
+  "citations": 42,
+  "arxiv": ""
+ },
+ "openalex/W3210394984": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W2944757134": {
+  "citations": 182,
+  "arxiv": ""
+ },
+ "openalex/W7165864218": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3010668605": {
+  "citations": 32,
+  "arxiv": ""
+ },
+ "openalex/W4406857805": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4410582547": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W3042677342": {
+  "citations": 43,
+  "arxiv": ""
+ },
+ "openalex/W4206478251": {
+  "citations": 329,
+  "arxiv": ""
+ },
+ "openalex/W4376461065": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W2972434517": {
+  "citations": 166,
+  "arxiv": ""
+ },
+ "openalex/W4280546461": {
+  "citations": 115,
+  "arxiv": ""
+ },
+ "openalex/W3041917331": {
+  "citations": 115,
+  "arxiv": ""
+ },
+ "openalex/W4327808676": {
+  "citations": 110,
+  "arxiv": ""
+ },
+ "openalex/W4313241816": {
+  "citations": 23,
+  "arxiv": ""
+ },
+ "openalex/W4410582149": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7202194159": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3214452897": {
+  "citations": 24,
+  "arxiv": ""
+ },
+ "openalex/W7161742727": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3010025739": {
+  "citations": 104,
+  "arxiv": ""
+ },
+ "openalex/W4387871171": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4410581741": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7226011387": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3024135895": {
+  "citations": 229,
+  "arxiv": ""
+ },
+ "openalex/W3107252719": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W2989297769": {
+  "citations": 124,
+  "arxiv": ""
+ },
+ "openalex/W3115949544": {
+  "citations": 51,
+  "arxiv": ""
+ },
+ "openalex/W3185526557": {
+  "citations": 117,
+  "arxiv": ""
+ },
+ "openalex/W2944864414": {
+  "citations": 18,
+  "arxiv": ""
+ },
+ "openalex/W4411019854": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W3208320529": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W3156084469": {
+  "citations": 69,
+  "arxiv": ""
+ },
+ "openalex/W4395661854": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4281571970": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W2978697003": {
+  "citations": 82,
+  "arxiv": ""
+ },
+ "openalex/W3043447516": {
+  "citations": 86,
+  "arxiv": ""
+ },
+ "openalex/W4285192749": {
+  "citations": 847,
+  "arxiv": ""
+ },
+ "openalex/W4400578841": {
+  "citations": 27,
+  "arxiv": ""
+ },
+ "openalex/W7161289644": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4385801650": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4410394291": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W4322716251": {
+  "citations": 104,
+  "arxiv": ""
+ },
+ "openalex/W4410581823": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W7204530873": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4403278240": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4200199928": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W7124469864": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W2972739065": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4395664646": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4378842275": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4410581984": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4312737661": {
+  "citations": 99,
+  "arxiv": ""
+ },
+ "openalex/W4395662230": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4410553272": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7166053882": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3108169234": {
+  "citations": 69,
+  "arxiv": ""
+ },
+ "openalex/W7202190964": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4312713381": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W3129205268": {
+  "citations": 225,
+  "arxiv": ""
+ },
+ "openalex/W4403635748": {
+  "citations": 20,
+  "arxiv": ""
+ },
+ "openalex/W7202205520": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3009657812": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4221163557": {
+  "citations": 86,
+  "arxiv": ""
+ },
+ "openalex/W3202263623": {
+  "citations": 101,
+  "arxiv": ""
+ },
+ "openalex/W2954356128": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W3208752754": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W3163598197": {
+  "citations": 124,
+  "arxiv": ""
+ },
+ "openalex/W4381785932": {
+  "citations": 88,
+  "arxiv": ""
+ },
+ "openalex/W4385732651": {
+  "citations": 57,
+  "arxiv": ""
+ },
+ "openalex/W4289717594": {
+  "citations": 25,
+  "arxiv": ""
+ },
+ "openalex/W4385804820": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4405974618": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W3153465775": {
+  "citations": 111,
+  "arxiv": ""
+ },
+ "openalex/W4312930593": {
+  "citations": 46,
+  "arxiv": ""
+ },
+ "openalex/W4226521936": {
+  "citations": 27,
+  "arxiv": ""
+ },
+ "openalex/W4410583521": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W3159665754": {
+  "citations": 72,
+  "arxiv": ""
+ },
+ "openalex/W3208411259": {
+  "citations": 42,
+  "arxiv": ""
+ },
+ "openalex/W4285159269": {
+  "citations": 85,
+  "arxiv": ""
+ },
+ "openalex/W3045835314": {
+  "citations": 83,
+  "arxiv": ""
+ },
+ "openalex/W4214906532": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4312264612": {
+  "citations": 36,
+  "arxiv": ""
+ },
+ "openalex/W4319999828": {
+  "citations": 23,
+  "arxiv": ""
+ },
+ "openalex/W4378901187": {
+  "citations": 82,
+  "arxiv": ""
+ },
+ "openalex/W4378842276": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W2917571752": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W3098628931": {
+  "citations": 103,
+  "arxiv": ""
+ },
+ "openalex/W3013925501": {
+  "citations": 54,
+  "arxiv": ""
+ },
+ "openalex/W3009900345": {
+  "citations": 150,
+  "arxiv": ""
+ },
+ "openalex/W4385819923": {
+  "citations": 21,
+  "arxiv": ""
+ },
+ "openalex/W3041469425": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4410582189": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W2977587750": {
+  "citations": 23,
+  "arxiv": ""
+ },
+ "openalex/W4392207685": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4281561037": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W3212407382": {
+  "citations": 147,
+  "arxiv": ""
+ },
+ "openalex/W7212148236": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4414647509": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7225911621": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2909825747": {
+  "citations": 33,
+  "arxiv": ""
+ },
+ "openalex/W3005782011": {
+  "citations": 62,
+  "arxiv": ""
+ },
+ "openalex/W7202185806": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4415482714": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7202196112": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3162970692": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4378841897": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4410584165": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3110474338": {
+  "citations": 465,
+  "arxiv": ""
+ },
+ "openalex/W2999751620": {
+  "citations": 56,
+  "arxiv": ""
+ },
+ "openalex/W4395665525": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W3122493329": {
+  "citations": 501,
+  "arxiv": ""
+ },
+ "openalex/W3040970487": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W3152710103": {
+  "citations": 57,
+  "arxiv": ""
+ },
+ "openalex/W2977706665": {
+  "citations": 86,
+  "arxiv": ""
+ },
+ "openalex/W2957099408": {
+  "citations": 58,
+  "arxiv": ""
+ },
+ "openalex/W2956205027": {
+  "citations": 54,
+  "arxiv": ""
+ },
+ "openalex/W4226380258": {
+  "citations": 237,
+  "arxiv": ""
+ },
+ "openalex/W7164923552": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4391934413": {
+  "citations": 22,
+  "arxiv": ""
+ },
+ "openalex/W4200086577": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4414871641": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4400727950": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4205927086": {
+  "citations": 93,
+  "arxiv": ""
+ },
+ "openalex/W4410582925": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W2980776695": {
+  "citations": 30,
+  "arxiv": ""
+ },
+ "openalex/W7170044576": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4403123747": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4396886591": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W3108470074": {
+  "citations": 91,
+  "arxiv": ""
+ },
+ "openalex/W4388544040": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W2982330775": {
+  "citations": 21,
+  "arxiv": ""
+ },
+ "openalex/W4378805700": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W2961280409": {
+  "citations": 48,
+  "arxiv": ""
+ },
+ "openalex/W4391019688": {
+  "citations": 61,
+  "arxiv": ""
+ },
+ "openalex/W4391759702": {
+  "citations": 56,
+  "arxiv": ""
+ },
+ "openalex/W3185001853": {
+  "citations": 26,
+  "arxiv": ""
+ },
+ "openalex/W3094419772": {
+  "citations": 25,
+  "arxiv": ""
+ },
+ "openalex/W4313123768": {
+  "citations": 77,
+  "arxiv": ""
+ },
+ "openalex/W4205881535": {
+  "citations": 112,
+  "arxiv": ""
+ },
+ "openalex/W3215095157": {
+  "citations": 33,
+  "arxiv": ""
+ },
+ "openalex/W3204678722": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W3034646744": {
+  "citations": 167,
+  "arxiv": ""
+ },
+ "openalex/W3159296164": {
+  "citations": 313,
+  "arxiv": ""
+ },
+ "openalex/W4395661941": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4415481754": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4399881527": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4388283775": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4407938112": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4320015720": {
+  "citations": 31,
+  "arxiv": ""
+ },
+ "openalex/W3034379581": {
+  "citations": 54,
+  "arxiv": ""
+ },
+ "openalex/W4402156614": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4293094918": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4293143741": {
+  "citations": 41,
+  "arxiv": ""
+ },
+ "openalex/W3204426743": {
+  "citations": 73,
+  "arxiv": ""
+ },
+ "openalex/W4290996350": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4206421082": {
+  "citations": 39,
+  "arxiv": ""
+ },
+ "openalex/W4380520418": {
+  "citations": 64,
+  "arxiv": ""
+ },
+ "openalex/W4410552818": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7165532317": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7220690649": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4225552035": {
+  "citations": 45,
+  "arxiv": ""
+ },
+ "openalex/W7161589756": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7202214297": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7160662371": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4410583127": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7202209999": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4293057432": {
+  "citations": 27,
+  "arxiv": ""
+ },
+ "openalex/W4393405222": {
+  "citations": 47,
+  "arxiv": ""
+ },
+ "openalex/W4313055559": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4407317088": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4387350635": {
+  "citations": 59,
+  "arxiv": ""
+ },
+ "openalex/W2969228507": {
+  "citations": 26,
+  "arxiv": ""
+ },
+ "openalex/W3012164512": {
+  "citations": 58,
+  "arxiv": ""
+ },
+ "openalex/W2962880749": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4376481357": {
+  "citations": 24,
+  "arxiv": ""
+ },
+ "openalex/W4285127405": {
+  "citations": 35,
+  "arxiv": ""
+ },
+ "openalex/W4294891523": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W4226075158": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4290996266": {
+  "citations": 40,
+  "arxiv": ""
+ },
+ "openalex/W3209796926": {
+  "citations": 25,
+  "arxiv": ""
+ },
+ "openalex/W2965511173": {
+  "citations": 87,
+  "arxiv": ""
+ },
+ "openalex/W4393207074": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W7168122716": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3170174998": {
+  "citations": 22,
+  "arxiv": ""
+ },
+ "openalex/W4378697326": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4403059806": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W3164740016": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W3200009960": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W3175496383": {
+  "citations": 206,
+  "arxiv": ""
+ },
+ "openalex/W4385800964": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4323345758": {
+  "citations": 129,
+  "arxiv": ""
+ },
+ "openalex/W4319303106": {
+  "citations": 28,
+  "arxiv": ""
+ },
+ "openalex/W4408610559": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4205676769": {
+  "citations": 49,
+  "arxiv": ""
+ },
+ "openalex/W3152343954": {
+  "citations": 72,
+  "arxiv": ""
+ },
+ "openalex/W4293203613": {
+  "citations": 29,
+  "arxiv": ""
+ },
+ "openalex/W4312831134": {
+  "citations": 55,
+  "arxiv": ""
+ },
+ "openalex/W3033865229": {
+  "citations": 35,
+  "arxiv": ""
+ },
+ "openalex/W4391941434": {
+  "citations": 85,
+  "arxiv": ""
+ },
+ "openalex/W2960090765": {
+  "citations": 47,
+  "arxiv": ""
+ },
+ "openalex/W4378842077": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7167256879": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4317604150": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W4399952214": {
+  "citations": 46,
+  "arxiv": ""
+ },
+ "openalex/W3043421988": {
+  "citations": 116,
+  "arxiv": ""
+ },
+ "openalex/W3209581628": {
+  "citations": 50,
+  "arxiv": ""
+ },
+ "openalex/W3206854595": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W4386078183": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W4312577503": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W4399728263": {
+  "citations": 25,
+  "arxiv": ""
+ },
+ "openalex/W4410582483": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4229019749": {
+  "citations": 48,
+  "arxiv": ""
+ },
+ "openalex/W4387872849": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W3045852950": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W3017989965": {
+  "citations": 45,
+  "arxiv": ""
+ },
+ "openalex/W4394730852": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W2914206647": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4410553044": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7166847106": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4410341173": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3132669100": {
+  "citations": 52,
+  "arxiv": ""
+ },
+ "openalex/W3045991520": {
+  "citations": 40,
+  "arxiv": ""
+ },
+ "openalex/W4286374880": {
+  "citations": 41,
+  "arxiv": ""
+ },
+ "openalex/W4361984394": {
+  "citations": 22,
+  "arxiv": ""
+ },
+ "openalex/W3208015771": {
+  "citations": 31,
+  "arxiv": ""
+ },
+ "openalex/W4410583143": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W2973007429": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W7202253576": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124136861": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2915936708": {
+  "citations": 105,
+  "arxiv": ""
+ },
+ "openalex/W2972548733": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7138995907": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4386869648": {
+  "citations": 40,
+  "arxiv": ""
+ },
+ "openalex/W4378842594": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4293057455": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W7202172208": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4417131480": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4410583291": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7202161817": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7161255812": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4312264399": {
+  "citations": 114,
+  "arxiv": ""
+ },
+ "openalex/W4395685348": {
+  "citations": 27,
+  "arxiv": ""
+ },
+ "openalex/W3088956597": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W2944029523": {
+  "citations": 104,
+  "arxiv": ""
+ },
+ "openalex/W4313590993": {
+  "citations": 78,
+  "arxiv": ""
+ },
+ "openalex/W4399409718": {
+  "citations": 22,
+  "arxiv": ""
+ },
+ "openalex/W4410583277": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3130042695": {
+  "citations": 28,
+  "arxiv": ""
+ },
+ "openalex/W4378842693": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W3037601791": {
+  "citations": 21,
+  "arxiv": ""
+ },
+ "openalex/W4400487819": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W3041809511": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4312382600": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W4285120867": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W3214162137": {
+  "citations": 72,
+  "arxiv": ""
+ },
+ "openalex/W2979802278": {
+  "citations": 20,
+  "arxiv": ""
+ },
+ "openalex/W4390821877": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4281393092": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4409311101": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4404708916": {
+  "citations": 19,
+  "arxiv": ""
+ },
+ "openalex/W3107433796": {
+  "citations": 93,
+  "arxiv": ""
+ },
+ "openalex/W4387918137": {
+  "citations": 27,
+  "arxiv": ""
+ },
+ "openalex/W4387872712": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4300678793": {
+  "citations": 95,
+  "arxiv": ""
+ },
+ "openalex/W4210553428": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4399125993": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W3191037719": {
+  "citations": 39,
+  "arxiv": ""
+ },
+ "openalex/W4395662012": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4405180054": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4403095002": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4388040658": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7225632413": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4387870352": {
+  "citations": 18,
+  "arxiv": ""
+ },
+ "openalex/W3163535200": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W3212365425": {
+  "citations": 56,
+  "arxiv": ""
+ },
+ "openalex/W2953016760": {
+  "citations": 25,
+  "arxiv": ""
+ },
+ "openalex/W4400728584": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4404739490": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W2944166159": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W4393032816": {
+  "citations": 42,
+  "arxiv": ""
+ },
+ "openalex/W3204131194": {
+  "citations": 88,
+  "arxiv": ""
+ },
+ "openalex/W4390576688": {
+  "citations": 34,
+  "arxiv": ""
+ },
+ "openalex/W3168226026": {
+  "citations": 22,
+  "arxiv": ""
+ },
+ "openalex/W4409991432": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W2909201213": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W3160673933": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W4404563021": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4214859086": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4317497221": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W4319341884": {
+  "citations": 33,
+  "arxiv": ""
+ },
+ "openalex/W4388286198": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W3034629262": {
+  "citations": 206,
+  "arxiv": ""
+ },
+ "openalex/W4387350519": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4390033827": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W3006840919": {
+  "citations": 86,
+  "arxiv": ""
+ },
+ "openalex/W4395661959": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W3108479892": {
+  "citations": 85,
+  "arxiv": ""
+ },
+ "openalex/W4394711446": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W4412837174": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W4396909826": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W7118750154": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4399837629": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4400447962": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4386431935": {
+  "citations": 33,
+  "arxiv": ""
+ },
+ "openalex/W4210858267": {
+  "citations": 53,
+  "arxiv": ""
+ },
+ "openalex/W4406728905": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W3155167808": {
+  "citations": 51,
+  "arxiv": ""
+ },
+ "openalex/W4387870764": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4406949357": {
+  "citations": 19,
+  "arxiv": ""
+ },
+ "openalex/W4312268500": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W4408324805": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4416429097": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W3196575122": {
+  "citations": 34,
+  "arxiv": ""
+ },
+ "openalex/W4402157345": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W3210562684": {
+  "citations": 22,
+  "arxiv": ""
+ },
+ "openalex/W4408281341": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4200240153": {
+  "citations": 47,
+  "arxiv": ""
+ },
+ "openalex/W7165392290": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W2928272103": {
+  "citations": 124,
+  "arxiv": ""
+ },
+ "openalex/W4210482771": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4403917840": {
+  "citations": 29,
+  "arxiv": ""
+ },
+ "openalex/W4386918749": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W3040757027": {
+  "citations": 48,
+  "arxiv": ""
+ },
+ "openalex/W4210333120": {
+  "citations": 19,
+  "arxiv": ""
+ },
+ "openalex/W4316661172": {
+  "citations": 28,
+  "arxiv": ""
+ },
+ "openalex/W4416649713": {
+  "citations": 28,
+  "arxiv": ""
+ },
+ "openalex/W3157290097": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4412623632": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W3022832174": {
+  "citations": 29,
+  "arxiv": ""
+ },
+ "openalex/W4312566363": {
+  "citations": 26,
+  "arxiv": ""
+ },
+ "openalex/W4392153107": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W2949869931": {
+  "citations": 48,
+  "arxiv": ""
+ },
+ "openalex/W4413010786": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W3173435994": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W4392175401": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W2918015315": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4404238646": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3126848630": {
+  "citations": 20,
+  "arxiv": ""
+ },
+ "openalex/W4399881521": {
+  "citations": 27,
+  "arxiv": ""
+ },
+ "openalex/W3016222971": {
+  "citations": 45,
+  "arxiv": ""
+ },
+ "openalex/W4386233291": {
+  "citations": 33,
+  "arxiv": ""
+ },
+ "openalex/W4409311513": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4399881589": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4410582066": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3199840422": {
+  "citations": 116,
+  "arxiv": ""
+ },
+ "openalex/W2956550321": {
+  "citations": 48,
+  "arxiv": ""
+ },
+ "openalex/W7240208972": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3191449026": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W7225901563": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4315629679": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4409149056": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W7202167698": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124455130": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3201315985": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W2952635860": {
+  "citations": 162,
+  "arxiv": ""
+ },
+ "openalex/W4387129448": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W2969833124": {
+  "citations": 28,
+  "arxiv": ""
+ },
+ "openalex/W4366308838": {
+  "citations": 29,
+  "arxiv": ""
+ },
+ "openalex/W3082823806": {
+  "citations": 42,
+  "arxiv": ""
+ },
+ "openalex/W4388087824": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4395662130": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4410358685": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4406949443": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W3192740019": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4293057422": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W3039049393": {
+  "citations": 24,
+  "arxiv": ""
+ },
+ "openalex/W4402661232": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4395662687": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W4406266522": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4400810582": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W2982606128": {
+  "citations": 39,
+  "arxiv": ""
+ },
+ "openalex/W4317419011": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W4408223387": {
+  "citations": 22,
+  "arxiv": ""
+ },
+ "openalex/W3131417164": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W3003863606": {
+  "citations": 27,
+  "arxiv": ""
+ },
+ "openalex/W3160202786": {
+  "citations": 23,
+  "arxiv": ""
+ },
+ "openalex/W3088098144": {
+  "citations": 38,
+  "arxiv": ""
+ },
+ "openalex/W4401628500": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W3195688123": {
+  "citations": 64,
+  "arxiv": ""
+ },
+ "openalex/W3155714844": {
+  "citations": 39,
+  "arxiv": ""
+ },
+ "openalex/W7139062123": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3035556200": {
+  "citations": 90,
+  "arxiv": ""
+ },
+ "openalex/W4408324910": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W3159861811": {
+  "citations": 46,
+  "arxiv": ""
+ },
+ "openalex/W3027875806": {
+  "citations": 42,
+  "arxiv": ""
+ },
+ "openalex/W4406857808": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W3095754654": {
+  "citations": 27,
+  "arxiv": ""
+ },
+ "openalex/W3192919170": {
+  "citations": 94,
+  "arxiv": ""
+ },
+ "openalex/W7202198215": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3083504235": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4402834488": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W2922372446": {
+  "citations": 21,
+  "arxiv": ""
+ },
+ "openalex/W4210439214": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W7169870451": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W7202205066": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4402835719": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4406982905": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W2912509319": {
+  "citations": 19,
+  "arxiv": ""
+ },
+ "openalex/W4412404068": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W2975140432": {
+  "citations": 25,
+  "arxiv": ""
+ },
+ "openalex/W3109910047": {
+  "citations": 55,
+  "arxiv": ""
+ },
+ "openalex/W4394744304": {
+  "citations": 19,
+  "arxiv": ""
+ },
+ "openalex/W4210978891": {
+  "citations": 36,
+  "arxiv": ""
+ },
+ "openalex/W4407213214": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4405440060": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3041362232": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W3091896313": {
+  "citations": 24,
+  "arxiv": ""
+ },
+ "openalex/W4388078723": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W7202167129": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4405056431": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4417282362": {
+  "citations": 21,
+  "arxiv": ""
+ },
+ "openalex/W3047022791": {
+  "citations": 35,
+  "arxiv": ""
+ },
+ "openalex/W3193228161": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4405975575": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4414956213": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4403678727": {
+  "citations": 36,
+  "arxiv": ""
+ },
+ "openalex/W4398250069": {
+  "citations": 21,
+  "arxiv": ""
+ },
+ "openalex/W7225121176": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4312831086": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W4290996177": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W2810708578": {
+  "citations": 18,
+  "arxiv": ""
+ },
+ "openalex/W3159165827": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4312679919": {
+  "citations": 33,
+  "arxiv": ""
+ },
+ "openalex/W7214962628": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4392158217": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4395661849": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4411726076": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W3083205485": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W3210920982": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4376466530": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W3045491813": {
+  "citations": 20,
+  "arxiv": ""
+ },
+ "openalex/W4320029469": {
+  "citations": 34,
+  "arxiv": ""
+ },
+ "openalex/W4388240239": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4405975444": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4402217007": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W4410581947": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W3040727428": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4315630081": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W4383899759": {
+  "citations": 35,
+  "arxiv": ""
+ },
+ "openalex/W3207685973": {
+  "citations": 33,
+  "arxiv": ""
+ },
+ "openalex/W3153783799": {
+  "citations": 53,
+  "arxiv": ""
+ },
+ "openalex/W2974110096": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4410342971": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W7203918278": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4395662250": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4385062352": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W4412444887": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W7140397058": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2975887325": {
+  "citations": 54,
+  "arxiv": ""
+ },
+ "openalex/W7221162830": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4281385519": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W3156622738": {
+  "citations": 112,
+  "arxiv": ""
+ },
+ "openalex/W4387681988": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W2920364525": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W4390357600": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4392843728": {
+  "citations": 48,
+  "arxiv": ""
+ },
+ "openalex/W4413847251": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4416010402": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4312493822": {
+  "citations": 31,
+  "arxiv": ""
+ },
+ "openalex/W4405975406": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4323029879": {
+  "citations": 51,
+  "arxiv": ""
+ },
+ "openalex/W4393171412": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4404132805": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W4378805569": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7131277405": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4389403388": {
+  "citations": 71,
+  "arxiv": ""
+ },
+ "openalex/W4403183454": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4402835187": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4410581998": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W2941607035": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4414955857": {
+  "citations": 26,
+  "arxiv": ""
+ },
+ "openalex/W4401537490": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W7105828471": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W3167702915": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4315629883": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W7168374638": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W3111746974": {
+  "citations": 43,
+  "arxiv": ""
+ },
+ "openalex/W3041972122": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W3041796797": {
+  "citations": 27,
+  "arxiv": ""
+ },
+ "openalex/W4285244000": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3210026559": {
+  "citations": 47,
+  "arxiv": ""
+ },
+ "openalex/W7202168556": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4323338478": {
+  "citations": 148,
+  "arxiv": ""
+ },
+ "openalex/W3167789614": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4392824812": {
+  "citations": 46,
+  "arxiv": ""
+ },
+ "openalex/W4408325873": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4395664650": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4315629856": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4395664617": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4395665144": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4416114001": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7214971447": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3041098401": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W7156944503": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4285299244": {
+  "citations": 44,
+  "arxiv": ""
+ },
+ "openalex/W4387872618": {
+  "citations": 42,
+  "arxiv": ""
+ },
+ "openalex/W4319068679": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4392153348": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W3038875223": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W2907051329": {
+  "citations": 26,
+  "arxiv": ""
+ },
+ "openalex/W4392152570": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4392152733": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W7129537527": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4415594512": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4210737072": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W3207401133": {
+  "citations": 99,
+  "arxiv": ""
+ },
+ "openalex/W4312051174": {
+  "citations": 43,
+  "arxiv": ""
+ },
+ "openalex/W4385267547": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W4226229716": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W4410428203": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4410581994": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7154612048": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7163876991": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4308755142": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4301477108": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W4406948544": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W4402630616": {
+  "citations": 27,
+  "arxiv": ""
+ },
+ "openalex/W4386108369": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4407591279": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4292973307": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W7202159680": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4365131737": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W4387068061": {
+  "citations": 42,
+  "arxiv": ""
+ },
+ "openalex/W4317496727": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W7168157401": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4366957319": {
+  "citations": 39,
+  "arxiv": ""
+ },
+ "openalex/W4293143656": {
+  "citations": 60,
+  "arxiv": ""
+ },
+ "openalex/W4385656557": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4378905319": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W7214912783": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4402157474": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W7123363654": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4387870639": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W4409494040": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4226115187": {
+  "citations": 129,
+  "arxiv": ""
+ },
+ "openalex/W4383212209": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4410583108": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4392152675": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7126019609": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4412722503": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4395664924": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4417098630": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W3112146389": {
+  "citations": 21,
+  "arxiv": ""
+ },
+ "openalex/W4281387434": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W7154940695": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4411983317": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7139080987": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4315630028": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W4405974438": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4383903534": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W4205183115": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W2972872321": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4402156081": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W3009530338": {
+  "citations": 86,
+  "arxiv": ""
+ },
+ "openalex/W3004901023": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4213433354": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4402157030": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4387717409": {
+  "citations": 19,
+  "arxiv": ""
+ },
+ "openalex/W3153128276": {
+  "citations": 58,
+  "arxiv": ""
+ },
+ "openalex/W3092605732": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4392152242": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W7214748522": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4392616888": {
+  "citations": 22,
+  "arxiv": ""
+ },
+ "openalex/W4226248520": {
+  "citations": 55,
+  "arxiv": ""
+ },
+ "openalex/W2997988082": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W3010443399": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W7162800405": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4386766970": {
+  "citations": 57,
+  "arxiv": ""
+ },
+ "openalex/W7167076325": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4312594258": {
+  "citations": 36,
+  "arxiv": ""
+ },
+ "openalex/W4214860551": {
+  "citations": 35,
+  "arxiv": ""
+ },
+ "openalex/W4406266720": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4367360685": {
+  "citations": 86,
+  "arxiv": ""
+ },
+ "openalex/W4361985198": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W3014490685": {
+  "citations": 39,
+  "arxiv": ""
+ },
+ "openalex/W7204115515": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4414647025": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3156097243": {
+  "citations": 55,
+  "arxiv": ""
+ },
+ "openalex/W4378842365": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4386536446": {
+  "citations": 19,
+  "arxiv": ""
+ },
+ "openalex/W3112112332": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4392901637": {
+  "citations": 41,
+  "arxiv": ""
+ },
+ "openalex/W2972191603": {
+  "citations": 25,
+  "arxiv": ""
+ },
+ "openalex/W3162644314": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4312611966": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4317419772": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4405362465": {
+  "citations": 21,
+  "arxiv": ""
+ },
+ "openalex/W4417282057": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4408324779": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7202188201": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7168298684": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7202182230": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2972732109": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W2954209745": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W7135145281": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W7223698789": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7202183089": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2991501519": {
+  "citations": 18,
+  "arxiv": ""
+ },
+ "openalex/W3095646503": {
+  "citations": 117,
+  "arxiv": ""
+ },
+ "openalex/W4387870107": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2950220724": {
+  "citations": 21,
+  "arxiv": ""
+ },
+ "openalex/W4401415117": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W2955197697": {
+  "citations": 57,
+  "arxiv": ""
+ },
+ "openalex/W3128510584": {
+  "citations": 18,
+  "arxiv": ""
+ },
+ "openalex/W7171866128": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4405440224": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W3045859422": {
+  "citations": 31,
+  "arxiv": ""
+ },
+ "openalex/W4290960696": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W7225900461": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7133958662": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7118448386": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4285238980": {
+  "citations": 22,
+  "arxiv": ""
+ },
+ "openalex/W3168096157": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W3128770946": {
+  "citations": 79,
+  "arxiv": ""
+ },
+ "openalex/W2995246750": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W4388624630": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4396594793": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W3180061943": {
+  "citations": 34,
+  "arxiv": ""
+ },
+ "openalex/W4408324648": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W3158519039": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W7202164056": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4412171601": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W7202174936": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4407097852": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4392153502": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4285231048": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W4415125149": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4391620748": {
+  "citations": 29,
+  "arxiv": ""
+ },
+ "openalex/W4290973906": {
+  "citations": 35,
+  "arxiv": ""
+ },
+ "openalex/W3094548458": {
+  "citations": 21,
+  "arxiv": ""
+ },
+ "openalex/W3010167775": {
+  "citations": 30,
+  "arxiv": ""
+ },
+ "openalex/W4392152549": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W3010314539": {
+  "citations": 30,
+  "arxiv": ""
+ },
+ "openalex/W4405975069": {
+  "citations": 18,
+  "arxiv": ""
+ },
+ "openalex/W4384917009": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W4392061703": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4403674536": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W3010483481": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W3121011180": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W4412623484": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4411996765": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4408324588": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4392980180": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4385800974": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4410582323": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W3200156946": {
+  "citations": 31,
+  "arxiv": ""
+ },
+ "openalex/W7160389363": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4389252560": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W4285820479": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W7162504603": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4408324503": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4323065101": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W4225501696": {
+  "citations": 32,
+  "arxiv": ""
+ },
+ "openalex/W4387871011": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4391235297": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W4403722389": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W3185863076": {
+  "citations": 96,
+  "arxiv": ""
+ },
+ "openalex/W3089747630": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W3022467475": {
+  "citations": 18,
+  "arxiv": ""
+ },
+ "openalex/W3093578135": {
+  "citations": 69,
+  "arxiv": ""
+ },
+ "openalex/W3191088682": {
+  "citations": 27,
+  "arxiv": ""
+ },
+ "openalex/W3134086252": {
+  "citations": 70,
+  "arxiv": ""
+ },
+ "openalex/W2998448633": {
+  "citations": 29,
+  "arxiv": ""
+ },
+ "openalex/W4385815466": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W2966983764": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W4390488772": {
+  "citations": 44,
+  "arxiv": ""
+ },
+ "openalex/W4210629624": {
+  "citations": 26,
+  "arxiv": ""
+ },
+ "openalex/W2978793217": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W4406267143": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4285821738": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W4417460431": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4300183833": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W3011143242": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W7117140943": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4315630357": {
+  "citations": 26,
+  "arxiv": ""
+ },
+ "openalex/W4392450010": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W3172562042": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W4293768949": {
+  "citations": 94,
+  "arxiv": ""
+ },
+ "openalex/W3135527146": {
+  "citations": 25,
+  "arxiv": ""
+ },
+ "openalex/W7138878788": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W3160589923": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4406266646": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4416750143": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W2958918498": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7168379983": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4285275564": {
+  "citations": 27,
+  "arxiv": ""
+ },
+ "openalex/W4411639908": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W3083453345": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4395661853": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4401109789": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4386702626": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4392153091": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4407782749": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W7118711174": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4417201806": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4406110342": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4408858641": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4408324639": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W3121424280": {
+  "citations": 40,
+  "arxiv": ""
+ },
+ "openalex/W4298332121": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4413278700": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4413318992": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7160843885": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7125577959": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W7168291988": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4210258469": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4412536520": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3163004904": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4321770615": {
+  "citations": 24,
+  "arxiv": ""
+ },
+ "openalex/W4388040421": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W3045852692": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4402978199": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4412984950": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W4404294010": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W7160839057": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4402159113": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W4387918040": {
+  "citations": 38,
+  "arxiv": ""
+ },
+ "openalex/W3041761423": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W2944705661": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4210766071": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4395661872": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2972586980": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4406857771": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4388040464": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4226191421": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W7155003594": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3046112191": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W7202155825": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4410553100": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3041948739": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4405974766": {
+  "citations": 18,
+  "arxiv": ""
+ },
+ "openalex/W4378804871": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4281381474": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W3206384340": {
+  "citations": 39,
+  "arxiv": ""
+ },
+ "openalex/W4400905935": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W4361981933": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4388078304": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7225815123": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4378901241": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4401907055": {
+  "citations": 23,
+  "arxiv": ""
+ },
+ "openalex/W7214000313": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4402835220": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4388040720": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7214078208": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4300650914": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W3189886891": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W3197991009": {
+  "citations": 21,
+  "arxiv": ""
+ },
+ "openalex/W7225634441": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7226015831": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4402835237": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7204888500": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7131669121": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4317987686": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W2960038668": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4406267108": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4395029044": {
+  "citations": 36,
+  "arxiv": ""
+ },
+ "openalex/W4312564997": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W7168254286": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7155107074": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3124745522": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W7143495832": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4391235342": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4362683604": {
+  "citations": 24,
+  "arxiv": ""
+ },
+ "openalex/W3009862599": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W7163159097": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4413786156": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4392158014": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4389317746": {
+  "citations": 76,
+  "arxiv": ""
+ },
+ "openalex/W4402156274": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W4404411122": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W7172539717": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7133331433": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4395662416": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4226038303": {
+  "citations": 20,
+  "arxiv": ""
+ },
+ "openalex/W7135209891": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3154186608": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4321488271": {
+  "citations": 19,
+  "arxiv": ""
+ },
+ "openalex/W7202186522": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4281553118": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4407247140": {
+  "citations": 35,
+  "arxiv": ""
+ },
+ "openalex/W4400772161": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4408325473": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4376467142": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4395662393": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4388263185": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4313065698": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3131882854": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4399039625": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W7220708325": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7133526125": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4410294668": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W3045923465": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4290996867": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4292231568": {
+  "citations": 30,
+  "arxiv": ""
+ },
+ "openalex/W4312866662": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W4409992449": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W7221534095": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2915652435": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W3120231466": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4402157642": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4416749795": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4285296954": {
+  "citations": 32,
+  "arxiv": ""
+ },
+ "openalex/W2969996100": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W3046896838": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4312747928": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4391791314": {
+  "citations": 33,
+  "arxiv": ""
+ },
+ "openalex/W3123795008": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W3214731185": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W2981873942": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4408241896": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4413267533": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4376464588": {
+  "citations": 74,
+  "arxiv": ""
+ },
+ "openalex/W4296473478": {
+  "citations": 31,
+  "arxiv": ""
+ },
+ "openalex/W4320002968": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W3162730557": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W4407169357": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W3006326325": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4401109808": {
+  "citations": 32,
+  "arxiv": ""
+ },
+ "openalex/W4402155912": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W3092644142": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W2972816306": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W4406266352": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4384028545": {
+  "citations": 18,
+  "arxiv": ""
+ },
+ "openalex/W4414646878": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4285254155": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4411232149": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W3000401555": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W3212588124": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W3167961283": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W3155110107": {
+  "citations": 129,
+  "arxiv": ""
+ },
+ "openalex/W4388110040": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4408016892": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4392616957": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W3119679595": {
+  "citations": 46,
+  "arxiv": ""
+ },
+ "openalex/W4313181212": {
+  "citations": 19,
+  "arxiv": ""
+ },
+ "openalex/W4410582194": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W3041945238": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4399206012": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4395663416": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4407248081": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W7160237527": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4382314990": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W4413469265": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4407450141": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W4406266741": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4395662163": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4317419409": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4315630113": {
+  "citations": 42,
+  "arxiv": ""
+ },
+ "openalex/W4294068607": {
+  "citations": 27,
+  "arxiv": ""
+ },
+ "openalex/W4385695922": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4395663825": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4417282533": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W7128442386": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4290996363": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4394627467": {
+  "citations": 27,
+  "arxiv": ""
+ },
+ "openalex/W4225508513": {
+  "citations": 24,
+  "arxiv": ""
+ },
+ "openalex/W4414798850": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4410582817": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4403422864": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4401879193": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4410583832": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4400647589": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W7143390405": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4378842685": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4392175348": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4312885749": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4281557958": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4385800592": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W3030843968": {
+  "citations": 28,
+  "arxiv": ""
+ },
+ "openalex/W4393241116": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W4312864703": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4402835736": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W7166814414": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W7237261472": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7138900896": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W3160379474": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4403183061": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4393405088": {
+  "citations": 39,
+  "arxiv": ""
+ },
+ "openalex/W4312768540": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W7202156577": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4390534731": {
+  "citations": 25,
+  "arxiv": ""
+ },
+ "openalex/W7155402094": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7118865140": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W7214084491": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4391216316": {
+  "citations": 24,
+  "arxiv": ""
+ },
+ "openalex/W4312503445": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7204785916": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7172012497": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W4210555796": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3203157351": {
+  "citations": 39,
+  "arxiv": ""
+ },
+ "openalex/W3016426477": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4387010681": {
+  "citations": 25,
+  "arxiv": ""
+ },
+ "openalex/W7160315037": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4388040690": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W3009073121": {
+  "citations": 23,
+  "arxiv": ""
+ },
+ "openalex/W3163879725": {
+  "citations": 80,
+  "arxiv": ""
+ },
+ "openalex/W7138949337": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4378365145": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4403296875": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W2946819670": {
+  "citations": 24,
+  "arxiv": ""
+ },
+ "openalex/W4388084750": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4319996487": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W7221825588": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7202192969": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4413109833": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4417438606": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W3041456013": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W7138938913": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7133568521": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4407247864": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3209384658": {
+  "citations": 23,
+  "arxiv": ""
+ },
+ "openalex/W7131372694": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4226220221": {
+  "citations": 22,
+  "arxiv": ""
+ },
+ "openalex/W7125639653": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W7139002087": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7124163520": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7225627989": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7202158202": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4412623466": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4414603987": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4392153147": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W7170382316": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3168983027": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4414538397": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4401871080": {
+  "citations": 22,
+  "arxiv": ""
+ },
+ "openalex/W7203825755": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4392607691": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W2966041773": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W7202165210": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7225789815": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4388145664": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W3121374627": {
+  "citations": 36,
+  "arxiv": ""
+ },
+ "openalex/W4402834041": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7168273946": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3134277744": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4392152342": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4389544954": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4400877500": {
+  "citations": 37,
+  "arxiv": ""
+ },
+ "openalex/W4361988856": {
+  "citations": 23,
+  "arxiv": ""
+ },
+ "openalex/W4410886932": {
+  "citations": 21,
+  "arxiv": ""
+ },
+ "openalex/W4404057541": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4392159254": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W7167819114": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4392152427": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W3041145525": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4312911292": {
+  "citations": 155,
+  "arxiv": ""
+ },
+ "openalex/W3203793316": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W7225641629": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7168254798": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7168299536": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7202262207": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4323529986": {
+  "citations": 21,
+  "arxiv": ""
+ },
+ "openalex/W4407213159": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4401687421": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W7196949873": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7220713771": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7220400694": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7222496205": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3017247169": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4400907452": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W3035977648": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W2908207995": {
+  "citations": 32,
+  "arxiv": ""
+ },
+ "openalex/W3022873828": {
+  "citations": 50,
+  "arxiv": ""
+ },
+ "openalex/W3173000966": {
+  "citations": 72,
+  "arxiv": ""
+ },
+ "openalex/W4312566870": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4399412130": {
+  "citations": 18,
+  "arxiv": ""
+ },
+ "openalex/W3035112734": {
+  "citations": 35,
+  "arxiv": ""
+ },
+ "openalex/W4391235424": {
+  "citations": 19,
+  "arxiv": ""
+ },
+ "openalex/W4407450115": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4323345676": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W4417281869": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W3138551908": {
+  "citations": 30,
+  "arxiv": ""
+ },
+ "openalex/W4402626983": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4321487912": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4405488174": {
+  "citations": 45,
+  "arxiv": ""
+ },
+ "openalex/W4404788722": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4206288952": {
+  "citations": 29,
+  "arxiv": ""
+ },
+ "openalex/W4226228158": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W4414647127": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4385574847": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W3207124381": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4376467143": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W4414647517": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3155465494": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4406267582": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W4411983349": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4210311922": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4378805650": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4399881027": {
+  "citations": 18,
+  "arxiv": ""
+ },
+ "openalex/W4293057637": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W3170737104": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4210539986": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W4403277461": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4404563378": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W7167253697": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4378842392": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W2981095774": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W4410027512": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4413267662": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4379528674": {
+  "citations": 25,
+  "arxiv": ""
+ },
+ "openalex/W4290996464": {
+  "citations": 43,
+  "arxiv": ""
+ },
+ "openalex/W3040952639": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W2972506101": {
+  "citations": 27,
+  "arxiv": ""
+ },
+ "openalex/W4389890839": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W7136063838": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4225414475": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4389544819": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4387883714": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4414499315": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4416019564": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4409917230": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4321608903": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W4309759165": {
+  "citations": 25,
+  "arxiv": ""
+ },
+ "openalex/W4392152827": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4414009143": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W4412605436": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4408182705": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W4416214915": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7127293979": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W7165360291": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4387883712": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4417130889": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4292230723": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4392158110": {
+  "citations": 25,
+  "arxiv": ""
+ },
+ "openalex/W7168251923": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4387870032": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4287891458": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4416189557": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4412623344": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W7117453313": {
+  "citations": 26,
+  "arxiv": ""
+ },
+ "openalex/W4391947416": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4416650107": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W3002166809": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W4404132810": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W7124456361": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4315630250": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4281563775": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7166839282": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4414265905": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4405179774": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4387870875": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W7138833000": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7169783877": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7212142535": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7168171140": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7128539554": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W7171775588": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7128815682": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4290993972": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7169855690": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4315605978": {
+  "citations": 23,
+  "arxiv": ""
+ },
+ "openalex/W4408325689": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4378841991": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W3180409074": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W7150872856": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4281562006": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4387350541": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4392152449": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W3160122794": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4409311212": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4405975572": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7202180394": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4408241912": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W7160503505": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7125800888": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7139139593": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4392158271": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7118173492": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7160414702": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7123353269": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7128644824": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7204827012": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4405975181": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7239867778": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7225911168": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4404132952": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4293057974": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4395680410": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7225855304": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7169569982": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4255410643": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4408324431": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4410584104": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7140699959": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7123362367": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3047464499": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4414538653": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3155492253": {
+  "citations": 21,
+  "arxiv": ""
+ },
+ "openalex/W7202180023": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7214170282": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4290993906": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4414271345": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4365130359": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W7134817171": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4390576635": {
+  "citations": 46,
+  "arxiv": ""
+ },
+ "openalex/W4281392833": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4395662328": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7225075684": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4416922652": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4410986316": {
+  "citations": 18,
+  "arxiv": ""
+ },
+ "openalex/W7223111156": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4395662366": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3035373451": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W3186061932": {
+  "citations": 49,
+  "arxiv": ""
+ },
+ "openalex/W7168298271": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3140310500": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3118481874": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4400112834": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W3097769656": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W3154267259": {
+  "citations": 20,
+  "arxiv": ""
+ },
+ "openalex/W4409990937": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4391952692": {
+  "citations": 32,
+  "arxiv": ""
+ },
+ "openalex/W2981447803": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4388642436": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4400224044": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W7202159434": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4394730924": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4387869729": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4312525912": {
+  "citations": 28,
+  "arxiv": ""
+ },
+ "openalex/W4281391864": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W7202173513": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4404132779": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4403407829": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4413156581": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4398787725": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W4411867049": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W3158126667": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W4402834976": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4380785828": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4417130733": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4380785345": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W2947057365": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W4317795328": {
+  "citations": 26,
+  "arxiv": ""
+ },
+ "openalex/W4392158201": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W3191336322": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W7124945496": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4385062358": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W3201765033": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W7117120063": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4414499317": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W4412610153": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4414165910": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4409641232": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7138854748": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4413925926": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4402156641": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4385938162": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W4286370730": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4395678897": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W2969703599": {
+  "citations": 24,
+  "arxiv": ""
+ },
+ "openalex/W4410582608": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4413785844": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W3202560803": {
+  "citations": 24,
+  "arxiv": ""
+ },
+ "openalex/W3211166096": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4385800647": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4414538949": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4406457501": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4393972583": {
+  "citations": 23,
+  "arxiv": ""
+ },
+ "openalex/W7138937957": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7202242550": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4404411282": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4402834173": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W7161744805": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7139053805": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4400062022": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4401113706": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W7202117217": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4408324642": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4417131113": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4404915398": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4414431996": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4408047725": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4396878059": {
+  "citations": 21,
+  "arxiv": ""
+ },
+ "openalex/W4392175479": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7154603589": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7168287561": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4410583272": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7171852220": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4226296224": {
+  "citations": 19,
+  "arxiv": ""
+ },
+ "openalex/W7164940531": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4409098778": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4407450152": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4405974619": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W2959854494": {
+  "citations": 32,
+  "arxiv": ""
+ },
+ "openalex/W4414221852": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3199775031": {
+  "citations": 35,
+  "arxiv": ""
+ },
+ "openalex/W4394564423": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4226227697": {
+  "citations": 20,
+  "arxiv": ""
+ },
+ "openalex/W4410582294": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4417282257": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4386352505": {
+  "citations": 18,
+  "arxiv": ""
+ },
+ "openalex/W4417284469": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4413156072": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4384080573": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7215099094": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3132962717": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W4415398696": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4383503473": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4388469626": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4411983311": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W7117559066": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7130357943": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4297094911": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W3120466240": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W7223122283": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4395661931": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3130316747": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3018904982": {
+  "citations": 46,
+  "arxiv": ""
+ },
+ "openalex/W4417405378": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4387870292": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7165045373": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7225895475": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4312676953": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4415883598": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4414646995": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7202205135": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2984645398": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W2967307143": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W7140359854": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7138924372": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3028645215": {
+  "citations": 19,
+  "arxiv": ""
+ },
+ "openalex/W3040881132": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W7224475328": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4389545461": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W3108276878": {
+  "citations": 28,
+  "arxiv": ""
+ },
+ "openalex/W3173260252": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4414539023": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4285818743": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4402159768": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4317418714": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W3196827068": {
+  "citations": 25,
+  "arxiv": ""
+ },
+ "openalex/W4409427330": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W4394780640": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W4293075259": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4417471397": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4396877801": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W7138979931": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W2970902166": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W7133298739": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W3002732564": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4402968242": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W3026930241": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4290996559": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W4411725674": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4410852739": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W3133985008": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W2908030439": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4414538783": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W4385800907": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4383899740": {
+  "citations": 22,
+  "arxiv": ""
+ },
+ "openalex/W4399528045": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4411949436": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4409325841": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4210930389": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4312810714": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W4408325436": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4391943866": {
+  "citations": 49,
+  "arxiv": ""
+ },
+ "openalex/W3157008202": {
+  "citations": 32,
+  "arxiv": ""
+ },
+ "openalex/W4391732040": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7161232567": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4392911126": {
+  "citations": 21,
+  "arxiv": ""
+ },
+ "openalex/W4391807642": {
+  "citations": 36,
+  "arxiv": ""
+ },
+ "openalex/W4416650096": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4406267437": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7138928794": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4392158253": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4382203507": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W3184295128": {
+  "citations": 66,
+  "arxiv": ""
+ },
+ "openalex/W4312358840": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W3081984757": {
+  "citations": 21,
+  "arxiv": ""
+ },
+ "openalex/W7118944803": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4413472180": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4414230088": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W7163148001": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4416650111": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4417131494": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7127143940": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3021244594": {
+  "citations": 30,
+  "arxiv": ""
+ },
+ "openalex/W7154358107": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7171527614": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4361982129": {
+  "citations": 19,
+  "arxiv": ""
+ },
+ "openalex/W7125797890": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7214116452": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7134986907": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3043024085": {
+  "citations": 19,
+  "arxiv": ""
+ },
+ "openalex/W4415908320": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7168255961": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7224341998": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7202257352": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7160660588": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7223038042": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7225659757": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4414539266": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7225266977": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7168249345": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7161178513": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4401507917": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W7155103650": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7153127531": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7131107528": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4404565359": {
+  "citations": 19,
+  "arxiv": ""
+ },
+ "openalex/W7214090655": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4414539225": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4415821223": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4390659807": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4387869667": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4398226136": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W4412164400": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W7123340914": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4226466109": {
+  "citations": 42,
+  "arxiv": ""
+ },
+ "openalex/W4410582815": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4400525385": {
+  "citations": 18,
+  "arxiv": ""
+ },
+ "openalex/W4413967381": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4399768426": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4389252631": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W7139078473": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W4412536524": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W3120628887": {
+  "citations": 26,
+  "arxiv": ""
+ },
+ "openalex/W4412795728": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4405488311": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W4312980404": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4408441955": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4404577039": {
+  "citations": 35,
+  "arxiv": ""
+ },
+ "openalex/W2952894823": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4404179908": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W2948126055": {
+  "citations": 23,
+  "arxiv": ""
+ },
+ "openalex/W4392158191": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4403023033": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4395447825": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4416960285": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W2993380703": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W7167929838": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4404132495": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4413394367": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4410583664": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4205956901": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4408609921": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W7204189870": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7138948369": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7164322609": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7138950831": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7225150710": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7118625635": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7202165517": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4411473341": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4378842663": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4414758166": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4286655993": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W2972685470": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2956431674": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7131679320": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7169586240": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7127590684": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7225321228": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2909564327": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W4321487870": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4395447683": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W7213425191": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4211240155": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W7220669115": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4214900052": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W7114909857": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4407213171": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4412404433": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W7131628441": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W3121184614": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4317419671": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4407831738": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W7117125515": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4382407325": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W4360584453": {
+  "citations": 35,
+  "arxiv": ""
+ },
+ "openalex/W4408324397": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4403123066": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4414322063": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W2946700420": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4361988917": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4290996900": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W4361801826": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W3097671271": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W4312191478": {
+  "citations": 20,
+  "arxiv": ""
+ },
+ "openalex/W4392175367": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W7141549033": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7118682981": {
+  "citations": 10,
+  "arxiv": ""
+ },
+ "openalex/W7170149335": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4410536744": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4415124245": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4409985550": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7171395599": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7160089570": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7214612800": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4409883184": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3022728981": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W7154564841": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7154951818": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7154615822": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4417468088": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4417282322": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3028101305": {
+  "citations": 28,
+  "arxiv": ""
+ },
+ "openalex/W4292972160": {
+  "citations": 38,
+  "arxiv": ""
+ },
+ "openalex/W4396766315": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4410581893": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3133725078": {
+  "citations": 16,
+  "arxiv": ""
+ },
+ "openalex/W3095122566": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W3167910659": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4386902771": {
+  "citations": 20,
+  "arxiv": ""
+ },
+ "openalex/W4417051940": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4410738272": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4410553420": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W3135638158": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4361801734": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4394994693": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4299051385": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W7118451100": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7140165742": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4401990831": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4362653388": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4405180032": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W2960489635": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4410537072": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W7140300580": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4392080570": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7241602605": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124470433": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4405975440": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W7166737657": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7223071608": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7161778406": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3139000785": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W7202120479": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4405975209": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7129034855": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4412837158": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4405022999": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7225079231": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7160939325": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7154578956": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7163997232": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7220415382": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3135933069": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W3138952573": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W3138518246": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4388040306": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4403183083": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W4297099709": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W2981819300": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4388040091": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3138795762": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4297099735": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4297099869": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4388040102": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3013502772": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4297099734": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7124148241": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2981623287": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W7124149143": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2969849003": {
+  "citations": 33,
+  "arxiv": ""
+ },
+ "openalex/W4388040026": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7124173768": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2981736120": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4403183143": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4297098488": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W2981931896": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7124138097": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4403182852": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4388039987": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4388074132": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4297099953": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W7124160471": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4388040206": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2981838730": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W2981672570": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W7124170510": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4388080356": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W3136496487": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3210117596": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4403183193": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4403182027": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4297099850": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4388039944": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4297099865": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4388040396": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4297100838": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4403182491": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7124179060": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3137587771": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3210948678": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4403183035": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W2981605690": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W2981778815": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4403183005": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W7124178088": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4297099970": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4403182841": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3208187657": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3209838991": {
+  "citations": 15,
+  "arxiv": ""
+ },
+ "openalex/W4297099596": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4388039955": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4388040250": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124179521": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4403182394": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4388040309": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4388040039": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4297099808": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W3136726131": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4388040129": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4403182620": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4388040016": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2982010830": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W3210164562": {
+  "citations": 8,
+  "arxiv": ""
+ },
+ "openalex/W3138966873": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4403182392": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4403182597": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W7124133368": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4403182456": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W3137718730": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7124170996": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4403182384": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4403182743": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W3137896170": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W4297099738": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4403183495": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4403183511": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4297099626": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124174022": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3209936796": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W4297101192": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4388076834": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4388075399": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W7124147562": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7124224632": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4388040290": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4388091130": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2981930654": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4388076516": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W2981477043": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124142377": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4403181909": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W2981900539": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3210018416": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4388040012": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3208419553": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3137355896": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4297100950": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4403182664": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W7124178708": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3139100249": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4388071120": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3209420279": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4297099888": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W7124160735": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124164035": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3209755936": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2981377607": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W3137646196": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4403183380": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7124130715": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3209066541": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124133975": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3136149485": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W3208317860": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4403182536": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W2982160838": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4388040070": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7124178225": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124171694": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4297099965": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3207090385": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2981714553": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4388083824": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3137831905": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4388040034": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4388040194": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4403183564": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4403182542": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4403183344": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4297099529": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W2981720108": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4297099900": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W2982025646": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W2981772296": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124216415": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3209331766": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W3208227263": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4297099507": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4297100702": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7124158641": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7124147428": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4297099481": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7124182191": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3137293241": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2981381058": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W4388040120": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W7124183691": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4297099770": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7124156008": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3138835393": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W2967811105": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3210308092": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W2981930538": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4388068295": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4388040081": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4297100958": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W2981892972": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7124142373": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2982040370": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W2981828836": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3208071634": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4388040341": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124150884": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2982073271": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124139039": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124178166": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124133588": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124174468": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124191809": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3210902393": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W3183713816": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4403183043": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W3137506825": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2982041614": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4403183456": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W2981693965": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W2982112372": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4388040089": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W3136514308": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4297099877": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4388039926": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3137873447": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W2981510741": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4297100129": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W3208507345": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2981786986": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7124171200": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4297099599": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4388040233": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4403181911": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7124131874": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2981418186": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4297100709": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4388039997": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124162542": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124155496": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4388040167": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2981951964": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3209960041": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3208179750": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4297099802": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W3210529378": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124196300": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4403182685": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4297099750": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W3136668330": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4388075397": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2982231167": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W3209677958": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W4403182480": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W7124152263": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124167496": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2982210127": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7124160238": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4403183064": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3136888374": {
+  "citations": 13,
+  "arxiv": ""
+ },
+ "openalex/W2982111703": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3208438445": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3136951801": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124196039": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124153917": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3208037157": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4403183095": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4297099558": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W2982089210": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3210382781": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4403182795": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W2982144666": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W3136800764": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4297101171": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3209798421": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2981810084": {
+  "citations": 17,
+  "arxiv": ""
+ },
+ "openalex/W3209038210": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4297099743": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4403182380": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4403183166": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W3211254073": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W7124133587": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4403183015": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3210717288": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3136639813": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124133966": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124175488": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7124180949": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3208221628": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4297099755": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3137381062": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124131280": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3210603442": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7124162108": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124167738": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4297099993": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W3137256791": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4297099789": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4297099974": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4388040106": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3210681905": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W3139395503": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W7124159737": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4403183383": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3137886432": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3208146307": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4403182890": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2981536524": {
+  "citations": 6,
+  "arxiv": ""
+ },
+ "openalex/W7124149347": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3210182446": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4403183450": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124174430": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3208539637": {
+  "citations": 9,
+  "arxiv": ""
+ },
+ "openalex/W3138715898": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W3124640920": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W2981627974": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W4297100955": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4403182865": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4403182831": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4297099552": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3209420941": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4388039995": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3139257591": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3139486768": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W3210807849": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4297099682": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4388069227": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4405180574": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3139053060": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7124134522": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4388040249": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4388039976": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124169504": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4297100043": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W2981549096": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W3138292574": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7124156072": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3208348711": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W7124152328": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124148325": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2982205833": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4297099691": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4403182694": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W2982253160": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4297099523": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3208018592": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W2981842358": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W2982158826": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4297099659": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W2981799916": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4297100953": {
+  "citations": 3,
+  "arxiv": ""
+ },
+ "openalex/W2981880101": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W3138026251": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4388084293": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124138672": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4388039990": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4297099942": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124222031": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W2982054688": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7124181333": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4297099882": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4297100139": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W4297099758": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7202204754": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4317642354": {
+  "citations": 27,
+  "arxiv": ""
+ },
+ "openalex/W4312479263": {
+  "citations": 23,
+  "arxiv": ""
+ },
+ "openalex/W4317642594": {
+  "citations": 14,
+  "arxiv": ""
+ },
+ "openalex/W4317642559": {
+  "citations": 12,
+  "arxiv": ""
+ },
+ "openalex/W4410582515": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4317642555": {
+  "citations": 11,
+  "arxiv": ""
+ },
+ "openalex/W7126047241": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4312620876": {
+  "citations": 7,
+  "arxiv": ""
+ },
+ "openalex/W4407248109": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4312777658": {
+  "citations": 5,
+  "arxiv": ""
+ },
+ "openalex/W4210909613": {
+  "citations": 4,
+  "arxiv": ""
+ },
+ "openalex/W4388088238": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4395678861": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4407247988": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4312269287": {
+  "citations": 2,
+  "arxiv": ""
+ },
+ "openalex/W4378841968": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3161524860": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W3181727006": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W4210948370": {
+  "citations": 1,
+  "arxiv": ""
+ },
+ "openalex/W7126034403": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7126066137": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7126075611": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7126116917": {
+  "citations": 0,
+  "arxiv": ""
+ },
+ "openalex/W7220662624": {
+  "citations": 0,
+  "arxiv": ""
+ }
+}

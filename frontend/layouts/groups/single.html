@@ -1,0 +1,30 @@
+{{ define "main" -}}
+{{- $g := index (where (index hugo.Data site.Language.Lang).groups "slug" .Params.key) 0 }}
+{{- with $g.logo }}<figure class="picture logo"><img src="{{ . | relURL }}" alt="{{ $g.name }} logo"></figure>{{ end }}
+{{- with $g.description }}<p>{{ . }}</p>{{ end }}
+{{- with $g.topic }}<p>{{ . }}{{ with $g.topic_source }} <span class="note">(from <a href="{{ . }}">its webpage</a>)</span>{{ end }}</p>{{ end }}
+<p>{{ with $g.tools }}Tools: {{ delimit . ", " }}. {{ end }}{{ with $g.url }}<a href="{{ . }}">Website</a>.{{ end }}{{ with $g.institutions }} Institutions: {{ delimit . ", " }}.{{ end }}</p>
+<p>{{ len $g.members }} listed researcher{{ if ne (len $g.members) 1 }}s{{ end }}, {{ $g.papers }} attack paper{{ if ne (int $g.papers) 1 }}s{{ end }} (shared papers counted once), {{ $g.citations }} citations, and a score of {{ printf "%.2f" $g.score }}.</p>
+{{ partial "award-line.html" (dict "x" $g "who" "groups" "href" "#award-groups") }}
+{{- $members := slice }}{{ range $g.members }}{{ $members = $members | append (index (where (index hugo.Data site.Language.Lang).researchers "slug" .slug) 0) }}{{ end }}
+{{ partial "researcher-table.html" (dict "rows" (sort $members "member_rank") "id" "members-table" "group" false "hide0" true) }}
+<div class="fig-row clear">
+<figure>
+{{ $g.chart | safeHTML }}
+<figcaption>The group's attack papers per year, by CSRankings field (a paper with several members counts once).</figcaption>
+</figure>
+<figure>
+{{ $g.pie | safeHTML }}
+<figcaption>The group's attack papers by primary area, largest first (clockwise from the top).</figcaption>
+</figure>
+</div>
+<h2>Topics</h2>
+<ul class="area-counts">
+{{- $multi := gt (len (index hugo.Data site.Language.Lang).meta.areas) 1 }}
+{{- range (index hugo.Data site.Language.Lang).meta.topics }}{{ $n := index $g.topics .key }}{{ if $n }}
+	<li><a href="{{ printf "topics/%s/" .key | relLangURL }}">{{ if $multi }}{{ (index (where (index hugo.Data site.Language.Lang).meta.areas "key" .area) 0).name }}: {{ end }}{{ .name }}</a>: {{ $n }}</li>
+{{- end }}{{ end }}
+</ul>
+<h2>Papers</h2>
+{{ partial "paper-list.html" (dict "papers" $g.paper_list "tools" true) }}
+{{- end }}

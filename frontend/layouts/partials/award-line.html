@@ -1,0 +1,2 @@
+{{- $x := .x }}
+{{- if $x.awards }}<p>{{ $x.awards }} best paper award{{ if ne (int $x.awards) 1 }}s{{ end }} 🏆: {{ if $x.award_tied }}tied {{ end }}#{{ $x.award_place }} of the {{ $x.award_of }} {{ .who }} with one, all years (<a href="{{ .href | relLangURL }}">table</a>).</p>{{ end }}

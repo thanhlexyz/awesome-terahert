@@ -1,0 +1,169 @@
+baseURL = '/'
+locale = 'en-us'
+defaultContentLanguage = 'all'
+defaultContentLanguageInSubdir = false
+title = 'Awesome Terahertz'
+disableKinds = ['taxonomy', 'term', 'rss']
+
+[params]
+  hidden = []
+  local = true
+  repository = 'thanhlexyz/awesome-terahert'
+
+[languages.all]
+  weight = 1
+  locale = 'en-us'
+  [languages.all.params]
+    short = 'THz'
+    title = 'THz Comms, Indoor and ISAC'
+    what = 'terahertz communications and systems, indoor terahertz propagation and channel modeling, and terahertz integrated sensing and communications (ISAC)'
+    description = 'Tracking papers, researchers and groups on terahertz communications and systems, indoor terahertz propagation and channel modeling, and terahertz integrated sensing and communications (ISAC) at top IEEE journals and conferences since 2019.'
+
+[languages.thz-indoor]
+  weight = 2
+  locale = 'en-us'
+  [languages.thz-indoor.params]
+    short = 'THz'
+    title = 'THz Comms and Indoor'
+    what = 'terahertz communications and systems, and indoor terahertz propagation and channel modeling'
+    description = 'Tracking papers, researchers and groups on terahertz communications and systems, and indoor terahertz propagation and channel modeling at top IEEE journals and conferences since 2019.'
+
+[languages.thz-isac]
+  weight = 3
+  locale = 'en-us'
+  [languages.thz-isac.params]
+    short = 'THz'
+    title = 'THz Comms and ISAC'
+    what = 'terahertz communications and systems, and terahertz integrated sensing and communications (ISAC)'
+    description = 'Tracking papers, researchers and groups on terahertz communications and systems, and terahertz integrated sensing and communications (ISAC) at top IEEE journals and conferences since 2019.'
+
+[languages.indoor-isac]
+  weight = 4
+  locale = 'en-us'
+  [languages.indoor-isac.params]
+    short = 'THz'
+    title = 'Indoor and ISAC'
+    what = 'indoor terahertz propagation and channel modeling, and terahertz integrated sensing and communications (ISAC)'
+    description = 'Tracking papers, researchers and groups on indoor terahertz propagation and channel modeling, and terahertz integrated sensing and communications (ISAC) at top IEEE journals and conferences since 2019.'
+
+[languages.thz]
+  weight = 5
+  locale = 'en-us'
+  [languages.thz.params]
+    short = 'THz Comms'
+    title = 'THz Comms'
+    what = 'terahertz communications and systems'
+    description = 'Tracking papers, researchers and groups on terahertz communications and systems at top IEEE journals and conferences since 2019.'
+
+[languages.indoor]
+  weight = 6
+  locale = 'en-us'
+  [languages.indoor.params]
+    short = 'Indoor'
+    title = 'Indoor'
+    what = 'indoor terahertz propagation and channel modeling'
+    description = 'Tracking papers, researchers and groups on indoor terahertz propagation and channel modeling at top IEEE journals and conferences since 2019.'
+
+[languages.isac]
+  weight = 7
+  locale = 'en-us'
+  [languages.isac.params]
+    short = 'ISAC'
+    title = 'ISAC'
+    what = 'terahertz integrated sensing and communications (ISAC)'
+    description = 'Tracking papers, researchers and groups on terahertz integrated sensing and communications (ISAC) at top IEEE journals and conferences since 2019.'
+
+[[module.mounts]]
+  source = 'content'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['**']
+[[module.mounts]]
+  source = 'generated/all'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['all']
+
+[[module.mounts]]
+  source = 'generated/thz-indoor'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['thz-indoor']
+
+[[module.mounts]]
+  source = 'generated/thz-isac'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['thz-isac']
+
+[[module.mounts]]
+  source = 'generated/indoor-isac'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['indoor-isac']
+
+[[module.mounts]]
+  source = 'generated/thz'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['thz']
+
+[[module.mounts]]
+  source = 'generated/indoor'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['indoor']
+
+[[module.mounts]]
+  source = 'generated/isac'
+  target = 'content'
+  [module.mounts.sites.matrix]
+    languages = ['isac']
+[[module.mounts]]
+  source = 'layouts'
+  target = 'layouts'
+[[module.mounts]]
+  source = 'static'
+  target = 'static'
+[[module.mounts]]
+  source = 'data'
+  target = 'data'
+[[module.mounts]]
+  source = 'assets'
+  target = 'assets'
+
+[[menus.main]]
+  name = 'Groups'
+  identifier = 'groups'
+  pageRef = '/'
+  weight = 1
+[[menus.main]]
+  name = 'Researchers'
+  identifier = 'researchers'
+  pageRef = '/researchers'
+  weight = 2
+[[menus.main]]
+  name = 'Collaboration'
+  identifier = 'collaboration'
+  pageRef = '/collaboration'
+  weight = 3
+[[menus.main]]
+  name = 'Topics'
+  identifier = 'topics'
+  pageRef = '/topics'
+  weight = 4
+[[menus.main]]
+  name = 'Papers'
+  identifier = 'papers'
+  pageRef = '/papers'
+  weight = 5
+[[menus.main]]
+  name = 'Conferences'
+  identifier = 'conferences'
+  pageRef = '/conferences'
+  weight = 6
+[[menus.main]]
+  name = 'About'
+  identifier = 'about'
+  pageRef = '/about'
+  weight = 7

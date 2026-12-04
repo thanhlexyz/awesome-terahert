@@ -1,0 +1,3 @@
+{{- if not (in (site.Params.hidden | default slice) "researchers") }}<a href="{{ printf "researchers/%s/" .slug | relLangURL }}"{{ with .title }} title="{{ . }}"{{ end }}>{{ .name }}</a>
+{{- else if .group }}<a href="{{ printf "groups/%s/" .group | relLangURL }}"{{ with .title }} title="{{ . }}"{{ end }}>{{ .name }}</a>
+{{- else }}{{ .name }}{{ end -}}
