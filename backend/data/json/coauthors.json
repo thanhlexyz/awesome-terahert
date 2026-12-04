@@ -1,7 +1,7 @@
 {
  "components": [
   {
-   "size": 927,
+   "size": 926,
    "members": [
     "a-g-pino",
     "a-ozan-bicen",
@@ -556,7 +556,6 @@
     "oliver-stiewe",
     "omid-semiari",
     "orestis-koutsos",
-    "osamu-muta",
     "oskars-ozolins",
     "oupeng-li",
     "ozgur-gurbuz",
@@ -1891,7 +1890,7 @@
    ]
   },
   {
-   "size": 23,
+   "size": 22,
    "members": [
     "aditya-s-rajasekaran",
     "ali-gorcin",
@@ -1902,7 +1901,6 @@
     "halim-yan-komeroglu",
     "hamza-umit-sokun",
     "hasan-nay-r",
-    "kenta-umebayashi",
     "khaled-humadi",
     "khalid-a-qaraqe",
     "kursat-tekb-y-k",
@@ -3634,7 +3632,7 @@
   },
   "akifumi-kasamatsu": {
    "name": "Akifumi Kasamatsu",
-   "group": "takeshi-matsumura",
+   "group": "iwao-hosako",
    "pids": [
     "A5015167716"
    ],
@@ -4323,7 +4321,7 @@
   },
   "anirban-ghosh": {
    "name": "Anirban Ghosh",
-   "group": "minseok-kim",
+   "group": "anirban-ghosh",
    "pids": [
     "A5091189014"
    ],
@@ -4401,7 +4399,7 @@
   },
   "arata-ogaki": {
    "name": "Arata Ogaki",
-   "group": "ingmar-kallfass",
+   "group": "tetsuya-kawanishi",
    "pids": [
     "A5107806576"
    ],
@@ -4838,7 +4836,7 @@
   },
   "bo-kum-jung": {
    "name": "Bo Kum Jung",
-   "group": "thomas-kurner",
+   "group": "bo-kum-jung",
    "pids": [
     "A5047675151"
    ],
@@ -5757,7 +5755,7 @@
   },
   "daiki-ichikawa": {
    "name": "Daiki Ichikawa",
-   "group": "masayuki-fujita",
+   "group": "tadao-nagatsuma",
    "pids": [
     "A5060732140"
    ],
@@ -6475,7 +6473,7 @@
   },
   "elmahedi-mahalal": {
    "name": "Elmahedi Mahalal",
-   "group": "nei-kato",
+   "group": "mostafa-m-fouda",
    "pids": [
     "A5060819430"
    ],
@@ -6637,7 +6635,7 @@
   },
   "eslam-hasan": {
    "name": "Eslam Hasan",
-   "group": "nei-kato",
+   "group": "mostafa-m-fouda",
    "pids": [
     "A5102590428"
    ],
@@ -6886,7 +6884,7 @@
   },
   "fengxiao-tang": {
    "name": "Fengxiao Tang",
-   "group": "nei-kato",
+   "group": "fengxiao-tang",
    "pids": [
     "A5007662359"
    ],
@@ -6989,7 +6987,7 @@
   },
   "gabor-fodor": {
    "name": "Gábor Fodor",
-   "group": "tadao-nagatsuma",
+   "group": "gabor-fodor",
    "pids": [
     "A5016692893"
    ],
@@ -8006,7 +8004,7 @@
   },
   "hidemasa-yamane": {
    "name": "Hidemasa Yamane",
-   "group": "masayuki-fujita",
+   "group": "hidemasa-yamane",
    "pids": [
     "A5077394402"
    ],
@@ -10455,7 +10453,7 @@
   },
   "keizo-inagaki": {
    "name": "Keizo Inagaki",
-   "group": "ingmar-kallfass",
+   "group": "iwao-hosako",
    "pids": [
     "A5109420028"
    ],
@@ -10475,16 +10473,6 @@
    "papers": [
     "openalex/W4415594454",
     "openalex/W7202262207"
-   ]
-  },
-  "kenta-umebayashi": {
-   "name": "Kenta Umebayashi",
-   "group": "nizar-zorba",
-   "pids": [
-    "A5076133663"
-   ],
-   "papers": [
-    "openalex/W4210258469"
    ]
   },
   "keping-long": {
@@ -10885,7 +10873,7 @@
   },
   "lei-liu-a5100349496": {
    "name": "Lei Liu",
-   "group": "celimuge-wu",
+   "group": "qingqi-pei",
    "pids": [
     "A5100349496"
    ],
@@ -11727,7 +11715,7 @@
   },
   "masayuki-fujita": {
    "name": "Masayuki Fujita",
-   "group": "masayuki-fujita",
+   "group": "tadao-nagatsuma",
    "pids": [
     "A5005851455"
    ],
@@ -12173,7 +12161,7 @@
   },
   "ming-zhao": {
    "name": "Ming Zhao",
-   "group": "nei-kato",
+   "group": "fengxiao-tang",
    "pids": [
     "A5077996394"
    ],
@@ -12184,7 +12172,7 @@
   },
   "minghe-mao": {
    "name": "Minghe Mao",
-   "group": "minghe-mao",
+   "group": "minseok-kim",
    "pids": [
     "A5068250396"
    ],
@@ -12285,7 +12273,7 @@
   },
   "minoru-inomata": {
    "name": "Minoru Inomata",
-   "group": "satoshi-suyama",
+   "group": "motoharu-sasaki",
    "pids": [
     "A5103237875"
    ],
@@ -12496,7 +12484,7 @@
   },
   "mostafa-m-fouda": {
    "name": "Mostafa M. Fouda",
-   "group": "nei-kato",
+   "group": "mostafa-m-fouda",
    "pids": [
     "A5068882573"
    ],
@@ -12547,7 +12535,7 @@
   },
   "muhammad-ismail": {
    "name": "Muhammad Ismail",
-   "group": "nei-kato",
+   "group": "mostafa-m-fouda",
    "pids": [
     "A5077148915"
    ],
@@ -12802,7 +12790,7 @@
   },
   "nguyen-h-ngo": {
    "name": "Nguyen H. Ngo",
-   "group": "masayuki-fujita",
+   "group": "tadao-nagatsuma",
    "pids": [
     "A5076530161"
    ],
@@ -13155,16 +13143,6 @@
     "openalex/W4380839024",
     "openalex/W4410553351",
     "openalex/W4410584119"
-   ]
-  },
-  "osamu-muta": {
-   "name": "Osamu Muta",
-   "group": "chau-yuen",
-   "pids": [
-    "A5063434011"
-   ],
-   "papers": [
-    "openalex/W4381785932"
    ]
   },
   "oscar-quevedo-teruel": {
@@ -13743,7 +13721,7 @@
   },
   "qingqi-pei": {
    "name": "Qingqi Pei",
-   "group": "celimuge-wu",
+   "group": "qingqi-pei",
    "pids": [
     "A5065373445"
    ],
@@ -14367,7 +14345,7 @@
   },
   "ryotaro-taniguchi": {
    "name": "Ryotaro Taniguchi",
-   "group": "satoshi-suyama",
+   "group": "motoharu-sasaki",
    "pids": [
     "A5066408160"
    ],
@@ -15163,7 +15141,7 @@
   },
   "shintaro-hisatake": {
    "name": "Shintaro Hisatake",
-   "group": "ingmar-kallfass",
+   "group": "shintaro-hisatake",
    "pids": [
     "A5028489380"
    ],
@@ -15277,7 +15255,7 @@
   },
   "shuichi-murakami": {
    "name": "Shuichi Murakami",
-   "group": "masayuki-fujita",
+   "group": "hidemasa-yamane",
    "pids": [
     "A5122992361"
    ],
@@ -15298,7 +15276,7 @@
   },
   "shuya-iwamatsu": {
    "name": "Shuya Iwamatsu",
-   "group": "tadao-nagatsuma",
+   "group": "andreas-stohr",
    "pids": [
     "A5046181703"
    ],
@@ -15645,7 +15623,7 @@
   },
   "suheng-tian": {
    "name": "Suheng Tian",
-   "group": "celimuge-wu",
+   "group": "qingqi-pei",
    "pids": [
     "A5111340681"
    ],
@@ -16807,7 +16785,7 @@
   },
   "wataru-yamada": {
    "name": "Wataru Yamada",
-   "group": "satoshi-suyama",
+   "group": "motoharu-sasaki",
    "pids": [
     "A5020005439"
    ],
@@ -16977,7 +16955,7 @@
   },
   "weijie-gao": {
    "name": "Weijie Gao",
-   "group": "withawat-withayachumnankul",
+   "group": "weijie-gao",
    "pids": [
     "A5056549178"
    ],
@@ -17846,7 +17824,7 @@
   },
   "xiongbin-yu": {
    "name": "Xiongbin Yu",
-   "group": "tadao-nagatsuma",
+   "group": "xiongbin-yu",
    "pids": [
     "A5017564366"
    ],
@@ -17988,7 +17966,7 @@
   },
   "xun-yuan": {
    "name": "Xun Yuan",
-   "group": "nei-kato",
+   "group": "fengxiao-tang",
    "pids": [
     "A5101716848"
    ],
@@ -18518,7 +18496,7 @@
   },
   "ying-ju": {
    "name": "Ying Ju",
-   "group": "celimuge-wu",
+   "group": "qingqi-pei",
    "pids": [
     "A5068659230"
    ],
@@ -18788,7 +18766,7 @@
   },
   "yoshiaki-amano": {
    "name": "Yoshiaki Amano",
-   "group": "yoshiaki-amano",
+   "group": "takahiro-hayashi",
    "pids": [
     "A5102147420"
    ],
@@ -18810,7 +18788,7 @@
   },
   "yoshiharu-yamada": {
    "name": "Yoshiharu Yamada",
-   "group": "masayuki-fujita",
+   "group": "hidemasa-yamane",
    "pids": [
     "A5102109790"
    ],
@@ -18821,7 +18799,7 @@
   },
   "yoshio-kunisawa": {
    "name": "Yoshio Kunisawa",
-   "group": "yoshiaki-amano",
+   "group": "takahiro-hayashi",
    "pids": [
     "A5048644300"
    ],
@@ -19738,7 +19716,7 @@
   },
   "zi-yang-wu": {
    "name": "Zi-Yang Wu",
-   "group": "nei-kato",
+   "group": "mostafa-m-fouda",
    "pids": [
     "A5029956797"
    ],
@@ -26946,13 +26924,6 @@
   },
   {
    "a": "chau-yuen",
-   "b": "osamu-muta",
-   "papers": [
-    "openalex/W4381785932"
-   ]
-  },
-  {
-   "a": "chau-yuen",
    "b": "songjie-yang",
    "papers": [
     "openalex/W4392901637"
@@ -28135,13 +28106,6 @@
    "b": "merouane-abdelkader-debbah",
    "papers": [
     "openalex/W3122493329"
-   ]
-  },
-  {
-   "a": "chongwen-huang",
-   "b": "osamu-muta",
-   "papers": [
-    "openalex/W4381785932"
    ]
   },
   {
@@ -33471,13 +33435,6 @@
    "b": "zheng-chu",
    "papers": [
     "openalex/W7139078473"
-   ]
-  },
-  {
-   "a": "gangcan-sun",
-   "b": "osamu-muta",
-   "papers": [
-    "openalex/W4381785932"
    ]
   },
   {
@@ -43993,20 +43950,6 @@
    ]
   },
   {
-   "a": "kenta-umebayashi",
-   "b": "nizar-zorba",
-   "papers": [
-    "openalex/W4210258469"
-   ]
-  },
-  {
-   "a": "kenta-umebayashi",
-   "b": "saud-althunibat",
-   "papers": [
-    "openalex/W4210258469"
-   ]
-  },
-  {
    "a": "keping-long",
    "b": "victor-c-m-leung",
    "papers": [
@@ -49650,20 +49593,6 @@
    "b": "varvara-v-elesina",
    "papers": [
     "openalex/W4410584119"
-   ]
-  },
-  {
-   "a": "osamu-muta",
-   "b": "wanming-hao",
-   "papers": [
-    "openalex/W4381785932"
-   ]
-  },
-  {
-   "a": "osamu-muta",
-   "b": "wencai-yan",
-   "papers": [
-    "openalex/W4381785932"
    ]
   },
   {

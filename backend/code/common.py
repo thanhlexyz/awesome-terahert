@@ -375,15 +375,15 @@ _COUNTRY_HINTS = [
     ("CY", r"limassol|cyprus"),
     ("CN", r"national university of defense technology|\bnudt\b|southwest university|nanchang|chinese academy|peking|tsinghua|nanjing|east china normal|\becnu\b|zhejiang|shanghai|fudan|wuhan|"
            r"beijing|harbin|sun yat-sen|huazhong|xi'an|xidian|nankai|tianjin|sichuan|shenzhen|hunan|southeast university|uestc|electronic science and technology|"
-           r"university of science and technology of china|\bustc\b|alibaba|baidu|tencent|huawei|beihang|jilin|dalian|xiamen|chongqing|hangzhou|southern university of science|bupt|posts and telecommunications"),
+           r"university of science and technology of china|\bustc\b|alibaba|baidu|tencent|huawei|beihang|jilin|dalian|xiamen|chongqing|hangzhou|southern university of science|bupt|posts and telecommunications|peng cheng|central south university"),
     ("HK", r"hong kong|\bhku\b|\bhkust\b|\bcuhk\b|\bcityu\b|\bpolyu\b"),
     ("TW", r"taiwan|national tsing hua|academia sinica|chiao tung|yang ming|cheng kung"),
     ("SG", r"singapore|\bnus\b|nanyang|\bntu\b|\bsmu\b|\bsutd\b|a\*star"),
     ("AU", r"melbourne|sydney|monash|\banu\b|australian national|queensland|adelaide|unsw|csiro|data61|deakin|western australia|macquarie"),
     ("CA", r"toronto|waterloo|simon fraser|british columbia|\bubc\b|mcgill|montr[eé]al|alberta|ottawa|carleton|calgary|concordia|polytechnique"),
     ("KR", r"kaist|seoul|korea|yonsei|postech|sungkyunkwan|etri|samsung|hanyang|gist|dgist|unist"),
-    ("JP", r"tokyo|kyoto|nict|national institute of information and communications|osaka|kyushu|riken|tohoku|nagoya|japan|ntt|kddi|fujitsu|nec|mitsubishi|waseda|keio|niigata|chiba|hiroshima|hokkaido|tsukuba|electro-communications"),
-    ("IN", r"\biit\b|indian institute|bangalore|bengaluru|iisc|delhi|mumbai|madras|kharagpur|kanpur|roorkee|hyderabad"),
+    ("JP", r"tokyo|kyoto|nict|national institute of information and communications|osaka|kyushu|riken|tohoku|nagoya|japan|ntt|kddi|fujitsu|nec|mitsubishi|waseda|keio|niigata|chiba|gifu|hiroshima|hokkaido|tsukuba|electro-communications"),
+    ("IN", r"\biit\b|indian institute|bangalore|bengaluru|iisc|delhi|mumbai|madras|kharagpur|kanpur|roorkee|hyderabad|srm university|andhra pradesh"),
     ("IT", r"verona|genoa|genova|padua|padova|venice|venezia|milano|milan|politecnico|roma|rome|torino|turin\b|pisa|bologna|trento|napoli|naples|siena|florence"),
     ("ES", r"madrid|barcelona|imdea|valencia|carlos iii|catalunya|malaga|vigo|sevilla|zaragoza"),
     ("US", r"\buiuc\b|stanford|carnegie mellon|\bcmu\b|illinois|berkeley|university of california|\bucla\b|\bucsd\b|uc san diego|princeton|harvard|columbia university|cornell|duke|purdue|penn state|"

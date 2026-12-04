@@ -15,7 +15,7 @@ undecided,A5100402741,Zhenxing Wang,,2,0,0,2025,2025,TMTT 1; T-TST 1,,,Quasi-Opt
 "on the roster, below 2 papers",A5073439066,Fredrik Tufvesson,fredrik-tufvesson,1,1,0,2024,2024,ComMag 1,,,Toward 6G with Terahertz Communications: Understanding the Propagation Channels
 "on the roster, below 2 papers",A5068479157,Haijian Sun,philip-v-orlik,1,1,0,2025,2025,GLOBECOM 1,,,Terahertz Spatial Wireless Channel Modeling with Radio Radiance Field
 "on the roster, below 2 papers",A5024064810,Idelfonso Tafur Monroy,idelfonso-tafur-monroy,1,1,0,2021,2021,T-TST 1,,,Highly Tunable Heterodyne Sub-THz Wireless Link Entirely Based on Optoelectronics
-"on the roster, below 2 papers",A5014546832,Iwao Hosako,iwao-hosako,1,1,0,2020,2020,ComMag 1,,,IEEE 802.15.3d: First Standardization Efforts for Sub-Terahertz Band Communications toward 6G
+"on the roster, below 2 papers",A5014546832,Iwao Hosako,iwao-hosako,1,1,0,2020,2020,ComMag 1,National Institute of Information and Communications Technology (NICT),https://www2.nict.go.jp/ttrc/,IEEE 802.15.3d: First Standardization Efforts for Sub-Terahertz Band Communications toward 6G
 "on the roster, below 2 papers",A5049281798,Jia Du,jia-du,1,1,0,2023,2023,TAP 1,,,A 180-GHz to 220-GHz Wideband Transmitarray With Wide-Angle Beam Steering for Intersatellite Communications
 "on the roster, below 2 papers",A5004181029,Jiandong Li,jiandong-li,1,1,0,2023,2023,TWC 1,,,Multi-User Orbital Angular Momentum Based Terahertz Communications
 "on the roster, below 2 papers",A5008162410,Jie Xu,jie-xu,1,1,0,2023,2023,GLOBECOM 1,,,Near-Field 3D Localization via MIMO Radar: Cramér-Rao Bound and Estimator Design
@@ -115,7 +115,7 @@ undecided,A5100402741,Zhenxing Wang,,2,0,0,2025,2025,TMTT 1; T-TST 1,,,Quasi-Opt
 "on the roster, below 2 papers",A5026448728,Haris Gacanin,haris-gacanin,1,0,0,2023,2023,JSAC 1,,,Beamforming Analysis and Design for Wideband THz Reconfigurable Intelligent Surface Communications
 "on the roster, below 2 papers",A5089353953,Harvey E. Beere,harvey-e-beere,1,0,0,2022,2022,T-TST 1,,,Terahertz Metamaterial Optoelectronic Modulators With GHz Reconfiguration Speed
 "on the roster, below 2 papers",A5082563150,Hing Cheung So,michail-matthaiou,1,0,0,2026,2026,TCOM 1,,,Stochastic Analysis of Cramér-Rao Lower Bound for Positioning in mmWave-THz HetNets
-"on the roster, below 2 papers",A5110471906,Homare Murakami,takeshi-matsumura,1,0,0,2022,2022,PIMRC 1,,,Design of Radio Wave Visualization System for Office Planners and Verification of Propagation Area Visualization
+"on the roster, below 2 papers",A5110471906,Homare Murakami,takeshi-matsumura,1,0,0,2022,2022,PIMRC 1,National Institute of Information and Communications Technology (NICT),https://www2.nict.go.jp/wslab/,Design of Radio Wave Visualization System for Office Planners and Verification of Propagation Area Visualization
 "on the roster, below 2 papers",A5033949626,Hong Jiang,hong-jiang,1,0,0,2026,2026,TCOM 1,,,Side-Information-Aided Deep Unfolding Network for Hybrid-Field Channel Estimation of Wideband Terahertz Ultra-Massive MIMO Systems
 "on the roster, below 2 papers",A5100671915,Hongqi Zhang,hongqi-zhang-a5100671915,1,0,0,2025,2025,TMTT 1,,,Photonic Chirp Spread Spectrum THz-ISAC: Constraints and Design Considerations
 "on the roster, below 2 papers",A5068782412,Hongyang Du,thomas-kurner,1,0,1,2022,2022,TCOM 1,,,Performance and Optimization of Reconfigurable Intelligent Surface Aided THz Communications
@@ -136,9 +136,9 @@ undecided,A5100402741,Zhenxing Wang,,2,0,0,2025,2025,TMTT 1; T-TST 1,,,Quasi-Opt
 "on the roster, below 2 papers",A5013208033,Junjie Long,junjie-long,1,0,0,2026,2026,TMTT 1,,,D-Band Broadband Quadrature U2B Power Divider Network With LLM-Based Adaptive Optimization
 "on the roster, below 2 papers",A5114134348,K. Nagasawa,k-nagasawa,1,0,0,2026,2026,T-TST 1,,,Impact of Rain Scattering on Spatial Isolation in Terahertz Space-Division Multiplexing
 "on the roster, below 2 papers",A5040774752,Kaien Zhang,chuan-du,1,0,1,2023,2023,TWC 1,,,A Non-Reciprocal Channel Model for THz Asymmetric Massive MIMO Systems
-"on the roster, below 2 papers",A5157078178,Kazuya Takashima,takeshi-matsumura,1,0,1,2026,2026,VTC 1,,,Experimental Evaluation of OFDM-Based THz Communications in the 300 GHz Band using LDPC and Turbo Codes
+"on the roster, below 2 papers",A5157078178,Kazuya Takashima,takeshi-matsumura,1,0,1,2026,2026,VTC 1,National Institute of Information and Communications Technology (NICT),https://www2.nict.go.jp/wslab/,Experimental Evaluation of OFDM-Based THz Communications in the 300 GHz Band using LDPC and Turbo Codes
 "on the roster, below 2 papers",A5100984422,Keita Kuriyama,keita-kuriyama,1,0,1,2025,2025,VTC 1,,,Indoor Coverage Experiment with Beam Steering and Hybrid-DNN demodulator on Sub-THz Transmission Under Hardware Impairment
-"on the roster, below 2 papers",A5076133663,Kenta Umebayashi,nizar-zorba,1,0,0,2021,2021,GLOBECOM 1,,,Resource Allocation in THz-based Subcarrier Index Modulation Systems for Mobile Users
+"on the roster, below 2 papers",A5076133663,Kenta Umebayashi,kenta-umebayashi,1,0,0,2021,2021,GLOBECOM 1,Tokyo University of Agriculture and Technology,https://sites.google.com/site/umebayashilab/,Resource Allocation in THz-based Subcarrier Index Modulation Systems for Mobile Users
 "on the roster, below 2 papers",A5112424254,Kunihisa Jitsuno,kunihisa-jitsuno,1,0,0,2026,2026,T-TST 1,,,Impact of Rain Scattering on Spatial Isolation in Terahertz Space-Division Multiplexing
 "on the roster, below 2 papers",A5052163655,L. Häring,andreas-czylwik,1,0,0,2024,2024,VTC 1,,,Volterra-Based Machine Learning Compensation of Non-Linear Distortions in an Optoelectronic Terahertz Communication System
 "on the roster, below 2 papers",A5039079183,Lars Liebermeister,robert-b-kohlhaas,1,0,0,2025,2025,T-TST 1,,,Ultra-Broadband Photonic Receiver for (Sub-) THz Communication Between 100 and 600 GHz Enabling Line Rates Up to 84 Gbit/s
@@ -154,7 +154,7 @@ undecided,A5100402741,Zhenxing Wang,,2,0,0,2025,2025,TMTT 1; T-TST 1,,,Quasi-Opt
 "on the roster, below 2 papers",A5122998686,Malte Dornieden,jan-stake,1,0,0,2026,2026,T-TST 1,,,Suspended Stripline on Silicon-Membrane for Integrated Terahertz Couplers
 "on the roster, below 2 papers",A5123002297,Manato Yamada,manato-yamada,1,0,0,2026,2026,T-TST 1,,,Impact of Rain Scattering on Spatial Isolation in Terahertz Space-Division Multiplexing
 "on the roster, below 2 papers",A5109567901,Martin A. Schell,martin-a-schell,1,0,0,2025,2025,T-TST 1,,,Ultra-Broadband Photonic Receiver for (Sub-) THz Communication Between 100 and 600 GHz Enabling Line Rates Up to 84 Gbit/s
-"on the roster, below 2 papers",A5003628976,Masafumi Moriyama,takeshi-matsumura,1,0,0,2026,2026,VTC 1,,,Experimental Evaluation of OFDM-Based THz Communications in the 300 GHz Band using LDPC and Turbo Codes
+"on the roster, below 2 papers",A5003628976,Masafumi Moriyama,takeshi-matsumura,1,0,0,2026,2026,VTC 1,National Institute of Information and Communications Technology (NICT),https://www2.nict.go.jp/wslab/,Experimental Evaluation of OFDM-Based THz Communications in the 300 GHz Band using LDPC and Turbo Codes
 "on the roster, below 2 papers",A5157304069,Masataka Sugiyama,masataka-sugiyama,1,0,0,2026,2026,T-TST 1,,,Impact of Rain Scattering on Spatial Isolation in Terahertz Space-Division Multiplexing
 "on the roster, below 2 papers",A5123040159,Matthew Larsson,withawat-withayachumnankul,1,0,0,2026,2026,T-TST 1,,,All-Dielectric Frequency-Diverse Terahertz Antenna for Multi-Source Direction-of-Arrival Estimation
 "on the roster, below 2 papers",A5042878656,Matthias Kahl,p-haring-bolivar,1,0,0,2023,2023,T-TST 1,,,Defect Detection in Bidirectional Glass Fabric Reinforced Thermoplastics Based on 3-D-THz Imaging
@@ -173,7 +173,7 @@ undecided,A5100402741,Zhenxing Wang,,2,0,0,2025,2025,TMTT 1; T-TST 1,,,Quasi-Opt
 "on the roster, below 2 papers",A5060198057,Nick van Rooijen,nuria-llombart,1,0,1,2024,2024,TAP 1,,,A Core-Shell Lens for Antenna On-Package Integration at D-Band
 "on the roster, below 2 papers",A5008650571,Nikita W. Almond,nikita-w-almond,1,0,0,2022,2022,T-TST 1,,,Terahertz Metamaterial Optoelectronic Modulators With GHz Reconfiguration Speed
 "on the roster, below 2 papers",A5035790393,Oliver Stiewe,robert-b-kohlhaas,1,0,0,2025,2025,T-TST 1,,,Ultra-Broadband Photonic Receiver for (Sub-) THz Communication Between 100 and 600 GHz Enabling Line Rates Up to 84 Gbit/s
-"on the roster, below 2 papers",A5063434011,Osamu Muta,chau-yuen,1,0,0,2023,2023,JSAC 1,,,Beamforming Analysis and Design for Wideband THz Reconfigurable Intelligent Surface Communications
+"on the roster, below 2 papers",A5063434011,Osamu Muta,osamu-muta,1,0,0,2023,2023,JSAC 1,Kyushu University,https://sites.google.com/a/ejust.kyushu-u.ac.jp/muta-e/,Beamforming Analysis and Design for Wideband THz Reconfigurable Intelligent Surface Communications
 "on the roster, below 2 papers",A5062970941,P. Nouvel,p-nouvel,1,0,0,2026,2026,T-TST 1,,,1550-Nm-Pumped InAs-Based Terahertz Modulator Integrated in a WR1.0 Waveguide
 "on the roster, below 2 papers",A5061120572,Pablo Picazo-Martínez,pablo-picazo-martinez,1,0,0,2022,2022,ICC 1,,,Application of Quantum Computing to Accurate Positioning in 6G Indoor Scenarios
 "on the roster, below 2 papers",A5037015879,Parisa Yadranjee Aghdam,shaghik-atakaramians,1,0,0,2025,2025,EuCAP 1,,,Wideband Single-Layer D-Band Patch Antenna with Parasitic Elements and Superstrate Loading
@@ -189,18 +189,18 @@ undecided,A5100402741,Zhenxing Wang,,2,0,0,2025,2025,TMTT 1; T-TST 1,,,Quasi-Opt
 "on the roster, below 2 papers",A5004036533,Robert M. Weikle,robert-m-weikle,1,0,0,2026,2026,T-TST 1,,,Manipulating Terahertz Waves Using Light for Tunable and Reconfigurable Terahertz Devices
 "on the roster, below 2 papers",A5101672796,Rui Wu,rui-wu,1,0,0,2026,2026,T-TST 1,,,Topologically Protected Polarization-Selective High-Q Quasi-Bound States in the Continuum in All-Dielectric THz Metasurfaces
 "on the roster, below 2 papers",A5041478831,Ruiyi Shen,yasaman-ghasempour,1,0,1,2024,2024,TCOM 1,,,Characterizing Sub-Terahertz Reflection and Its Impact on Next-Generation Wireless Networking
-"on the roster, below 2 papers",A5094249108,Ryota Kaide,kazutoshi-kato,1,0,0,2026,2026,T-TST 1,,,Cost-Effective Photonic Terahertz Signal Generation Using a Single Wavelength Tunable Laser for Communication and Radar Applications
+"on the roster, below 2 papers",A5094249108,Ryota Kaide,kazutoshi-kato,1,0,0,2026,2026,T-TST 1,Kyushu University,,Cost-Effective Photonic Terahertz Signal Generation Using a Single Wavelength Tunable Laser for Communication and Radar Applications
 "on the roster, below 2 papers",A5069134595,Sami K. Myllymaki,ping-jack-soh,1,0,0,2024,2024,EuCAP 1,,,Sub-THz Spatially Modulated Beam Splitting Reflectors for Potential RIS Implementations
 "on the roster, below 2 papers",A5102760383,Sara Berri,chadi-m-assi,1,0,0,2026,2026,ICC 1,,,Energy Efficiency and Localization Accuracy in Pinching Antenna-based sub-THz System
 "on the roster, below 2 papers",A5116608552,Sara Farrag Mobarak,melike-erol-kantarci,1,0,1,2025,2025,ICC 1,,,Sum Rate Enhancement using Machine Learning for Semi-Self Sensing Hybrid RIS-Enabled ISAC in THz Bands
 "on the roster, below 2 papers",A5063440092,Serhan Yarkan,gunes-karabulut-kurt,1,0,0,2019,2019,PIMRC 1,,,Statistical Channel Modeling for Short Range Line–of–Sight Terahertz Communication
 "on the roster, below 2 papers",A5101903156,Shaomeng Wang,yubin-gong,1,0,0,2026,2026,T-TST 1,,,Advances and Perspectives of Terahertz Traveling Wave Tubes
-"on the roster, below 2 papers",A5043713681,Shenghong Ye,kazutoshi-kato,1,0,1,2026,2026,T-TST 1,,,Cost-Effective Photonic Terahertz Signal Generation Using a Single Wavelength Tunable Laser for Communication and Radar Applications
+"on the roster, below 2 papers",A5043713681,Shenghong Ye,kazutoshi-kato,1,0,1,2026,2026,T-TST 1,Kyushu University,,Cost-Effective Photonic Terahertz Signal Generation Using a Single Wavelength Tunable Laser for Communication and Radar Applications
 "on the roster, below 2 papers",A5010099247,Shijian Gao,shijian-gao,1,0,0,2026,2026,TWC 1,,,Synesthesia of Machines (SoM)-Enhanced Sub-THz ISAC Transmission for Air–Ground Network
 "on the roster, below 2 papers",A5059606128,Shucheng Li,shucheng-li,1,0,0,2026,2026,TMTT 1,,,D-Band Broadband Quadrature U2B Power Divider Network With LLM-Based Adaptive Optimization
-"on the roster, below 2 papers",A5122992361,Shuichi Murakami,masayuki-fujita,1,0,0,2026,2026,T-TST 1,,,Terahertz Dielectric Phased-Array Antennas Based on Effective-Medium Platform for Wireless Communications
+"on the roster, below 2 papers",A5122992361,Shuichi Murakami,hidemasa-yamane,1,0,0,2026,2026,T-TST 1,Osaka Research Institute of Industrial Science and Technology,https://orist.jp/,Terahertz Dielectric Phased-Array Antennas Based on Effective-Medium Platform for Wireless Communications
 "on the roster, below 2 papers",A5043272002,Shuichi Murakami,shuichi-murakami-a5043272002,1,0,0,2025,2025,T-TST 1,,,Terahertz On-Chip Communications With Hybrid Electronic-Photonic Interconnects
-"on the roster, below 2 papers",A5046181703,Shuya Iwamatsu,tadao-nagatsuma,1,0,1,2026,2026,T-TST 1,,,Ultra-Wideband MUTC Photodiode Source for Waveguide-Based THz Device Testing
+"on the roster, below 2 papers",A5046181703,Shuya Iwamatsu,andreas-stohr,1,0,1,2026,2026,T-TST 1,University of Duisburg-Essen,,Ultra-Wideband MUTC Photodiode Source for Waveguide-Based THz Device Testing
 "on the roster, below 2 papers",A5069090401,Simon Nellen,robert-b-kohlhaas,1,0,0,2025,2025,T-TST 1,,,Ultra-Broadband Photonic Receiver for (Sub-) THz Communication Between 100 and 600 GHz Enabling Line Rates Up to 84 Gbit/s
 "on the roster, below 2 papers",A5017655875,Simon Rommel,idelfonso-tafur-monroy,1,0,0,2021,2021,T-TST 1,,,Highly Tunable Heterodyne Sub-THz Wireless Link Entirely Based on Optoelectronics
 "on the roster, below 2 papers",A5056611155,Sina Jorjani,akhtar-saeed,1,0,1,2026,2026,ICC 1,,,A Three-Dimensional Path Loss Model for THz Band Aerial Communications
@@ -236,7 +236,7 @@ undecided,A5100402741,Zhenxing Wang,,2,0,0,2025,2025,TMTT 1; T-TST 1,,,Quasi-Opt
 "on the roster, below 2 papers",A5140597896,Yan Zhang,yan-zhang-a5140597896,1,0,0,2026,2026,TMTT 1,,,D-Band Broadband Quadrature U2B Power Divider Network With LLM-Based Adaptive Optimization
 "on the roster, below 2 papers",A5081091838,Yapeng Ge,jianjun-ma,1,0,1,2025,2025,T-TST 1,,,Terahertz Channel Performance Under Dynamic Water Surface Reflections
 "on the roster, below 2 papers",A5015820942,Ying Liang,ying-liang,1,0,0,2025,2025,T-TST 1,,,Flexible Terahertz Metasurface Supporting Bound State in the Continuum for Refractive Index Based Staphylococcus Aureus Sensing
-"on the roster, below 2 papers",A5000696610,Yiqing Wang,kazutoshi-kato,1,0,0,2026,2026,T-TST 1,,,Cost-Effective Photonic Terahertz Signal Generation Using a Single Wavelength Tunable Laser for Communication and Radar Applications
+"on the roster, below 2 papers",A5000696610,Yiqing Wang,kazutoshi-kato,1,0,0,2026,2026,T-TST 1,Kyushu University,,Cost-Effective Photonic Terahertz Signal Generation Using a Single Wavelength Tunable Laser for Communication and Radar Applications
 "on the roster, below 2 papers",A5063758507,Yixiong Zhao,rolf-jakoby,1,0,0,2026,2026,T-TST 1,,,Terahertz Radars and Sensors: Transitions From Fundamentals to Practical Applications
 "on the roster, below 2 papers",A5100448724,Yonghui Li,yonghui-li,1,0,0,2022,2022,JSAC 1,,,Proximal Policy Optimization-Based Transmit Beamforming and Phase-Shift Design in an IRS-Aided ISAC System for the THz Band
 "on the roster, below 2 papers",A5109936526,Yosuke Nishida,yosuke-nishida,1,0,0,2025,2025,T-TST 1,,,Terahertz On-Chip Communications With Hybrid Electronic-Photonic Interconnects
@@ -247,7 +247,7 @@ undecided,A5100402741,Zhenxing Wang,,2,0,0,2025,2025,TMTT 1; T-TST 1,,,Quasi-Opt
 "on the roster, below 2 papers",A5068578787,Yunxia Ye,yunxia-ye,1,0,0,2025,2025,T-TST 1,,,Flexible Terahertz Metasurface Supporting Bound State in the Continuum for Refractive Index Based Staphylococcus Aureus Sensing
 "on the roster, below 2 papers",A5107339190,Yusuke Tanaka,yusuke-tanaka,1,0,0,2026,2026,T-TST 1,,,Impact of Rain Scattering on Spatial Isolation in Terahertz Space-Division Multiplexing
 "on the roster, below 2 papers",A5061354145,Yuta Ueda,kazutoshi-kato,1,0,0,2026,2026,T-TST 1,,,Cost-Effective Photonic Terahertz Signal Generation Using a Single Wavelength Tunable Laser for Communication and Radar Applications
-"on the roster, below 2 papers",A5101657274,Yuya Mikami,kazutoshi-kato,1,0,0,2026,2026,T-TST 1,,,Cost-Effective Photonic Terahertz Signal Generation Using a Single Wavelength Tunable Laser for Communication and Radar Applications
+"on the roster, below 2 papers",A5101657274,Yuya Mikami,kazutoshi-kato,1,0,0,2026,2026,T-TST 1,Kyushu University,,Cost-Effective Photonic Terahertz Signal Generation Using a Single Wavelength Tunable Laser for Communication and Radar Applications
 "on the roster, below 2 papers",A5100326121,Zewei Wang,zewei-wang,1,0,0,2026,2026,TMTT 1,,,D-Band Broadband Quadrature U2B Power Divider Network With LLM-Based Adaptive Optimization
 "on the roster, below 2 papers",A5100599308,Zhang Zhang,zhang-zhang,1,0,0,2025,2025,T-TST 1,,,Flexible Terahertz Metasurface Supporting Bound State in the Continuum for Refractive Index Based Staphylococcus Aureus Sensing
 "on the roster, below 2 papers",A5022916753,Zhen Xing Yue,zhen-xing-yue,1,0,0,2025,2025,T-TST 1,,,Flexible Terahertz Metasurface Supporting Bound State in the Continuum for Refractive Index Based Staphylococcus Aureus Sensing
