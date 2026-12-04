@@ -2444,7 +2444,7 @@
  },
  "A5022117288": {
   "name": "Gerhard Paul Fettweis",
-  "affiliation": "Technische Universität Dresden",
+  "affiliation": "Centre for Tactile Internet with Human-in-the-Loop",
   "country": "DE",
   "homepage": "",
   "orcid": ""
@@ -7197,7 +7197,7 @@
  },
  "A5037769634": {
   "name": "Aki Karttunen",
-  "affiliation": "Aalto University",
+  "affiliation": "Tampere University",
   "country": "FI",
   "homepage": "",
   "orcid": ""
@@ -15639,7 +15639,7 @@
  },
  "A5082119521": {
   "name": "Kumar Vijay Mishra",
-  "affiliation": "DEVCOM Army Research Laboratory",
+  "affiliation": "Virginia Tech",
   "country": "US",
   "homepage": "",
   "orcid": ""
@@ -19321,8 +19321,8 @@
  },
  "A5032085798": {
   "name": "Xiping Steven Wu",
-  "affiliation": "University College Dublin",
-  "country": "IE",
+  "affiliation": "Southeast University",
+  "country": "CN",
   "homepage": "",
   "orcid": ""
  },
@@ -19986,8 +19986,8 @@
  },
  "A5049089848": {
   "name": "Trung Q. Duong",
-  "affiliation": "Queen's University Belfast",
-  "country": "GB",
+  "affiliation": "Memorial University of Newfoundland",
+  "country": "CA",
   "homepage": "",
   "orcid": ""
  },
@@ -23031,8 +23031,8 @@
  },
  "A5101177387": {
   "name": "Haowen Cai",
-  "affiliation": "State Key Laboratory of Millimeter Waves",
-  "country": "CN",
+  "affiliation": "Hong Kong Polytechnic University",
+  "country": "HK",
   "homepage": "",
   "orcid": ""
  },
@@ -30150,8 +30150,8 @@
  },
  "A5043958499": {
   "name": "Zhongbo Zhu",
-  "affiliation": "",
-  "country": "",
+  "affiliation": "Beijing Institute of Technology",
+  "country": "CN",
   "homepage": "",
   "orcid": ""
  },
@@ -37297,8 +37297,8 @@
  },
  "A5086187463": {
   "name": "Xavier Costa‐Pérez",
-  "affiliation": "Institució Catalana de Recerca i Estudis Avançats",
-  "country": "ES",
+  "affiliation": "NEC (Germany)",
+  "country": "DE",
   "homepage": "",
   "orcid": ""
  },
@@ -43563,6 +43563,7160 @@
  "A5082380300": {
   "name": "Rohit Kapoor",
   "affiliation": "Goethe University Frankfurt",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5018906352": {
+  "name": "Jait Purohit",
+  "affiliation": "California State University, Sacramento",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5043788836": {
+  "name": "Xuyu Wang",
+  "affiliation": "California State University, Sacramento",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100656311": {
+  "name": "Xiaoyan Sun",
+  "affiliation": "California State University, Sacramento",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101678528": {
+  "name": "Chao Yang",
+  "affiliation": "Auburn University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100412906": {
+  "name": "Lin Li",
+  "affiliation": "University of Electronic Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5078969111": {
+  "name": "Xiansheng Guo",
+  "affiliation": "University of Electronic Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5042729286": {
+  "name": "Mengxue Zhao",
+  "affiliation": "University of Electronic Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100785158": {
+  "name": "Huiyong Li",
+  "affiliation": "University of Electronic Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5008864376": {
+  "name": "Nirwan Ansari",
+  "affiliation": "New Jersey Institute of Technology",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100385143": {
+  "name": "Bowen Zhang",
+  "affiliation": "Imperial College London",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5032242918": {
+  "name": "Houssem Sifaou",
+  "affiliation": "Imperial College London",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100629071": {
+  "name": "Siyang Liu",
+  "affiliation": "Centre National de la Recherche Scientifique",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5081191948": {
+  "name": "Raul de Lacerda",
+  "affiliation": "Centre National de la Recherche Scientifique",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5026208814": {
+  "name": "Jocelyn Fiorina",
+  "affiliation": "Centre National de la Recherche Scientifique",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101535278": {
+  "name": "Chao Hua Peng",
+  "affiliation": "Jilin University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100350902": {
+  "name": "Kevin M. Chen",
+  "affiliation": "Research Center for Information Technology Innovation, Academia Sinica",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5052576795": {
+  "name": "Ronald Y. Chang",
+  "affiliation": "Research Center for Information Technology Innovation, Academia Sinica",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5043796546": {
+  "name": "Chenlu Xiang",
+  "affiliation": "Shanghai University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5019052479": {
+  "name": "Shunqing Zhang",
+  "affiliation": "Shanghai University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5084521046": {
+  "name": "Shugong Xu",
+  "affiliation": "Shanghai University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100383518": {
+  "name": "Pu Perry Wang",
+  "affiliation": "Mitsubishi Electric Research Laboratories (United States)",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5020675795": {
+  "name": "Xianmin Wang",
+  "affiliation": "University of Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101593174": {
+  "name": "Zhikun Chen",
+  "affiliation": "University of Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5002524087": {
+  "name": "Sihai Zhang",
+  "affiliation": "University of Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101904291": {
+  "name": "Jinkang Zhu",
+  "affiliation": "University of Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101868530": {
+  "name": "Fuqiang Gu",
+  "affiliation": "Chongqing University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5007569663": {
+  "name": "Hang Guo",
+  "affiliation": "Nanchang University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100722936": {
+  "name": "Jianga Shang",
+  "affiliation": "China University of Geosciences",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5044622890": {
+  "name": "Bing-Jia Chen",
+  "affiliation": "Research Center for Information Technology Innovation, Academia Sinica",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5059588717": {
+  "name": "Angela Cristina Eyng",
+  "affiliation": "Universidade Tecnológica Federal do Paraná",
+  "country": "BR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5004228037": {
+  "name": "Ohara Kerusauskas Rayel",
+  "affiliation": "Universidade Tecnológica Federal do Paraná",
+  "country": "BR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5051011289": {
+  "name": "Elder Oroski",
+  "affiliation": "Universidade Tecnológica Federal do Paraná",
+  "country": "BR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5084982470": {
+  "name": "João Luiz Rebelatto",
+  "affiliation": "Universidade Tecnológica Federal do Paraná",
+  "country": "BR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5063621364": {
+  "name": "Yu Lu",
+  "affiliation": "Hang Seng University of Hong Kong",
+  "country": "HK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101615841": {
+  "name": "Yiu-Wing Leung",
+  "affiliation": "Hong Kong Baptist University",
+  "country": "HK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100730785": {
+  "name": "Xiaowen Chu",
+  "affiliation": "Hong Kong Baptist University",
+  "country": "HK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5012777103": {
+  "name": "Joseph Kee‐Yin Ng",
+  "affiliation": "Hong Kong Baptist University",
+  "country": "HK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5074218783": {
+  "name": "Xin Cheng",
+  "affiliation": "Hohai University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5073749322": {
+  "name": "Yu Hua He",
+  "affiliation": "Hohai University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100747876": {
+  "name": "Menglu Li",
+  "affiliation": "Hohai University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5081396120": {
+  "name": "Ruoguang Li",
+  "affiliation": "Hohai University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100542879": {
+  "name": "Feng Shu",
+  "affiliation": "Hainan University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5070719868": {
+  "name": "Guangjie Han",
+  "affiliation": "Hohai University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100393702": {
+  "name": "Qiao Li",
+  "affiliation": "Xi'an Jiaotong University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5047134574": {
+  "name": "Xuewen Liao",
+  "affiliation": "Southeast University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100413583": {
+  "name": "Ang Li",
+  "affiliation": "Xi'an Jiaotong University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5089951737": {
+  "name": "Shahrokh Valaee",
+  "affiliation": "University of Toronto",
+  "country": "CA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100776559": {
+  "name": "Jun Gao",
+  "affiliation": "Chinese University of Hong Kong",
+  "country": "HK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5036980687": {
+  "name": "Ceyao Zhang",
+  "affiliation": "Chinese University of Hong Kong",
+  "country": "HK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5006107599": {
+  "name": "Qinglei Kong",
+  "affiliation": "Chinese University of Hong Kong",
+  "country": "HK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100696174": {
+  "name": "Feng Yin",
+  "affiliation": "Chinese University of Hong Kong",
+  "country": "HK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5061307388": {
+  "name": "Lexi Xu",
+  "affiliation": "China United Network Communications Group (China)",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5107927581": {
+  "name": "Kai Niu",
+  "affiliation": "Beijing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5034932607": {
+  "name": "Qianwen Ye",
+  "affiliation": "Beijing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5103169022": {
+  "name": "Xiaochen Fan",
+  "affiliation": "University of Technology Sydney",
+  "country": "AU",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5103204489": {
+  "name": "Gengfa Fang",
+  "affiliation": "University of Technology Sydney",
+  "country": "AU",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5060471213": {
+  "name": "Hongxia Bie",
+  "affiliation": "Beijing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101518389": {
+  "name": "Xudong Song",
+  "affiliation": "University of Technology Sydney",
+  "country": "AU",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5071725289": {
+  "name": "Rajan Shankaran",
+  "affiliation": "Macquarie University",
+  "country": "AU",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100387779": {
+  "name": "Yue Li",
+  "affiliation": "Hong Kong University of Science and Technology",
+  "country": "HK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5059046292": {
+  "name": "Takahiro Nobukiyo",
+  "affiliation": "NEC (Japan)",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100398086": {
+  "name": "Yongliang Zhang",
+  "affiliation": "Harbin Institute of Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5018662596": {
+  "name": "Lin Ma",
+  "affiliation": "Harbin Institute of Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100359968": {
+  "name": "Yubin Xu",
+  "affiliation": "Harbin Institute of Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5054890412": {
+  "name": "Yongliang Steve Sun",
+  "affiliation": "Nanjing Tech University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5110263366": {
+  "name": "Chia-Hsing Yang",
+  "affiliation": "National Yang Ming Chiao Tung University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5087910220": {
+  "name": "Ming‐Chun Lee",
+  "affiliation": "National Yang Ming Chiao Tung University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100519009": {
+  "name": "Chia-Hung Lin",
+  "affiliation": "National Yang Ming Chiao Tung University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5013161491": {
+  "name": "Ta-Sung Lee",
+  "affiliation": "National Yang Ming Chiao Tung University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5032437526": {
+  "name": "Lingyan Zhang",
+  "affiliation": "Southern University of Science and Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100684143": {
+  "name": "Shaohua Wu",
+  "affiliation": "Harbin Institute of Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100329653": {
+  "name": "Tingting Zhang",
+  "affiliation": "Harbin Institute of Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5071725895": {
+  "name": "Qinyu Zhang",
+  "affiliation": "Harbin Institute of Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5040270498": {
+  "name": "Zengshan Tian",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100357609": {
+  "name": "Xiaoyu Wan",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100681223": {
+  "name": "Kaikai Liu",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100424638": {
+  "name": "Ze Li",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100397688": {
+  "name": "Yang Yang",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5027931296": {
+  "name": "Zaipeng Xie",
+  "affiliation": "Hohai University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5064265879": {
+  "name": "Bingzhe Yu",
+  "affiliation": "Hohai University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5008600493": {
+  "name": "Yang Ding",
+  "affiliation": "Hohai University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5082876659": {
+  "name": "Yanling Pan",
+  "affiliation": "Hohai University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5007530002": {
+  "name": "Wen‐Zhan Song",
+  "affiliation": "University of Georgia",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5042113276": {
+  "name": "Milutin Pajovic",
+  "affiliation": "Mitsubishi Electric Research Laboratories (United States)",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5057782698": {
+  "name": "Moisés Ramires",
+  "affiliation": "Centro de Computação Gráfica",
+  "country": "PT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5059422222": {
+  "name": "Joaquín Torres-Sospedra",
+  "affiliation": "Universitat de València",
+  "country": "ES",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5008236312": {
+  "name": "Adriano J. C. Moreira",
+  "affiliation": "Centro ALGORITMI",
+  "country": "PT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5003412019": {
+  "name": "Bo-Yi Chang",
+  "affiliation": "National Tsing Hua University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5033727760": {
+  "name": "Jang‐Ping Sheu",
+  "affiliation": "National Tsing Hua University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5013317917": {
+  "name": "Hamada Rizk",
+  "affiliation": "Tanta University",
+  "country": "EG",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5094003045": {
+  "name": "Ali Ghazal",
+  "affiliation": "American University in Cairo",
+  "country": "EG",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5086566011": {
+  "name": "Omar Shaheen",
+  "affiliation": "American University in Cairo",
+  "country": "EG",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5045449467": {
+  "name": "Hossam Sharara",
+  "affiliation": "American University in Cairo",
+  "country": "EG",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5084448172": {
+  "name": "Hirozumi Yamaguchi",
+  "affiliation": "The University of Osaka",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5008352007": {
+  "name": "Moustafa A. Youssef",
+  "affiliation": "American University in Cairo",
+  "country": "EG",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5091307110": {
+  "name": "Fernando J. Aranda",
+  "affiliation": "Universidad de Extremadura",
+  "country": "ES",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100711342": {
+  "name": "Fernando J. Álvarez",
+  "affiliation": "Universidad de Extremadura",
+  "country": "ES",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5011996470": {
+  "name": "Darwin Quezada-Gaibor",
+  "affiliation": "Universitat Jaume I",
+  "country": "ES",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5034702582": {
+  "name": "Ivo Silva",
+  "affiliation": "Centro ALGORITMI",
+  "country": "PT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5003437196": {
+  "name": "Cristiano Pendão",
+  "affiliation": "Centro ALGORITMI",
+  "country": "PT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5030219291": {
+  "name": "Ruoxi Cai",
+  "affiliation": "Zhejiang University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5046848912": {
+  "name": "Chengkai Zhu",
+  "affiliation": "China Mobile (China)",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5000295734": {
+  "name": "Yue Yu",
+  "affiliation": "Zhejiang University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5042562489": {
+  "name": "Chengyi Zhou",
+  "affiliation": "Xidian University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100682735": {
+  "name": "Junyu Liu",
+  "affiliation": "Xidian University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5029337392": {
+  "name": "Min Sheng",
+  "affiliation": "Xidian University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5108633656": {
+  "name": "Recep Vural",
+  "affiliation": "Koç University",
+  "country": "TR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5051978835": {
+  "name": "Ertuğrul Başar",
+  "affiliation": "Tampere University",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5003143053": {
+  "name": "Sami Huilla",
+  "affiliation": "VTT Technical Research Centre of Finland",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5010854554": {
+  "name": "Chrysanthos Pepi",
+  "affiliation": "University of Cyprus",
+  "country": "CY",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5075988619": {
+  "name": "Michalis Antoniou",
+  "affiliation": "University of Cyprus",
+  "country": "CY",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5043360104": {
+  "name": "Christos Laoudias",
+  "affiliation": "University of Cyprus",
+  "country": "CY",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5024041672": {
+  "name": "Seppo Horsmanheimo",
+  "affiliation": "VTT Technical Research Centre of Finland",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5091685657": {
+  "name": "Sergio Lembo",
+  "affiliation": "VTT Technical Research Centre of Finland",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5106037520": {
+  "name": "Matti Laukkanen",
+  "affiliation": "VTT Technical Research Centre of Finland",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5049093660": {
+  "name": "Georgios Ellinas",
+  "affiliation": "University of Cyprus",
+  "country": "CY",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5130135577": {
+  "name": "Zihao Ding",
+  "affiliation": "Southeast University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5061388891": {
+  "name": "Xinyu Wu",
+  "affiliation": "Southeast University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5088757348": {
+  "name": "Pampa Sadhukhan",
+  "affiliation": "Jadavpur University",
+  "country": "IN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5046025661": {
+  "name": "Keshav Prasad Dahal",
+  "affiliation": "University of the West of Scotland",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5103186544": {
+  "name": "Pradip Kumar Das",
+  "affiliation": "Jadavpur University",
+  "country": "IN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5042841528": {
+  "name": "Kaixuan Gao",
+  "affiliation": "Harbin Engineering University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101954149": {
+  "name": "Huiqiang Wang",
+  "affiliation": "Harbin Engineering University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5038832558": {
+  "name": "Hongwu Lv",
+  "affiliation": "Harbin Engineering University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101611379": {
+  "name": "Wenxue Liu",
+  "affiliation": "Chinese Academy of Sciences",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5017851308": {
+  "name": "Yu Wang",
+  "affiliation": "Nanjing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100390094": {
+  "name": "Haitao Zhao",
+  "affiliation": "Nanjing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5016337773": {
+  "name": "Tomoaki Otsuki Ohtsuki",
+  "affiliation": "Keio University",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5087599025": {
+  "name": "Hikmet Sari",
+  "affiliation": "Nanjing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5027367677": {
+  "name": "Guan Gui",
+  "affiliation": "Nanjing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5024471027": {
+  "name": "Tuan D. Vy",
+  "affiliation": "Soongsil University",
+  "country": "KR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5032032304": {
+  "name": "Thu L. N. Nguyen",
+  "affiliation": "Soongsil University",
+  "country": "KR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5015026961": {
+  "name": "Yoan Shin",
+  "affiliation": "Soongsil University",
+  "country": "KR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5063145361": {
+  "name": "Xin He",
+  "affiliation": "Chang'an University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5011376755": {
+  "name": "Zhonghua Liang",
+  "affiliation": "Chang'an University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5109301878": {
+  "name": "Ren Liu",
+  "affiliation": "Chang'an University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5050469940": {
+  "name": "Peiwen Zhang",
+  "affiliation": "Chang'an University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100317973": {
+  "name": "Wei Li",
+  "affiliation": "Chang'an University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5157667263": {
+  "name": "Yanqi Hong",
+  "affiliation": "Delft University of Technology",
+  "country": "NL",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5007936497": {
+  "name": "Francesco Fioranelli",
+  "affiliation": "Delft University of Technology",
+  "country": "NL",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5048534709": {
+  "name": "Utku Kumbul",
+  "affiliation": "Imec the Netherlands",
+  "country": "NL",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5036992722": {
+  "name": "Guido Dolmans",
+  "affiliation": "Imec the Netherlands",
+  "country": "NL",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101891131": {
+  "name": "Xiping Wang",
+  "affiliation": "Beijing Jiaotong University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5076994242": {
+  "name": "Keping Yu",
+  "affiliation": "Hosei University",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5006484852": {
+  "name": "Andrej Hrovat",
+  "affiliation": "Jožef Stefan Institute",
+  "country": "SI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5047254739": {
+  "name": "Zhuangzhuang Cui",
+  "affiliation": "KU Leuven",
+  "country": "BE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5028689021": {
+  "name": "Sofie Pollin",
+  "affiliation": "KU Leuven",
+  "country": "BE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5113400086": {
+  "name": "Xing Xiao",
+  "affiliation": "Xiangtan University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5053198440": {
+  "name": "Kang Chen",
+  "affiliation": "Xiangtan University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5109057583": {
+  "name": "Menggang Sheng",
+  "affiliation": "Xiangtan University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5052212946": {
+  "name": "Min Deng",
+  "affiliation": "Xiangtan University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5035197607": {
+  "name": "Zhiqiang Yao",
+  "affiliation": "Xiangtan University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5029659741": {
+  "name": "Chengjie Hou",
+  "affiliation": "Hubei University for Nationalities",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5000730473": {
+  "name": "Yaqin Xie",
+  "affiliation": "Nanjing University of Information Science and Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5077519030": {
+  "name": "Zhizhong Zhan",
+  "affiliation": "Nanjing University of Information Science and Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5003629837": {
+  "name": "Dany Merhej",
+  "affiliation": "Lebanese University",
+  "country": "LB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5049694402": {
+  "name": "Iness Ahriz",
+  "affiliation": "Conservatoire National des Arts et Métiers",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5132594349": {
+  "name": "Samuel Garcia",
+  "affiliation": "Conservatoire National des Arts et Métiers",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5011799771": {
+  "name": "Michel Terré",
+  "affiliation": "Conservatoire National des Arts et Métiers",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5029317266": {
+  "name": "Junjie Zhu",
+  "affiliation": "Okayama University",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5010008051": {
+  "name": "Kenta Nagayama",
+  "affiliation": "Okayama University",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5065597528": {
+  "name": "Erika Kouda",
+  "affiliation": "Okayama University",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5013976261": {
+  "name": "Yafei Hou",
+  "affiliation": "Okayama University",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5067237907": {
+  "name": "Satoshi Denno",
+  "affiliation": "Okayama University",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5091617684": {
+  "name": "Kun Yan",
+  "affiliation": "Guilin University of Electronic Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5040614086": {
+  "name": "Hsiao‐Chun Wu",
+  "affiliation": "Louisiana State University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5038450527": {
+  "name": "Shih‐Hau Fang",
+  "affiliation": "National Science and Technology Council",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5056706536": {
+  "name": "Chiapin Wang",
+  "affiliation": "National Taiwan Normal University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100737911": {
+  "name": "Shaopeng Li",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101479551": {
+  "name": "Lixuan Zhang",
+  "affiliation": "Guilin University of Electronic Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5061120572": {
+  "name": "Pablo Picazo-Martínez",
+  "affiliation": "Universidad Carlos III de Madrid",
+  "country": "ES",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5065301086": {
+  "name": "Carlos Barroso-Fernández",
+  "affiliation": "Universidad Carlos III de Madrid",
+  "country": "ES",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5085625341": {
+  "name": "Jorge Martín‐Pérez",
+  "affiliation": "Universidad Carlos III de Madrid",
+  "country": "ES",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5042821788": {
+  "name": "Milan Groshev",
+  "affiliation": "Universidad Carlos III de Madrid",
+  "country": "ES",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5005612118": {
+  "name": "Antonio de la Oliva",
+  "affiliation": "Universidad Carlos III de Madrid",
+  "country": "ES",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5037799171": {
+  "name": "Alireza Famili",
+  "affiliation": "Virginia Tech",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5041500780": {
+  "name": "Angelos Stavrou",
+  "affiliation": "Virginia Tech",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100664241": {
+  "name": "Haining Wang",
+  "affiliation": "Virginia Tech",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5090830151": {
+  "name": "Jung-Min Jerry Park",
+  "affiliation": "Samsung (South Korea)",
+  "country": "KR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100753673": {
+  "name": "Haobo Zhang",
+  "affiliation": "Peking University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100440579": {
+  "name": "Hongliang Zhang",
+  "affiliation": "Princeton University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5025572015": {
+  "name": "Boya Di",
+  "affiliation": "Peking University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5064314482": {
+  "name": "Kaigui Bian",
+  "affiliation": "Peking University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5102012574": {
+  "name": "Lingyang Song",
+  "affiliation": "Peking University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5089859932": {
+  "name": "Ran Zhu",
+  "affiliation": "Delft University of Technology",
+  "country": "NL",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5022342127": {
+  "name": "Maxim Van den Abeele",
+  "affiliation": "KU Leuven",
+  "country": "BE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5068514392": {
+  "name": "Jona Beysens",
+  "affiliation": "Swiss Center for Electronics and Microtechnology (Switzerland)",
+  "country": "CH",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5029123550": {
+  "name": "Jie Yang",
+  "affiliation": "Delft University of Technology",
+  "country": "NL",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5060395904": {
+  "name": "Qing Wang",
+  "affiliation": "Delft University of Technology",
+  "country": "NL",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5102369507": {
+  "name": "Yuchen Ma",
+  "affiliation": "Southeast University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5081419514": {
+  "name": "Jiyu Jiao",
+  "affiliation": "Southeast University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101776955": {
+  "name": "Jianping Zhu",
+  "affiliation": "Southeast University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5137807375": {
+  "name": "Rui Deng",
+  "affiliation": "Southeast University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5161769183": {
+  "name": "Xiaojun Wang",
+  "affiliation": "Southeast University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5161931632": {
+  "name": "Peng Liu",
+  "affiliation": "Purple Mountain Laboratories",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100379930": {
+  "name": "Yuqing Li",
+  "affiliation": "Purple Mountain Laboratories",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5022482194": {
+  "name": "Philipp Peterseil",
+  "affiliation": "Johannes Kepler University of Linz",
+  "country": "AT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5059345440": {
+  "name": "Bernhard Etzlinger",
+  "affiliation": "Johannes Kepler University of Linz",
+  "country": "AT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5036093299": {
+  "name": "Roya ￼Khanzadeh",
+  "affiliation": "Johannes Kepler University of Linz",
+  "country": "AT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5013115524": {
+  "name": "Andreas Springer",
+  "affiliation": "Johannes Kepler University of Linz",
+  "country": "AT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5046784005": {
+  "name": "Abdallah Sobehy",
+  "affiliation": "Centre National de la Recherche Scientifique",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101642061": {
+  "name": "Éric Renault",
+  "affiliation": "Centre National de la Recherche Scientifique",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5064401998": {
+  "name": "Paul Mühlethaler",
+  "affiliation": "Institut national de recherche en sciences et technologies du numérique",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101400845": {
+  "name": "Shushu Liu",
+  "affiliation": "Aalto University",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5078219471": {
+  "name": "Zheng Yan",
+  "affiliation": "Aalto University",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5057480713": {
+  "name": "Yimin Lu",
+  "affiliation": "National Tsing Hua University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5016676555": {
+  "name": "Yung-Ching Kuo",
+  "affiliation": "National Tsing Hua University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5014340318": {
+  "name": "Liqiang Zhao",
+  "affiliation": "Xidian University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100424451": {
+  "name": "Yong Wang",
+  "affiliation": "Xidian University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100453144": {
+  "name": "Qi Liu",
+  "affiliation": "China United Network Communications Group (China)",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5045253161": {
+  "name": "Jiahui Qiu",
+  "affiliation": "China United Network Communications Group (China)",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5031281022": {
+  "name": "Teng Ma",
+  "affiliation": "University of Electronic Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100701341": {
+  "name": "Yue Xiao",
+  "affiliation": "University of Electronic Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5014855049": {
+  "name": "Xia Lei",
+  "affiliation": "University of Electronic Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101470264": {
+  "name": "Wenhui Xiong",
+  "affiliation": "University of Electronic Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5037292846": {
+  "name": "Ming Xiao",
+  "affiliation": "KTH Royal Institute of Technology",
+  "country": "SE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5057853537": {
+  "name": "Ganlin Zhang",
+  "affiliation": "University of Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5038027002": {
+  "name": "Dongheng Zhang",
+  "affiliation": "University of Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101591894": {
+  "name": "Ying He",
+  "affiliation": "University of Electronic Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100666552": {
+  "name": "Jinbo Chen",
+  "affiliation": "University of Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5108031422": {
+  "name": "Fang Zhou",
+  "affiliation": "University of Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100378075": {
+  "name": "Yan Chen",
+  "affiliation": "University of Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5070029003": {
+  "name": "Josyl Mariela B. Rocamora",
+  "affiliation": "University of Santo Tomas",
+  "country": "PH",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5103345095": {
+  "name": "I.S.K. Ho",
+  "affiliation": "Hong Kong Polytechnic University",
+  "country": "HK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5068768998": {
+  "name": "Man‐Wai Mak",
+  "affiliation": "Hong Kong Polytechnic University",
+  "country": "HK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5055149204": {
+  "name": "Xin Zhou",
+  "affiliation": "Wuhan University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100334622": {
+  "name": "Liang Chen",
+  "affiliation": "Wuhan University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5043816633": {
+  "name": "Yanlin Ruan",
+  "affiliation": "Wuhan University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5029924052": {
+  "name": "Ruizhi Chen",
+  "affiliation": "Wuhan University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5086195864": {
+  "name": "Kalle Ruttik",
+  "affiliation": "Aalto University",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5024751684": {
+  "name": "Hüseyin Yiğitler",
+  "affiliation": "Aalto University",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5008060265": {
+  "name": "J G Liao",
+  "affiliation": "Aalto University",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5138771766": {
+  "name": "Alexander Sheverdyaev",
+  "affiliation": "Aalto University",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5059959008": {
+  "name": "Riku Jäntti",
+  "affiliation": "Aalto University",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5108050448": {
+  "name": "Jiajia Liu",
+  "affiliation": "Northwestern Polytechnical University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5088870994": {
+  "name": "Jiadai Wang",
+  "affiliation": "Xidian University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5091154269": {
+  "name": "Joan Palacios",
+  "affiliation": "IMDEA Networks",
+  "country": "ES",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5078190991": {
+  "name": "Guillermo Bielsa",
+  "affiliation": "IMDEA Networks",
+  "country": "ES",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5026873556": {
+  "name": "Paolo Casari",
+  "affiliation": "University of Trento",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5121772236": {
+  "name": "Meka Naga Nandini Devi",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5116479351": {
+  "name": "Ch Madhu Bhushan",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5116439444": {
+  "name": "Firoj Gazi",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5051019325": {
+  "name": "Md. Muzakkir Hussain",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5043761317": {
+  "name": "Aleksandr Ermolov",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5074222089": {
+  "name": "Shreya Kadambi",
+  "affiliation": "Qualcomm (United States)",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5049468665": {
+  "name": "Maximilian Arnold",
+  "affiliation": "University of Stuttgart",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5064036781": {
+  "name": "Mohammed Hirzallah",
+  "affiliation": "Qualcomm (United States)",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5047538505": {
+  "name": "Roohollah Amiri",
+  "affiliation": "Qualcomm (United States)",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5066903043": {
+  "name": "Srinivas Yerramalli",
+  "affiliation": "Qualcomm (United States)",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5045257229": {
+  "name": "Daniel Dijkman",
+  "affiliation": "Qualcomm (United States)",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5038550641": {
+  "name": "Fatih Porikli",
+  "affiliation": "Qualcomm (United States)",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5083497481": {
+  "name": "Taesang Yoo",
+  "affiliation": "Qualcomm (United States)",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5083897304": {
+  "name": "Bence Major",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5036241896": {
+  "name": "Alexandra Zayets",
+  "affiliation": "Technical University of Munich",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5063708545": {
+  "name": "Mohamed Bourguiba",
+  "affiliation": "Technical University of Munich",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5077346002": {
+  "name": "Eckehard G. Steinbach",
+  "affiliation": "Technical University of Munich",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5009461324": {
+  "name": "Tao He",
+  "affiliation": "Sun Yat-sen University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5026492466": {
+  "name": "Qun Niu",
+  "affiliation": "Sun Yat-sen University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5070251006": {
+  "name": "Suining He",
+  "affiliation": "Hong Kong University of Science and Technology",
+  "country": "HK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5077295091": {
+  "name": "Ning Liu",
+  "affiliation": "Sun Yat-sen University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5066718368": {
+  "name": "Mohamed Amine Arfaoui",
+  "affiliation": "Concordia University",
+  "country": "CA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5083090661": {
+  "name": "Iman Tavakkolnia",
+  "affiliation": "University of Cambridge",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5014049864": {
+  "name": "Ali Ghrayeb",
+  "affiliation": "Texas A&M University at Qatar",
+  "country": "QA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5043354202": {
+  "name": "Majid Safari",
+  "affiliation": "University of Edinburgh",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5074320996": {
+  "name": "Harald Haas",
+  "affiliation": "University of Cambridge",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5048069643": {
+  "name": "Simon Tewes",
+  "affiliation": "Ruhr University Bochum",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5020400954": {
+  "name": "Alaa Alameer Ahmad",
+  "affiliation": "Ruhr University Bochum",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5042085619": {
+  "name": "Jaber Kakar",
+  "affiliation": "Ruhr University Bochum",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5009642755": {
+  "name": "Udaya S. K. P. Miriya Thanthrige",
+  "affiliation": "Ruhr University Bochum",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5046230899": {
+  "name": "Stefan Roth",
+  "affiliation": "Ruhr University Bochum",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5039841567": {
+  "name": "Mark Widmaier",
+  "affiliation": "University of Stuttgart",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5088838764": {
+  "name": "Sebastian Dörner",
+  "affiliation": "University of Stuttgart",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5018506109": {
+  "name": "Sebastian Cammerer",
+  "affiliation": "University of Stuttgart",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5034116116": {
+  "name": "Stephan ten Brink",
+  "affiliation": "University of Stuttgart",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5067601548": {
+  "name": "Ibrahim Yildirim",
+  "affiliation": "Koç University",
+  "country": "TR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5077212378": {
+  "name": "Fatih Kılınç",
+  "affiliation": "Koç University",
+  "country": "TR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5017265393": {
+  "name": "Wafa Njima",
+  "affiliation": "Institut Supérieur d'Électronique de Paris",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5026039370": {
+  "name": "Marwa Chafii",
+  "affiliation": "Centre National de la Recherche Scientifique",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5031956158": {
+  "name": "Ahmad Nimr",
+  "affiliation": "Technische Universität Dresden",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101518043": {
+  "name": "Zhihua Hu",
+  "affiliation": "Huanggang Normal University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100756426": {
+  "name": "Yunzhi Li",
+  "affiliation": "University of Delaware",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5076012656": {
+  "name": "Guosong Jiang",
+  "affiliation": "Huanggang Normal University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100421929": {
+  "name": "Rui Zhang",
+  "affiliation": "University of Delaware",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100660299": {
+  "name": "Mande Xie",
+  "affiliation": "Zhejiang Gongshang University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5016974486": {
+  "name": "Han Jun Bae",
+  "affiliation": "Korea University",
+  "country": "KR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5103209090": {
+  "name": "Lynn Choi",
+  "affiliation": "Korea University",
+  "country": "KR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5064501316": {
+  "name": "Guanchong Niu",
+  "affiliation": "Xidian University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100702177": {
+  "name": "Junpeng Zhang",
+  "affiliation": "Chinese University of Hong Kong, Shenzhen",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100687096": {
+  "name": "Sheng Guo",
+  "affiliation": "Chinese University of Hong Kong, Shenzhen",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5040559125": {
+  "name": "Man-On Pun",
+  "affiliation": "Chinese University of Hong Kong",
+  "country": "HK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5082908618": {
+  "name": "Chung Shue Chen",
+  "affiliation": "Nokia (France)",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5072310276": {
+  "name": "José Luis Carrera Villacrés",
+  "affiliation": "University of Bern",
+  "country": "CH",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5078322039": {
+  "name": "Zhongliang Zhao",
+  "affiliation": "University of Bern",
+  "country": "CH",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5087658596": {
+  "name": "Torsten Ingo Braun",
+  "affiliation": "University of Bern",
+  "country": "CH",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100697313": {
+  "name": "Zan Li",
+  "affiliation": "Jilin University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5048978830": {
+  "name": "Marcin Luckner",
+  "affiliation": "Warsaw University of Technology",
+  "country": "PL",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5091968540": {
+  "name": "Sebastian Sowik",
+  "affiliation": "Warsaw University of Technology",
+  "country": "PL",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5089496860": {
+  "name": "Peter Brída",
+  "affiliation": "University of Žilina",
+  "country": "SK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5017238550": {
+  "name": "Xiaolan Bai",
+  "affiliation": "International Technological University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101037632": {
+  "name": "May Huang",
+  "affiliation": "International Technological University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5024230729": {
+  "name": "Neeli Rashmi Prasad",
+  "affiliation": "International Technological University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5005099916": {
+  "name": "Albena Mihovska",
+  "affiliation": "Aarhus University",
+  "country": "DK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100727959": {
+  "name": "Jiacheng Wang",
+  "affiliation": "Nanyang Technological University",
+  "country": "SG",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101931330": {
+  "name": "Mu Zhou",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5062761975": {
+  "name": "Jiawen Kang",
+  "affiliation": "Guangdong University of Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5005327587": {
+  "name": "Zehui Xiong",
+  "affiliation": "Singapore University of Technology and Design",
+  "country": "SG",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5086268677": {
+  "name": "Abbas Jamalipour",
+  "affiliation": "The University of Sydney",
+  "country": "AU",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5011540207": {
+  "name": "Emre Gönültaş",
+  "affiliation": "Cornell University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5080594124": {
+  "name": "Eric Lei",
+  "affiliation": "Cornell University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5044934453": {
+  "name": "Jack Langerman",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5059595714": {
+  "name": "Howard Huang",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5083617223": {
+  "name": "Christoph Studer",
+  "affiliation": "ETH Zurich",
+  "country": "CH",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100413042": {
+  "name": "Ping Wang",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5041958716": {
+  "name": "Wei Nie",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5013164161": {
+  "name": "Wonjoon Son",
+  "affiliation": "Korea University",
+  "country": "KR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5012676179": {
+  "name": "Helen Urgelles",
+  "affiliation": "Universitat Politècnica de València",
+  "country": "ES",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5032652166": {
+  "name": "José F. Monserrat",
+  "affiliation": "Universitat Politècnica de València",
+  "country": "ES",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5070187208": {
+  "name": "Omer Gokalp Serbetci",
+  "affiliation": "University of Southern California",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5020693995": {
+  "name": "Ju-Hyung Lee",
+  "affiliation": "University of Southern California",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5032175904": {
+  "name": "Daoud Burghal",
+  "affiliation": "University of Southern California",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5006316712": {
+  "name": "Vineet Gokhale",
+  "affiliation": "Delft University of Technology",
+  "country": "NL",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5047749960": {
+  "name": "Gerardo Moyers Barrera",
+  "affiliation": "Delft University of Technology",
+  "country": "NL",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5091681610": {
+  "name": "R. R. Venkatesha Prasad",
+  "affiliation": "Delft University of Technology",
+  "country": "NL",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101816212": {
+  "name": "Yaqian Xu",
+  "affiliation": "University of Kassel",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5004879645": {
+  "name": "Klaus David",
+  "affiliation": "University of Kassel",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5099636043": {
+  "name": "Payam Pourzadeh Hassan",
+  "affiliation": "Carleton University",
+  "country": "CA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5021593134": {
+  "name": "Ian Marsland",
+  "affiliation": "Carleton University",
+  "country": "CA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5099636044": {
+  "name": "Roland Smith",
+  "affiliation": "Ericsson (Canada)",
+  "country": "CA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5113269230": {
+  "name": "Ron Kerr",
+  "affiliation": "Carleton University",
+  "country": "CA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5087939774": {
+  "name": "E.V.H. Iun",
+  "affiliation": "Carleton University",
+  "country": "CA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5017839977": {
+  "name": "Ioannis Lambadaris",
+  "affiliation": "Carleton University",
+  "country": "CA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5018047667": {
+  "name": "Yonghao Zhao",
+  "affiliation": "National University of Singapore",
+  "country": "SG",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5089043394": {
+  "name": "Wai‐Choong Wong",
+  "affiliation": "National University of Singapore",
+  "country": "SG",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5032917717": {
+  "name": "Tianyi Feng",
+  "affiliation": "National University of Singapore",
+  "country": "SG",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5103081899": {
+  "name": "Hari Krishna Garg",
+  "affiliation": "National University of Singapore",
+  "country": "SG",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101343603": {
+  "name": "Shanglin Yang",
+  "affiliation": "Institut national de recherche en sciences et technologies du numérique",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5091048616": {
+  "name": "Yohann Bénédic",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5026212277": {
+  "name": "Dinh-Thuy Phan-Huy",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5054469607": {
+  "name": "Jean-Marie Gorce",
+  "affiliation": "Institut national de recherche en sciences et technologies du numérique",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5086730389": {
+  "name": "Guillaume Villemaud",
+  "affiliation": "Institut national de recherche en sciences et technologies du numérique",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5060715386": {
+  "name": "Kazuki Noguchi",
+  "affiliation": "Kyushu University",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5113110577": {
+  "name": "Junsuke Izumi",
+  "affiliation": "Kyushu University",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101752024": {
+  "name": "Shunsuke Shimizu",
+  "affiliation": "Kyushu University",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5111720770": {
+  "name": "Shinya Otsuki",
+  "affiliation": "NTT (Japan)",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101576399": {
+  "name": "Ziang Yang",
+  "affiliation": "Peking University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100363614": {
+  "name": "Zhichao Zhang",
+  "affiliation": "Shanghai University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5044419947": {
+  "name": "Shan Cecilia Cao",
+  "affiliation": "Shanghai University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5073153992": {
+  "name": "Vincent K. N. Lau",
+  "affiliation": "Hong Kong University of Science and Technology",
+  "country": "HK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5088773705": {
+  "name": "Szu‐Wei Chen",
+  "affiliation": "National Yang Ming Chiao Tung University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5019943071": {
+  "name": "Ting-Hui Chiang",
+  "affiliation": "Chunghwa Telecom (Taiwan)",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5047638290": {
+  "name": "Yu‐Chee Tseng",
+  "affiliation": "National Yang Ming Chiao Tung University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5016833585": {
+  "name": "Yan-Ann Chen",
+  "affiliation": "Yuan Ze University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5000085993": {
+  "name": "Jörg Blankenbach",
+  "affiliation": "RWTH Aachen University",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5003580485": {
+  "name": "Kourosh Khoshelham",
+  "affiliation": "The University of Melbourne",
+  "country": "AU",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5025283836": {
+  "name": "Jan Grottke",
+  "affiliation": "RWTH Aachen University",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5020618116": {
+  "name": "Jonas Paulavičius",
+  "affiliation": "University of Bristol",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5043799357": {
+  "name": "Seifallah Jardak",
+  "affiliation": "Toshiba (Japan)",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5077095301": {
+  "name": "Ryan McConville",
+  "affiliation": "University of Bristol",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5071769747": {
+  "name": "Robert J. Piechocki",
+  "affiliation": "University of Bristol",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5028764929": {
+  "name": "Raúl Santos‐Rodríguez",
+  "affiliation": "University of Bristol",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100717545": {
+  "name": "Yukun Zhang",
+  "affiliation": "University of Electronic Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100608029": {
+  "name": "Kaixuan Huang",
+  "affiliation": "Shanghai University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5009887595": {
+  "name": "Xianfeng Ma",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5068763998": {
+  "name": "Qinglong Xian",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100423331": {
+  "name": "Hua Yang",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5019345799": {
+  "name": "Shihui Wang",
+  "affiliation": "Xidian University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101557082": {
+  "name": "Shun Zhang",
+  "affiliation": "Xidian University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5081898263": {
+  "name": "Jianpeng Ma",
+  "affiliation": "Xidian University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5078702663": {
+  "name": "Miaomiao Dong",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101651479": {
+  "name": "Hao Wu",
+  "affiliation": "Tsinghua University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100733781": {
+  "name": "Yue Li",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100454254": {
+  "name": "Lu Yang",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100441933": {
+  "name": "Xiang Chen",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5001405009": {
+  "name": "Bo Bob Bai",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5022866169": {
+  "name": "Othman Isam Younus",
+  "affiliation": "University of Cambridge",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5102810885": {
+  "name": "Neha Chaudhary",
+  "affiliation": "Instituto de Telecomunicações",
+  "country": "PT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5054195153": {
+  "name": "Zahra Nazari Chaleshtori",
+  "affiliation": "Czech Technical University in Prague",
+  "country": "CZ",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5009712820": {
+  "name": "Zabih F. Ghassemlooy",
+  "affiliation": "Northumbria University",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5084947502": {
+  "name": "Luís Nero Alves",
+  "affiliation": "Instituto de Telecomunicações",
+  "country": "PT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5078401803": {
+  "name": "Stanislav Zvánovec",
+  "affiliation": "Czech Technical University in Prague",
+  "country": "CZ",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100626935": {
+  "name": "Zhixiang Zhang",
+  "affiliation": "National University of Singapore",
+  "country": "SG",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5020337696": {
+  "name": "Lin Bo Tang",
+  "affiliation": "National University of Singapore",
+  "country": "SG",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5080688634": {
+  "name": "Henry Schulten",
+  "affiliation": "ETH Zurich",
+  "country": "CH",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5023500500": {
+  "name": "Marc Kuhn",
+  "affiliation": "ETH Zurich",
+  "country": "CH",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5029793696": {
+  "name": "Robert Heyn",
+  "affiliation": "ETH Zurich",
+  "country": "CH",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5056179282": {
+  "name": "Gregor Dumphart",
+  "affiliation": "ETH Zurich",
+  "country": "CH",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5005130447": {
+  "name": "Florian Troesch",
+  "affiliation": "Schindler (Switzerland)",
+  "country": "CH",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5088820229": {
+  "name": "Armin Wittneben",
+  "affiliation": "ETH Zurich",
+  "country": "CH",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5029895455": {
+  "name": "Marco Piavanini",
+  "affiliation": "Politecnico di Milano",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5072048690": {
+  "name": "Luca A. L. Barbieri",
+  "affiliation": "Politecnico di Milano",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5071150969": {
+  "name": "Mattia Brambilla",
+  "affiliation": "Politecnico di Milano",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5011552194": {
+  "name": "Bin Liu",
+  "affiliation": "KU Leuven",
+  "country": "BE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5065258049": {
+  "name": "Andrea P. Guevara",
+  "affiliation": "KU Leuven",
+  "country": "BE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5083014277": {
+  "name": "Sibren De Bast",
+  "affiliation": "KU Leuven",
+  "country": "BE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5103209064": {
+  "name": "Chunhua Geng",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5018252975": {
+  "name": "Traian Emanuel Abrudan",
+  "affiliation": "Nokia (Finland)",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5113490856": {
+  "name": "Veli‐Matti Kolmonen",
+  "affiliation": "Nokia (Finland)",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5048749344": {
+  "name": "Ling Yang",
+  "affiliation": "Tongji University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5060658591": {
+  "name": "Yangkang Yu",
+  "affiliation": "Tongji University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5007519947": {
+  "name": "Bofeng Li",
+  "affiliation": "Tongji University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5003755942": {
+  "name": "Milad Johnny",
+  "affiliation": "University of Toronto",
+  "country": "CA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5018970288": {
+  "name": "Lili Zheng",
+  "affiliation": "South China University of Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5009739992": {
+  "name": "Bin‐Jie Hu",
+  "affiliation": "South China University of Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5019459070": {
+  "name": "Jinguang Qiu",
+  "affiliation": "South China University of Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5112506454": {
+  "name": "Meng Gao",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101839202": {
+  "name": "Xiaolong Yang",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5035923382": {
+  "name": "Tolga Atalay",
+  "affiliation": "Virginia Tech",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5054709490": {
+  "name": "Yv Zhang",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5067339415": {
+  "name": "Shuliang Gui",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5140855338": {
+  "name": "Zelong Yi",
+  "affiliation": "Ningbo University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5044423542": {
+  "name": "Hua Chen",
+  "affiliation": "Ningbo University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5062908102": {
+  "name": "Wei Liu",
+  "affiliation": "Hong Kong Polytechnic University",
+  "country": "HK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5157156761": {
+  "name": "Songjie Yang",
+  "affiliation": "University of Electronic Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5090432215": {
+  "name": "Chau Yuen",
+  "affiliation": "Nanyang Technological University",
+  "country": "SG",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5109063207": {
+  "name": "Hing Cheung So",
+  "affiliation": "City University of Hong Kong",
+  "country": "HK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5006819249": {
+  "name": "Jian Hua Zou",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5031229496": {
+  "name": "Friedrich Burmeister",
+  "affiliation": "Technische Universität Dresden",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5010755404": {
+  "name": "Zhongju Li",
+  "affiliation": "Technische Universität Dresden",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5078883352": {
+  "name": "Nick Schwarzenberg",
+  "affiliation": "Technische Universität Dresden",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5112485795": {
+  "name": "Andreas Trasl",
+  "affiliation": "Centre for Tactile Internet with Human-in-the-Loop",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5050683159": {
+  "name": "Tsung-Ting Tsai",
+  "affiliation": "National Yang Ming Chiao Tung University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101437262": {
+  "name": "Chun-Jie Chiu",
+  "affiliation": "National Yang Ming Chiao Tung University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5041405360": {
+  "name": "Daniel Neunteufel",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5058530447": {
+  "name": "Stefan Grebien",
+  "affiliation": "Graz University of Technology",
+  "country": "AT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5042607765": {
+  "name": "Stefan Hechenberger",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5051680902": {
+  "name": "Klaus Witrisal",
+  "affiliation": "Graz University of Technology",
+  "country": "AT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5040539346": {
+  "name": "Holger Arthaber",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5001707210": {
+  "name": "Wu Yang",
+  "affiliation": "Southeast University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5018166221": {
+  "name": "Chen Huang",
+  "affiliation": "Southeast University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5102587341": {
+  "name": "Mamadou Lamarana Diallo",
+  "affiliation": "Centre National de la Recherche Scientifique",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5039348578": {
+  "name": "Antoine Courtay",
+  "affiliation": "Centre National de la Recherche Scientifique",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5057865165": {
+  "name": "Mickaël Le Gentil",
+  "affiliation": "Institut de Recherche en Informatique et Systèmes Aléatoires",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5001929143": {
+  "name": "Olivier Berder",
+  "affiliation": "Centre National de la Recherche Scientifique",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101547915": {
+  "name": "Xiaoqian Du",
+  "affiliation": "Xi'an Jiaotong University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5076043225": {
+  "name": "Zhenzhen Gao",
+  "affiliation": "Xi'an Jiaotong University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5136261944": {
+  "name": "Zhizhen Li",
+  "affiliation": "North Carolina State University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5035732692": {
+  "name": "Xuanhao Luo",
+  "affiliation": "North Carolina State University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100373044": {
+  "name": "Yuchen Liu",
+  "affiliation": "North Carolina State University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5013729643": {
+  "name": "Helin Yang",
+  "affiliation": "Nanyang Technological University",
+  "country": "SG",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5103632763": {
+  "name": "Wen‐De Zhong",
+  "affiliation": "Nanyang Technological University",
+  "country": "SG",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100418553": {
+  "name": "Chen Chen",
+  "affiliation": "Chongqing University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5069615108": {
+  "name": "Pengfei Du",
+  "affiliation": "Agency for Science, Technology and Research",
+  "country": "SG",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100600225": {
+  "name": "Sheng Zhang",
+  "affiliation": "Nanyang Technological University",
+  "country": "SG",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5037456697": {
+  "name": "Xianzhong Xie",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101984901": {
+  "name": "Jawad Ali",
+  "affiliation": "King Mongkut's University of Technology North Bangkok",
+  "country": "TH",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5064580401": {
+  "name": "Adam Z. Narbudowicz",
+  "affiliation": "Trinity College Dublin",
+  "country": "IE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5071131306": {
+  "name": "Kamol Kaemarungsi",
+  "affiliation": "National Science and Technology Development Agency",
+  "country": "TH",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5060445574": {
+  "name": "Suramate Chalermwisutkul",
+  "affiliation": "King Mongkut's University of Technology North Bangkok",
+  "country": "TH",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5039927858": {
+  "name": "Jiguang He",
+  "affiliation": "Technology Innovation Institute",
+  "country": "AE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5020401825": {
+  "name": "Aymen Fakhreddine",
+  "affiliation": "Technology Innovation Institute",
+  "country": "AE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101692229": {
+  "name": "Qi Cao",
+  "affiliation": "Xidian University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5085122097": {
+  "name": "Ahmed Elmogy",
+  "affiliation": "University of Victoria",
+  "country": "CA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5009705432": {
+  "name": "Tao Lű",
+  "affiliation": "University of Victoria",
+  "country": "CA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5085240055": {
+  "name": "Robert Westendorp",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5070273761": {
+  "name": "Kishore Reddy",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5079512305": {
+  "name": "Masood Jan",
+  "affiliation": "Institut Supérieur d'Électronique de Paris",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100624366": {
+  "name": "Xun Zhang - France",
+  "affiliation": "Institut Supérieur d'Électronique de Paris",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5109450149": {
+  "name": "Alexander Artemenko",
+  "affiliation": "Robert Bosch (Germany)",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5052232623": {
+  "name": "Wenxin Dong",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5019027546": {
+  "name": "Fabio Mavilia",
+  "affiliation": "Istituto di Scienza e Tecnologie dell'Informazione \"Alessandro Faedo\"",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5089531233": {
+  "name": "Paolo Barsocchi",
+  "affiliation": "Istituto di Scienza e Tecnologie dell'Informazione \"Alessandro Faedo\"",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5039081963": {
+  "name": "Francesco Furfari",
+  "affiliation": "Istituto di Scienza e Tecnologie dell'Informazione \"Alessandro Faedo\"",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5009901082": {
+  "name": "Davide La Rosa",
+  "affiliation": "Istituto di Scienza e Tecnologie dell'Informazione \"Alessandro Faedo\"",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5001727216": {
+  "name": "Michele Girolami",
+  "affiliation": "Istituto di Scienza e Tecnologie dell'Informazione \"Alessandro Faedo\"",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101437651": {
+  "name": "Hui Yuan",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100642010": {
+  "name": "Yong Wang",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5075251557": {
+  "name": "Weiqiang Tan",
+  "affiliation": "Guangzhou University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5085520447": {
+  "name": "JinYi Yoon",
+  "affiliation": "Virginia Tech",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5006920003": {
+  "name": "HyungJune Lee",
+  "affiliation": "Ewha Womans University",
+  "country": "KR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5081121079": {
+  "name": "Lucie Klus",
+  "affiliation": "Tampere University",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5074836816": {
+  "name": "Roman Klus",
+  "affiliation": "Tampere University",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5063382658": {
+  "name": "Elena Simona Lohan",
+  "affiliation": "Tampere University",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5042903447": {
+  "name": "Zhongchun Wang",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100646402": {
+  "name": "Li Sheng",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5067863461": {
+  "name": "Shuyu Li",
+  "affiliation": "University of Nottingham Ningbo China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5074839920": {
+  "name": "Sherif Welsen",
+  "affiliation": "University of Nottingham Ningbo China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5089063979": {
+  "name": "Vladimir Brusić",
+  "affiliation": "University of Nottingham Ningbo China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100400483": {
+  "name": "Ziqiang Wang",
+  "affiliation": "Tampere University",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5036533907": {
+  "name": "Lei Xie",
+  "affiliation": "Southeast University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5026335787": {
+  "name": "Qun Wan",
+  "affiliation": "University of Electronic Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5114111724": {
+  "name": "Haozhou Hu",
+  "affiliation": "Virginia Tech",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5052487611": {
+  "name": "Richard Michael Buehrer",
+  "affiliation": "Virginia Tech",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5053860576": {
+  "name": "Seung Min Yu",
+  "affiliation": "Korea Railroad Research Institute",
+  "country": "KR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5027907258": {
+  "name": "Jihong Park",
+  "affiliation": "Deakin University",
+  "country": "AU",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5036592953": {
+  "name": "Seung‐Woo Ko",
+  "affiliation": "Inha University",
+  "country": "KR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5012074910": {
+  "name": "Alireza Sheikh",
+  "affiliation": "Imec the Netherlands",
+  "country": "NL",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5108279202": {
+  "name": "Amirashkan Farsaei",
+  "affiliation": "Imec the Netherlands",
+  "country": "NL",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5071726531": {
+  "name": "Ali Owfi",
+  "affiliation": "Clemson University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5111135601": {
+  "name": "ChunChih Lin",
+  "affiliation": "Clemson University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5086516289": {
+  "name": "Linke Guo",
+  "affiliation": "Clemson University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5035395012": {
+  "name": "Fatemeh Afghah",
+  "affiliation": "Clemson University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5006871792": {
+  "name": "Jonathan Ashdown",
+  "affiliation": "United States Air Force Research Laboratory",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5090483918": {
+  "name": "Kurt Turck",
+  "affiliation": "United States Air Force Research Laboratory",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5068113554": {
+  "name": "Guoda Tian",
+  "affiliation": "Lund University",
+  "country": "SE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5007039380": {
+  "name": "Ilayda Yaman",
+  "affiliation": "Lund University",
+  "country": "SE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5055278686": {
+  "name": "Michiel Sandra",
+  "affiliation": "Lund University",
+  "country": "SE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100322345": {
+  "name": "Liang Liu",
+  "affiliation": "Lund University",
+  "country": "SE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5082556541": {
+  "name": "Leonardo Terças",
+  "affiliation": "University of Oulu",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5108919983": {
+  "name": "Carlos Héracles Moraes Lima",
+  "affiliation": "University of Oulu",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5002165448": {
+  "name": "Jani Saloranta",
+  "affiliation": "University of Oulu",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5088606308": {
+  "name": "Qiaolin Pu",
+  "affiliation": "Hong Kong Baptist University",
+  "country": "HK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5026001950": {
+  "name": "Xiaoge Huang",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101856072": {
+  "name": "Yanmeng Wang",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5120751641": {
+  "name": "Michael Ta",
+  "affiliation": "Université Paris-Panthéon-Assas",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5070544873": {
+  "name": "Elizabeth Colin",
+  "affiliation": "Université Paris-Panthéon-Assas",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5013850026": {
+  "name": "Laurie Conteville",
+  "affiliation": "Université Paris-Panthéon-Assas",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5063860332": {
+  "name": "Jean‐Marc Laheurte",
+  "affiliation": "Centre National de la Recherche Scientifique",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5036415489": {
+  "name": "Ilia Karmanov",
+  "affiliation": "Qualcomm (United States)",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5060435886": {
+  "name": "Farhad Ghazvinian Zanjani",
+  "affiliation": "Qualcomm (United States)",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5071334172": {
+  "name": "Ishaque Kadampot",
+  "affiliation": "Qualcomm (United States)",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5109230218": {
+  "name": "Heng-Shao Yu",
+  "affiliation": "National Taiwan University of Science and Technology",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5115842309": {
+  "name": "Yu-Chiao Jhuang",
+  "affiliation": "National Taiwan University of Science and Technology",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5059627549": {
+  "name": "Jenq‐Shiou Leu",
+  "affiliation": "National Taiwan University of Science and Technology",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5050116161": {
+  "name": "Shuang Jia",
+  "affiliation": "Harbin Institute of Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5070870785": {
+  "name": "Shouming Wei",
+  "affiliation": "Harbin Institute of Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5061177170": {
+  "name": "Yunhai Fu",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5140628161": {
+  "name": "Yangfei Kang",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5129923387": {
+  "name": "Chenglin Huang",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100765018": {
+  "name": "Wei He",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5130184125": {
+  "name": "Zhaoyu Li",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5036982027": {
+  "name": "Xiucheng Wang",
+  "affiliation": "Xidian University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5140737803": {
+  "name": "Tingwei Yuan",
+  "affiliation": "Xidian University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5140612712": {
+  "name": "Yang Cao",
+  "affiliation": "Southwest Jiaotong University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5050651525": {
+  "name": "Nan Cheng",
+  "affiliation": "Xidian University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5048712226": {
+  "name": "Ruijin Sun",
+  "affiliation": "Xidian University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5061723765": {
+  "name": "Weihua Zhuang",
+  "affiliation": "University of Waterloo",
+  "country": "CA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5023345452": {
+  "name": "Seyed Mohsen Samadani",
+  "affiliation": "Polytechnique Montréal",
+  "country": "CA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5038488044": {
+  "name": "Yvon Savaria",
+  "affiliation": "Polytechnique Montréal",
+  "country": "CA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5032479034": {
+  "name": "Chahé Nerguizian",
+  "affiliation": "Polytechnique Montréal",
+  "country": "CA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5133191197": {
+  "name": "Xinyu Ning",
+  "affiliation": "Beijing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100779099": {
+  "name": "Yitong Liu",
+  "affiliation": "Beijing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5046948967": {
+  "name": "Zhi Yuan Sun",
+  "affiliation": "Tsinghua University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5034693737": {
+  "name": "Qixing Wang",
+  "affiliation": "China Mobile Research Institute",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5106408684": {
+  "name": "Jiangzhou Wang",
+  "affiliation": "University of Kent",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5116295905": {
+  "name": "Fatih Ayten",
+  "affiliation": "Tampere University",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5012132140": {
+  "name": "Mehmet C. Ilter",
+  "affiliation": "Tampere University",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5087233014": {
+  "name": "Ossi Kaltiokallio",
+  "affiliation": "Tampere University",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5044609448": {
+  "name": "Jukka Talvitie",
+  "affiliation": "Tampere University",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5114246682": {
+  "name": "Geng Wang",
+  "affiliation": "The University of Sydney",
+  "country": "AU",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5021052588": {
+  "name": "Peng Cheng",
+  "affiliation": "La Trobe University",
+  "country": "AU",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100673375": {
+  "name": "Shenghong Li",
+  "affiliation": "Commonwealth Scientific and Industrial Research Organisation",
+  "country": "AU",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5060894111": {
+  "name": "Youjia Chen",
+  "affiliation": "Fuzhou University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5043371405": {
+  "name": "Branka S. Vucetic",
+  "affiliation": "The University of Sydney",
+  "country": "AU",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5065513913": {
+  "name": "Anish Shastri",
+  "affiliation": "University of Trento",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5018581636": {
+  "name": "Steve Blandino",
+  "affiliation": "National Institute of Standards and Technology",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5062144893": {
+  "name": "Camillo Gentile",
+  "affiliation": "National Institute of Standards and Technology",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5059421121": {
+  "name": "Chiehping Lai",
+  "affiliation": "National Institute of Standards and Technology",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5031241559": {
+  "name": "Alexis A. Dowhuszko",
+  "affiliation": "Centre Tecnologic de Telecomunicacions de Catalunya",
+  "country": "ES",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5054276159": {
+  "name": "Kiran K. Vangapattu",
+  "affiliation": "Aalto University",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5051300130": {
+  "name": "Jyri Hämäläinen",
+  "affiliation": "Aalto University",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5036110624": {
+  "name": "Risto Wichman",
+  "affiliation": "Aalto University",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5059347447": {
+  "name": "Hsiao-Chien Tsai",
+  "affiliation": "National Yang Ming Chiao Tung University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5086912890": {
+  "name": "Po‐Hsuan Tseng",
+  "affiliation": "National Taipei University of Technology",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5103164875": {
+  "name": "Huiwen Zheng",
+  "affiliation": "Tsinghua University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100681428": {
+  "name": "Xiaofeng Zhong",
+  "affiliation": "Tsinghua University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100346767": {
+  "name": "Peng Liu",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5119881889": {
+  "name": "Baran Asilioglu",
+  "affiliation": "Bilkent University",
+  "country": "TR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5060023238": {
+  "name": "Sinan Gezici",
+  "affiliation": "Bilkent University",
+  "country": "TR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5146439638": {
+  "name": "Bernardo Santos",
+  "affiliation": "Universidade de Leiria e Oeste",
+  "country": "PT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5146565852": {
+  "name": "João Domingos",
+  "affiliation": "Universidade de Leiria e Oeste",
+  "country": "PT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5013370155": {
+  "name": "Luís Duarte",
+  "affiliation": "Universidade de Leiria e Oeste",
+  "country": "PT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5026932022": {
+  "name": "João R. Reis",
+  "affiliation": "Universidade de Leiria e Oeste",
+  "country": "PT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5092519192": {
+  "name": "Samuel Madail",
+  "affiliation": "Altice Portugal (Portugal)",
+  "country": "PT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5110756471": {
+  "name": "José Salgado",
+  "affiliation": "Altice Portugal (Portugal)",
+  "country": "PT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5037306092": {
+  "name": "Rafael F. S. Caldeirinha",
+  "affiliation": "Universidade de Leiria e Oeste",
+  "country": "PT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5140640894": {
+  "name": "Yicheng Dong",
+  "affiliation": "University of Glasgow",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5124030430": {
+  "name": "Rashid Iqbal",
+  "affiliation": "University of Glasgow",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5081575779": {
+  "name": "Julien Le Kernec",
+  "affiliation": "University of Glasgow",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5026932755": {
+  "name": "Hanaa Abumarshoud",
+  "affiliation": "University of Glasgow",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5085595206": {
+  "name": "Petr Kaděra",
+  "affiliation": "Brno University of Technology",
+  "country": "CZ",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5007791300": {
+  "name": "Lisa Schmitt",
+  "affiliation": "Ruhr University Bochum",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5027371003": {
+  "name": "Martin Schüßler",
+  "affiliation": "Technische Universität Darmstadt",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5085704548": {
+  "name": "Jaroslav Láčík",
+  "affiliation": "Brno University of Technology",
+  "country": "CZ",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101442874": {
+  "name": "Zhiyu Zhu",
+  "affiliation": "Beijing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100397516": {
+  "name": "Yang Yang",
+  "affiliation": "Beijing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5058648594": {
+  "name": "Caili Guo",
+  "affiliation": "Beijing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5050046664": {
+  "name": "Chunyan Feng",
+  "affiliation": "Beijing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5114246527": {
+  "name": "Bowen Jia",
+  "affiliation": "China Electronics Standardization Institute",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101981289": {
+  "name": "Jiaqi He",
+  "affiliation": "University of Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5026341917": {
+  "name": "Xianqing Jin",
+  "affiliation": "University of Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100679028": {
+  "name": "Chen Gong",
+  "affiliation": "University of Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5080627309": {
+  "name": "Nuo Huang",
+  "affiliation": "University of Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5072373301": {
+  "name": "Zhengyuan Xu",
+  "affiliation": "University of Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5085277032": {
+  "name": "Xiaodong Wu",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100862079": {
+  "name": "Liangcai Zhou",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5057802816": {
+  "name": "Yunqiang Wu",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100677062": {
+  "name": "Ya Wang",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5023268287": {
+  "name": "Yang Zheng",
+  "affiliation": "Xidian University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5089007798": {
+  "name": "Yan Rong Shi",
+  "affiliation": "Xidian University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5004735249": {
+  "name": "Rafail Ismayilov",
+  "affiliation": "Fraunhofer Institute for Telecommunications, Heinrich Hertz Institute",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5082367041": {
+  "name": "Renato L. G. Cavalcante",
+  "affiliation": "Fraunhofer Institute for Telecommunications, Heinrich Hertz Institute",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5048803857": {
+  "name": "Giacomo Paolini",
+  "affiliation": "University of Bologna",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5007555237": {
+  "name": "Diego Masotti",
+  "affiliation": "University of Bologna",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5060560701": {
+  "name": "Francesco Antoniazzi",
+  "affiliation": "University of Bologna",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5043773944": {
+  "name": "Tullio Salmon Cinotti",
+  "affiliation": "University of Bologna",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5010753221": {
+  "name": "Alessandra Costanzo",
+  "affiliation": "University of Bologna",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5115736648": {
+  "name": "Semih Serhat Karakaya",
+  "affiliation": "Istanbul Technical University",
+  "country": "TR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5012091459": {
+  "name": "Talip Tolga Sarı",
+  "affiliation": "Istanbul Technical University",
+  "country": "TR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5035900533": {
+  "name": "Elif Ak",
+  "affiliation": "Istanbul Technical University",
+  "country": "TR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5048431501": {
+  "name": "Berk Canberk",
+  "affiliation": "Edinburgh Napier University",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5049119324": {
+  "name": "Gökhan Seçinti",
+  "affiliation": "Istanbul Technical University",
+  "country": "TR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5035196218": {
+  "name": "Nima Sheikholeslami",
+  "affiliation": "University of Toronto",
+  "country": "CA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5030250910": {
+  "name": "Andrea Motroni",
+  "affiliation": "University of Pisa",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5104560627": {
+  "name": "Glauco Cecchi",
+  "affiliation": "University of Pisa",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5008887340": {
+  "name": "Alice Buffi",
+  "affiliation": "University of Pisa",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5027491138": {
+  "name": "Paolo Nepa",
+  "affiliation": "University of Pisa",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101989480": {
+  "name": "Yue Jin",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100453979": {
+  "name": "Heng Wang",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5076214122": {
+  "name": "Yiruo Lin",
+  "affiliation": "China University of Mining and Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5080131701": {
+  "name": "Kegen Yu",
+  "affiliation": "China University of Mining and Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5060315277": {
+  "name": "Lianxiao Hao",
+  "affiliation": "China University of Mining and Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5027386556": {
+  "name": "Jin Wang",
+  "affiliation": "China University of Mining and Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5032913893": {
+  "name": "Jinwei Bu",
+  "affiliation": "China University of Mining and Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5034201659": {
+  "name": "Van-Linh Nguyen",
+  "affiliation": "National Chung Cheng University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5052254001": {
+  "name": "Lan-Huong Nguyen",
+  "affiliation": "National Chung Cheng University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5084330488": {
+  "name": "Po‐Ching Lin",
+  "affiliation": "National Chung Cheng University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5035925200": {
+  "name": "Ren‐Hung Hwang",
+  "affiliation": "National Yang Ming Chiao Tung University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5041832591": {
+  "name": "Siyu Tang",
+  "affiliation": "Shanghai University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5109343769": {
+  "name": "Kaixuan Huang",
+  "affiliation": "Shanghai University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5089432787": {
+  "name": "Hao Zhang",
+  "affiliation": "Chongqing University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100399797": {
+  "name": "Kai Liu",
+  "affiliation": "Chongqing University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5112610729": {
+  "name": "Qingxia Shang",
+  "affiliation": "Chongqing University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5051395807": {
+  "name": "Liang Feng",
+  "affiliation": "Chongqing University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100408399": {
+  "name": "Chao Chen",
+  "affiliation": "Chongqing University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5086911362": {
+  "name": "Zhou Wu",
+  "affiliation": "Chongqing University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5055813479": {
+  "name": "Songtao Guo",
+  "affiliation": "Chongqing University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5083767078": {
+  "name": "Taofeek A. O. Yusuf",
+  "affiliation": "NEC (Germany)",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5041014851": {
+  "name": "Sigurd S. Petersen",
+  "affiliation": "Aalborg University",
+  "country": "DK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5060938450": {
+  "name": "Puchu Li",
+  "affiliation": "Aalborg University",
+  "country": "DK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5079162846": {
+  "name": "Jian Ren",
+  "affiliation": "Xidian University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5022294134": {
+  "name": "Placido Mursia",
+  "affiliation": "NEC (Germany)",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5071187690": {
+  "name": "Vincenzo Sciancalepore",
+  "affiliation": "NEC (Germany)",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5003566540": {
+  "name": "Gilberto Berardinelli",
+  "affiliation": "Aalborg University",
+  "country": "DK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5045025355": {
+  "name": "Ming Shen",
+  "affiliation": "Aalborg University",
+  "country": "DK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5000647005": {
+  "name": "Lin Bai",
+  "affiliation": "Beijing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5035486563": {
+  "name": "Zohreh Hajiakhondi-Meybodi",
+  "affiliation": "Concordia University",
+  "country": "CA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5004513656": {
+  "name": "Ming Hou",
+  "affiliation": "Defence Research and Development Canada",
+  "country": "CA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5058253407": {
+  "name": "Arash Mohammadi",
+  "affiliation": "Concordia University",
+  "country": "CA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100606922": {
+  "name": "Xiaoyang Li",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5110818130": {
+  "name": "Yue Jin",
+  "affiliation": "Chongqing Jiaotong University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100780470": {
+  "name": "Lingxia Li",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5079334568": {
+  "name": "Feiyu Jin",
+  "affiliation": "Chongqing University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5048871266": {
+  "name": "Weiwei Wu",
+  "affiliation": "Southeast University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5102946364": {
+  "name": "Jingjing Cao",
+  "affiliation": "Wuhan University of Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5063431322": {
+  "name": "Xiangping Zhai",
+  "affiliation": "Nanjing University of Aeronautics and Astronautics",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101868199": {
+  "name": "Minmin Liu",
+  "affiliation": "Xi'an Jiaotong University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100445218": {
+  "name": "Yu Wang",
+  "affiliation": "Shanghai University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5028814131": {
+  "name": "Guangbing Zhou",
+  "affiliation": "South China Robotics Innovative Research Institute",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5002077042": {
+  "name": "Shao-Yung Huang",
+  "affiliation": "National Taiwan University of Science and Technology",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5115602456": {
+  "name": "Jingwen Liu",
+  "affiliation": "National Taiwan University of Science and Technology",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5111731902": {
+  "name": "Min-Chieh Yu",
+  "affiliation": "National Taiwan University of Science and Technology",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5008965288": {
+  "name": "Fangzhan Shi",
+  "affiliation": "University College London",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100761698": {
+  "name": "Wenda Li",
+  "affiliation": "University of Dundee",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5007767121": {
+  "name": "Chong Tang",
+  "affiliation": "University College London",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5082394259": {
+  "name": "Yuan Fang",
+  "affiliation": "University College London",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5082357129": {
+  "name": "Paul Victor Brennan",
+  "affiliation": "University College London",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5037025833": {
+  "name": "Kevin Chetty",
+  "affiliation": "University College London",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5050333667": {
+  "name": "Hao Gu",
+  "affiliation": "Southeast University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101505697": {
+  "name": "Jun Lan Yang",
+  "affiliation": "Southeast University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5102787243": {
+  "name": "Zhengran He",
+  "affiliation": "Nanjing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5055088263": {
+  "name": "Hung-Yi Yen",
+  "affiliation": "National Yang Ming Chiao Tung University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5029141791": {
+  "name": "Zhong-Ting Tsai",
+  "affiliation": "National Yang Ming Chiao Tung University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5061195872": {
+  "name": "Yuan-Ching Chen",
+  "affiliation": "National Yang Ming Chiao Tung University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5115636472": {
+  "name": "Hanzhi Yu",
+  "affiliation": "University of Miami",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5022152202": {
+  "name": "Baptiste Pestourie",
+  "affiliation": "Institut polytechnique de Grenoble",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5010752380": {
+  "name": "Vincent Beroulle",
+  "affiliation": "Institut polytechnique de Grenoble",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5002107882": {
+  "name": "Nicolas Fourty",
+  "affiliation": "Institut polytechnique de Grenoble",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100602967": {
+  "name": "Yang Pan",
+  "affiliation": "Shanghai University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5016587867": {
+  "name": "Richa Bharadwaj",
+  "affiliation": "Indian Institute of Technology Delhi",
+  "country": "IN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5064944310": {
+  "name": "Shiban Kishen Koul",
+  "affiliation": "Indian Institute of Technology Delhi",
+  "country": "IN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5115602752": {
+  "name": "Linchao Li",
+  "affiliation": "Beijing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5036311776": {
+  "name": "Yu Tong",
+  "affiliation": "Beijing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5026622212": {
+  "name": "Shuo Liu",
+  "affiliation": "Beijing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100724039": {
+  "name": "Yue Yin",
+  "affiliation": "Beijing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5081699785": {
+  "name": "Takeru Fukushima",
+  "affiliation": "The University of Osaka",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5078568721": {
+  "name": "Hirantha Abeysekera",
+  "affiliation": "NTT (Japan)",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5001123770": {
+  "name": "Shunsuke Saruwatari",
+  "affiliation": "The University of Osaka",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5046987979": {
+  "name": "Takashi Watanabe",
+  "affiliation": "The University of Osaka",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5157658297": {
+  "name": "Jianrui Chen",
+  "affiliation": "Beijing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5007193367": {
+  "name": "Xinghe Chu",
+  "affiliation": "Beijing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5049121667": {
+  "name": "AnPei Li",
+  "affiliation": "Beijing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5121744694": {
+  "name": "Minchi Ruan",
+  "affiliation": "Beijing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101372360": {
+  "name": "Zhirui Yin",
+  "affiliation": "Beijing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5092990872": {
+  "name": "Luisa Schuhmacher",
+  "affiliation": "KU Leuven",
+  "country": "BE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5059375633": {
+  "name": "Hazem Sallouha",
+  "affiliation": "KU Leuven",
+  "country": "BE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5023432883": {
+  "name": "Ihsane Gryech",
+  "affiliation": "Université Libre de Bruxelles",
+  "country": "BE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5038743579": {
+  "name": "Minseuk Kim",
+  "affiliation": "Korea Advanced Institute of Science and Technology",
+  "country": "KR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5043065848": {
+  "name": "Changjun Kim",
+  "affiliation": "Korea Advanced Institute of Science and Technology",
+  "country": "KR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5075516902": {
+  "name": "Dongsoo Han",
+  "affiliation": "Korea Advanced Institute of Science and Technology",
+  "country": "KR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5024641678": {
+  "name": "June‐Koo Kevin Rhee",
+  "affiliation": "Korea Advanced Institute of Science and Technology",
+  "country": "KR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101957793": {
+  "name": "Weiwei Li",
+  "affiliation": "Shanghai University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5066407180": {
+  "name": "Zhou Su",
+  "affiliation": "Shanghai University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100736887": {
+  "name": "Kuan Zhang",
+  "affiliation": "University of Nebraska–Lincoln",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5060341203": {
+  "name": "Abderrahim Benslimane",
+  "affiliation": "Université d'Avignon et des Pays de Vaucluse",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100443314": {
+  "name": "Yajun Zhang",
+  "affiliation": "Inner Mongolia University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5161998171": {
+  "name": "Chaoyang Du",
+  "affiliation": "Inner Mongolia University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5074327042": {
+  "name": "Yi Luo",
+  "affiliation": "Inner Mongolia University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5103780219": {
+  "name": "Guochen Yu",
+  "affiliation": "Inner Mongolia University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5054243209": {
+  "name": "Tianshuang Qiu",
+  "affiliation": "Dalian University of Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5051464826": {
+  "name": "Ashkan Goharfar",
+  "affiliation": "Amirkabir University of Technology",
+  "country": "IR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5041256560": {
+  "name": "Jaber Babaki",
+  "affiliation": "Amirkabir University of Technology",
+  "country": "IR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100753558": {
+  "name": "Yang Jie Wu",
+  "affiliation": "Southeast University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101870134": {
+  "name": "Junling Li",
+  "affiliation": "Southeast University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100425795": {
+  "name": "Li Zhang",
+  "affiliation": "Southeast University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5069957567": {
+  "name": "Karthik Muthineni",
+  "affiliation": "Robert Bosch (Germany)",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101586254": {
+  "name": "Josep Vidal",
+  "affiliation": "Universitat Politècnica de Catalunya",
+  "country": "ES",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5017911519": {
+  "name": "Montse Nájar",
+  "affiliation": "Universitat Politècnica de Catalunya",
+  "country": "ES",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5089614585": {
+  "name": "Saad Mehmood Sheikh",
+  "affiliation": "COMSATS University Islamabad",
+  "country": "PK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5073254607": {
+  "name": "Hafiz M. Asif",
+  "affiliation": "Sultan Qaboos University",
+  "country": "OM",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5042529202": {
+  "name": "Kaamran Raahemifar",
+  "affiliation": "Sultan Qaboos University",
+  "country": "OM",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5082200006": {
+  "name": "Firdous Kausar",
+  "affiliation": "Sultan Qaboos University",
+  "country": "OM",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5076776322": {
+  "name": "Joel J. P. C. Rodrigues",
+  "affiliation": "Universidade Federal do Piauí",
+  "country": "BR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5005298352": {
+  "name": "Haiyao Yu",
+  "affiliation": "The University of Sydney",
+  "country": "AU",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5079772530": {
+  "name": "Changyang She",
+  "affiliation": "The University of Sydney",
+  "country": "AU",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5071748895": {
+  "name": "Yunkai Hu",
+  "affiliation": "The University of Sydney",
+  "country": "AU",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5092033396": {
+  "name": "Rui Wang",
+  "affiliation": "The University of Sydney",
+  "country": "AU",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100662179": {
+  "name": "Zhitao Zhang",
+  "affiliation": "Beijing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5045995606": {
+  "name": "Julian Cheng",
+  "affiliation": "University of British Columbia",
+  "country": "CA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101828696": {
+  "name": "Zhitao Guo",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5074399745": {
+  "name": "Dapeng Deng",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100398729": {
+  "name": "Ling Wang",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5018436399": {
+  "name": "Zengwen Li",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101958968": {
+  "name": "Xuezhi Tan",
+  "affiliation": "Harbin Institute of Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5064750853": {
+  "name": "Danyang Qin",
+  "affiliation": "Heilongjiang University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5121713737": {
+  "name": "Varun S. Advani",
+  "affiliation": "Iowa State University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5044819228": {
+  "name": "Ahmed Nasser",
+  "affiliation": "King Abdullah University of Science and Technology",
+  "country": "SA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5024301241": {
+  "name": "Mohamed Y. Selim",
+  "affiliation": "Iowa State University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5088865837": {
+  "name": "Xiaoyu Wan",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5123327146": {
+  "name": "Ayesh Abu Lehyeh",
+  "affiliation": "University of Vermont",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5023971728": {
+  "name": "Anastassia Gharib",
+  "affiliation": "American University of Sharjah",
+  "country": "AE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5001816279": {
+  "name": "Safwan Wshah",
+  "affiliation": "University of Vermont",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5034455446": {
+  "name": "Sagnik Bhattacharya",
+  "affiliation": "Samsung (South Korea)",
+  "country": "KR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5103257711": {
+  "name": "Junyoung Choi",
+  "affiliation": "Samsung (South Korea)",
+  "country": "KR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100318506": {
+  "name": "Joohyun Lee",
+  "affiliation": "Samsung (South Korea)",
+  "country": "KR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5045829064": {
+  "name": "Hyun Seob Oh",
+  "affiliation": "Samsung (South Korea)",
+  "country": "KR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5109685897": {
+  "name": "Seungbeom Seo",
+  "affiliation": "Samsung (South Korea)",
+  "country": "KR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5068622912": {
+  "name": "Jinwook Seo",
+  "affiliation": "Samsung (South Korea)",
+  "country": "KR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5108910430": {
+  "name": "Lantu Guo",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101187944": {
+  "name": "Haoming Yang",
+  "affiliation": "Beijing Institute of Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5136134802": {
+  "name": "Qiran Zhao",
+  "affiliation": "Beijing Institute of Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5076988964": {
+  "name": "Hao Wang",
+  "affiliation": "Beijing Institute of Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5102923184": {
+  "name": "Chi Harold Liu",
+  "affiliation": "Beijing Institute of Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5102013272": {
+  "name": "Guozheng Li",
+  "affiliation": "Beijing Institute of Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5054991337": {
+  "name": "Guoren Wang",
+  "affiliation": "Beijing Institute of Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5039176528": {
+  "name": "Jian Tang",
+  "affiliation": "Midea Group (China)",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5001469325": {
+  "name": "Dapeng Oliver Wu",
+  "affiliation": "City University of Hong Kong",
+  "country": "HK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5004083183": {
+  "name": "Yuchen Shi",
+  "affiliation": "Tongji University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101420530": {
+  "name": "Xiaoxiao Yang",
+  "affiliation": "Xiamen University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100376524": {
+  "name": "Yuying Sun",
+  "affiliation": "Xiamen University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5069530484": {
+  "name": "José Rodríguez-Piñeiro",
+  "affiliation": "Tongji University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5011828589": {
+  "name": "Tomás Domínguez-Bolaño",
+  "affiliation": "Universidade da Coruña",
+  "country": "ES",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5093111336": {
+  "name": "Harry Wong Hung-Jun",
+  "affiliation": "National Chung Cheng University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5113029531": {
+  "name": "Yu-Chia Lin",
+  "affiliation": "National Chung Cheng University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5058994438": {
+  "name": "W. H. Chen",
+  "affiliation": "National Yang Ming Chiao Tung University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101652889": {
+  "name": "Chih‐Yu Lin",
+  "affiliation": "National Taiwan Ocean University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5111740069": {
+  "name": "Yu‐Chee Tseng",
+  "affiliation": "National Yang Ming Chiao Tung University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5075550185": {
+  "name": "Yiping Zuo",
+  "affiliation": "Nanjing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5064712509": {
+  "name": "Zhengxin Guo",
+  "affiliation": "Nanjing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101516623": {
+  "name": "Chen Dai",
+  "affiliation": "Nanjing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5040161646": {
+  "name": "Jiajia Guo",
+  "affiliation": "Southeast University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100602821": {
+  "name": "Fu Xiao",
+  "affiliation": "Nanjing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5109790670": {
+  "name": "Wendi Liang",
+  "affiliation": "Chinese University of Hong Kong",
+  "country": "HK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5115695099": {
+  "name": "Zewei Wang",
+  "affiliation": "Chinese University of Hong Kong",
+  "country": "HK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5038295261": {
+  "name": "Sheng Hui Guo",
+  "affiliation": "Guangdong Laboratory of Artificial Intelligence and Digital Economy (Shenzhen)",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5046354269": {
+  "name": "Jiali Cao",
+  "affiliation": "State Key Laboratory of Media Convergence and Communication",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100359976": {
+  "name": "Shufeng Li",
+  "affiliation": "State Key Laboratory of Media Convergence and Communication",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101982614": {
+  "name": "Jianbo Liu",
+  "affiliation": "State Key Laboratory of Media Convergence and Communication",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5036512526": {
+  "name": "Hossien B. Eldeeb",
+  "affiliation": "University of Cambridge",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5031867002": {
+  "name": "Sina Babadi",
+  "affiliation": "University of Cambridge",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5032204709": {
+  "name": "Isaac N. O. Osahon",
+  "affiliation": "University of Cambridge",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5000452118": {
+  "name": "Rizwana Ahmad",
+  "affiliation": "University of Cambridge",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5092835265": {
+  "name": "Hayato Mukasa",
+  "affiliation": "University of Electro-Communications",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5054932044": {
+  "name": "Takeo Fujii",
+  "affiliation": "University of Electro-Communications",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5032592463": {
+  "name": "Koichi Adachi",
+  "affiliation": "University of Electro-Communications",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5067200070": {
+  "name": "Myoungsun Kim",
+  "affiliation": "Pohang University of Science and Technology",
+  "country": "KR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5033251462": {
+  "name": "Ho-Chun Yen",
+  "affiliation": "National Yang Ming Chiao Tung University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5081208089": {
+  "name": "Liang-Yu Ou Yang",
+  "affiliation": "National Central University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5080545659": {
+  "name": "Zuo‐Min Tsai",
+  "affiliation": "National Yang Ming Chiao Tung University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5099087666": {
+  "name": "Aisha Javed",
+  "affiliation": "Lahore University of Management Sciences",
+  "country": "PK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5016027069": {
+  "name": "Naveed Ul Hassan",
+  "affiliation": "Lahore University of Management Sciences",
+  "country": "PK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101420189": {
+  "name": "Yi Jin",
+  "affiliation": "Shanghai Jiao Tong University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5085634514": {
+  "name": "Di He",
+  "affiliation": "Shanghai Jiao Tong University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5067435449": {
+  "name": "Xuyu Gao",
+  "affiliation": "Shanghai Jiao Tong University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100445293": {
+  "name": "Wenxian Yu",
+  "affiliation": "Shanghai Jiao Tong University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5024356299": {
+  "name": "Han Ji",
+  "affiliation": "Purple Mountain Laboratories",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5076832136": {
+  "name": "Yiye Yang",
+  "affiliation": "Southeast University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100372988": {
+  "name": "Ran Tao",
+  "affiliation": "Southeast University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5083737487": {
+  "name": "Yiming Cui",
+  "affiliation": "Southeast University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100763869": {
+  "name": "Xiangyi Li",
+  "affiliation": "Southeast University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5024436944": {
+  "name": "Chao-Kai Wen",
+  "affiliation": "National Sun Yat-sen University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5058955159": {
+  "name": "Damian Pandel",
+  "affiliation": "University of Duisburg-Essen",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5080762939": {
+  "name": "Christopher D. Krause",
+  "affiliation": "Fraunhofer Institute for Microelectronic Circuits and Systems",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5084513613": {
+  "name": "Gerd vom Bögel",
+  "affiliation": "Fraunhofer Institute for Microelectronic Circuits and Systems",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5087982918": {
+  "name": "Trieu‐Kien Truong",
+  "affiliation": "Shanghai Jiao Tong University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5086193918": {
+  "name": "Somayeh Bazin",
+  "affiliation": "Lancaster University",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5022880485": {
+  "name": "Keivan Navaie",
+  "affiliation": "Lancaster University",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5086747120": {
+  "name": "Kanchon Kanti Podder",
+  "affiliation": "Kennesaw State University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5140596357": {
+  "name": "Pritom Dutta",
+  "affiliation": "Kennesaw State University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5140744319": {
+  "name": "Xiangyu Wang",
+  "affiliation": "University of Alabama",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5128761534": {
+  "name": "Jian Zhang",
+  "affiliation": "Kennesaw State University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100342674": {
+  "name": "Kui Wang",
+  "affiliation": "University of Chinese Academy of Sciences",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100561380": {
+  "name": "Yanyun Xu",
+  "affiliation": "University of Chinese Academy of Sciences",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5003070776": {
+  "name": "Meng Zhang",
+  "affiliation": "University of Chinese Academy of Sciences",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5135522529": {
+  "name": "Mohamed Y. Selim",
+  "affiliation": "Iowa State University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100326120": {
+  "name": "Zewei Wang",
+  "affiliation": "Chinese University of Hong Kong",
+  "country": "HK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5016880079": {
+  "name": "Yuexia Zhang",
+  "affiliation": "Beijing Information Science & Technology University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5037519629": {
+  "name": "Shengwang Yin",
+  "affiliation": "Beijing Information Science & Technology University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5089357701": {
+  "name": "Jiacheng Jin",
+  "affiliation": "Beijing Information Science & Technology University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100694290": {
+  "name": "Lei Wang",
+  "affiliation": "Inner Mongolia University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100724841": {
+  "name": "Huimin Zhang",
+  "affiliation": "Inner Mongolia University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5058214615": {
+  "name": "Rihan Wu",
+  "affiliation": "Inner Mongolia University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5054988044": {
+  "name": "Yang Liu",
+  "affiliation": "Inner Mongolia University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5140584505": {
+  "name": "Junyoung Choi",
+  "affiliation": "Samsung (South Korea)",
+  "country": "KR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5012871751": {
+  "name": "Joohyun Lee",
+  "affiliation": "Samsung (South Korea)",
+  "country": "KR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5002424100": {
+  "name": "Xiaowen Cai",
+  "affiliation": "Xiangtan University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5017308772": {
+  "name": "Yangzhuo Chen",
+  "affiliation": "Xiangtan University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5102669355": {
+  "name": "Fengjiao Guo",
+  "affiliation": "Xiangtan University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5010984242": {
+  "name": "Ming Gao",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5072486163": {
+  "name": "Jinglong Cheng",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5092056207": {
+  "name": "Federica Fieramosca",
+  "affiliation": "Politecnico di Milano",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5135672855": {
+  "name": "Anastasia Maiolli",
+  "affiliation": "Politecnico di Milano",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5018455034": {
+  "name": "Alexander H. Paulus",
+  "affiliation": "Technical University of Munich",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5029677697": {
+  "name": "Michele M. G. D'Amico",
+  "affiliation": "Politecnico di Milano",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5023724060": {
+  "name": "Pierre Massaloux",
+  "affiliation": "CEA CESTA",
+  "country": "FR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5057017685": {
+  "name": "Robert Kawecki",
+  "affiliation": "Lodz University of Technology",
+  "country": "PL",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5002078961": {
+  "name": "Piotr Korbel",
+  "affiliation": "Lodz University of Technology",
+  "country": "PL",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5068829373": {
+  "name": "Sławomir Hausman",
+  "affiliation": "Lodz University of Technology",
+  "country": "PL",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5140746480": {
+  "name": "Jie Xu",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5140671776": {
+  "name": "Liren Kang",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5079529646": {
+  "name": "Mateusz Groth",
+  "affiliation": "Gdańsk University of Technology",
+  "country": "PL",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5061733196": {
+  "name": "Krzysztof Nyka",
+  "affiliation": "Gdańsk University of Technology",
+  "country": "PL",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5050762887": {
+  "name": "Łukasz Kulas",
+  "affiliation": "Gdańsk University of Technology",
+  "country": "PL",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5084184205": {
+  "name": "Shino Shiraki",
+  "affiliation": "Chiba University",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5033554707": {
+  "name": "Aoi Suzuki",
+  "affiliation": "Chiba University",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5077084596": {
+  "name": "Takuhiro Uehara",
+  "affiliation": "Chiba University",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5054221680": {
+  "name": "Yuto Ohashi",
+  "affiliation": "Chiba University",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5023763606": {
+  "name": "Shigeo Shioda",
+  "affiliation": "Chiba University",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5042485661": {
+  "name": "Aroosa Hameed",
+  "affiliation": "Carleton University",
+  "country": "CA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5157300465": {
+  "name": "Hazem Ibrahim",
+  "affiliation": "Ericsson (Canada)",
+  "country": "CA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5051157577": {
+  "name": "Syed Hassan Raza Naqvi",
+  "affiliation": "Carleton University",
+  "country": "CA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5003789929": {
+  "name": "Aris Leivadeas",
+  "affiliation": "École de Technologie Supérieure",
+  "country": "CA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5052330166": {
+  "name": "Yong Wang",
+  "affiliation": "Chongqing University of Posts and Telecommunications",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5157706506": {
+  "name": "Jonathan Jing Chuan Lim",
+  "affiliation": "University of Glasgow",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5043390157": {
+  "name": "Chee Kiat Seow",
+  "affiliation": "University of Glasgow",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5083871838": {
+  "name": "Nalam Venkata Abhishek",
+  "affiliation": "Singapore Institute of Technology",
+  "country": "SG",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100320237": {
+  "name": "Wen Liu",
+  "affiliation": "National Yang Ming Chiao Tung University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5046698517": {
+  "name": "An-Hung Hsiao",
+  "affiliation": "National Yang Ming Chiao Tung University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5108923592": {
+  "name": "Jesás Sánchez-Pastor",
+  "affiliation": "Technische Universität Darmstadt",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5069345014": {
+  "name": "Rym Hicheri",
+  "affiliation": "University of Agder",
+  "country": "NO",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5042473673": {
+  "name": "Matthias Uwe Pätzold",
+  "affiliation": "University of Agder",
+  "country": "NO",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5041300403": {
+  "name": "Trung-Hien Nguyen",
+  "affiliation": "Université Libre de Bruxelles",
+  "country": "BE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5001443682": {
+  "name": "Sidney Golstein",
+  "affiliation": "Université Libre de Bruxelles",
+  "country": "BE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5047451160": {
+  "name": "Jérôme Louveaux",
+  "affiliation": "UCLouvain",
+  "country": "BE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5041719970": {
+  "name": "Philippe De Doncker",
+  "affiliation": "Université Libre de Bruxelles",
+  "country": "BE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5087786096": {
+  "name": "François Horlin",
+  "affiliation": "Université Libre de Bruxelles",
+  "country": "BE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5161841233": {
+  "name": "Aimin Li",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5017874635": {
+  "name": "Ju-Yin Shih",
+  "affiliation": "National Sun Yat-sen University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5034211457": {
+  "name": "Ji-Xun Zhong",
+  "affiliation": "National Sun Yat-sen University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5128177429": {
+  "name": "Wei-Hsien Huang",
+  "affiliation": "National Sun Yat-sen University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5078011988": {
+  "name": "Fu-Kang Wang",
+  "affiliation": "National Sun Yat-sen University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5069737311": {
+  "name": "Daniele Pugliese",
+  "affiliation": "Polytechnic University of Bari",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5029905541": {
+  "name": "Giovanni Iacovelli",
+  "affiliation": "University of Luxembourg",
+  "country": "LU",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5040138866": {
+  "name": "Alessio Fascista",
+  "affiliation": "Polytechnic University of Bari",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5046862120": {
+  "name": "Domenico Striccoli",
+  "affiliation": "Polytechnic University of Bari",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5088774221": {
+  "name": "Олександр Іванович Романов",
+  "affiliation": "National Technical University of Ukraine “Igor Sikorsky Kyiv Polytechnic Institute”",
+  "country": "UA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5020385557": {
+  "name": "Luigi Alfredo Grieco",
+  "affiliation": "Polytechnic University of Bari",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5026099433": {
+  "name": "Gennaro Boggia",
+  "affiliation": "Polytechnic University of Bari",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5133723529": {
+  "name": "Wenhua Tong",
+  "affiliation": "Tongji University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100701045": {
+  "name": "Jing Qiao",
+  "affiliation": "Tongji University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5060135149": {
+  "name": "Kvosuke Nakano",
+  "affiliation": "Kyushu University",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5027650834": {
+  "name": "Takahiro Inoue",
+  "affiliation": "Kyushu University",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101191822": {
+  "name": "Takuto Watanabe",
+  "affiliation": "Tokyu Construction Co., Ltd. (Japan)",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5076574932": {
+  "name": "Naohiro Ikeda",
+  "affiliation": "Tokyu Construction Co., Ltd. (Japan)",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5047710520": {
+  "name": "Jun-Bang Jiang",
+  "affiliation": "National Taiwan University of Science and Technology",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5011253675": {
+  "name": "Kuan‐Wu Su",
+  "affiliation": "National Taiwan University of Science and Technology",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5126301563": {
+  "name": "Yuqin Zhang",
+  "affiliation": "East China Normal University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5021211048": {
+  "name": "Yuri Lu",
+  "affiliation": "East China Normal University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5063936083": {
+  "name": "Zitong Zhang",
+  "affiliation": "East China Normal University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100574023": {
+  "name": "Kangjie Zhao",
+  "affiliation": "East China Normal University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5126338121": {
+  "name": "Zhiluo Zhang",
+  "affiliation": "East China Normal University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5126340988": {
+  "name": "Zhenyu Zhang",
+  "affiliation": "East China Normal University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5108085773": {
+  "name": "Ruilai Xu",
+  "affiliation": "East China Normal University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5126346071": {
+  "name": "Ying Liu",
+  "affiliation": "East China Normal University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5146751669": {
+  "name": "Shixiang Ding",
+  "affiliation": "East China Normal University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5032091622": {
+  "name": "Jikun Wang",
+  "affiliation": "East China Normal University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5126301358": {
+  "name": "Kaige Wang",
+  "affiliation": "East China Normal University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5126350180": {
+  "name": "Dalin Li",
+  "affiliation": "East China Normal University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5126343925": {
+  "name": "Peng Wang",
+  "affiliation": "East China Normal University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5016662969": {
+  "name": "Hao Deng",
+  "affiliation": "University of Houston",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5039735253": {
+  "name": "Guangsheng Chen",
+  "affiliation": "East China Normal University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5012401090": {
+  "name": "Leilei Huang",
+  "affiliation": "East China Normal University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5112629360": {
+  "name": "Chunqi Shi",
+  "affiliation": "East China Normal University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5109214069": {
+  "name": "Jinghong Chen",
+  "affiliation": "University of Houston",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5050153851": {
+  "name": "Runxi Zhang",
+  "affiliation": "East China Normal University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5022544444": {
+  "name": "Wei Shin Lin",
+  "affiliation": "Hong Kong Polytechnic University",
+  "country": "HK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5089533209": {
+  "name": "Gouranga Charan",
+  "affiliation": "Arizona State University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5080829613": {
+  "name": "Tawfik Osman",
+  "affiliation": "Arizona State University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5015948155": {
+  "name": "Jessica L. Boland",
+  "affiliation": "University of Manchester",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5050551279": {
+  "name": "Djamshid A. Damry",
+  "affiliation": "University of Manchester",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5069622932": {
+  "name": "Chelsea Q. Xia",
+  "affiliation": "University of Oxford",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5019729189": {
+  "name": "Marina Rucsandra Filip",
+  "affiliation": "University of Oxford",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5021828191": {
+  "name": "Piet Schönherr",
+  "affiliation": "University of Oxford",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5018107146": {
+  "name": "D. Prabhakaran",
+  "affiliation": "University of Oxford",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5012331509": {
+  "name": "T. Hesjedal",
+  "affiliation": "University of Oxford",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5057247667": {
+  "name": "Laura M. Herz",
+  "affiliation": "University of Oxford",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5008302156": {
+  "name": "Michael B. Johnston",
+  "affiliation": "University of Oxford",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5031396061": {
+  "name": "Andrew Hredzak",
+  "affiliation": "Arizona State University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5047730867": {
+  "name": "Christian Stoddard",
+  "affiliation": "Arizona State University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5054969075": {
+  "name": "Benjamin Berrey",
+  "affiliation": "Arizona State University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5068497553": {
+  "name": "Madhav Seth",
+  "affiliation": "Arizona State University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101139394": {
+  "name": "Shize Shang",
+  "affiliation": "China Electronics Technology Group Corporation",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101073758": {
+  "name": "Fuwei Wu",
+  "affiliation": "China Electronics Technology Group Corporation",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100420217": {
+  "name": "Zhenhua Liu",
+  "affiliation": "China Electronics Technology Group Corporation",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101088338": {
+  "name": "Yuhao Yang",
+  "affiliation": "China Electronics Technology Group Corporation",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5062184648": {
+  "name": "Dasheng Li",
+  "affiliation": "China Electronics Technology Group Corporation",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101534213": {
+  "name": "Lin Jin",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5126234646": {
+  "name": "Dexin Kong",
+  "affiliation": "Linköping University",
+  "country": "SE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5088232983": {
+  "name": "Diana Pamela Moya Osorio",
+  "affiliation": "Linköping University",
+  "country": "SE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5027621087": {
+  "name": "Umut Demirhan",
+  "affiliation": "Arizona State University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5030334551": {
+  "name": "Christos Masouros",
+  "affiliation": "University College London",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5033883091": {
+  "name": "Shinya Sugiura",
+  "affiliation": "Institute of Industrial Science, The University of Tokyo",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5073432472": {
+  "name": "Periklis Petropoulos",
+  "affiliation": "University of Southampton",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5079225380": {
+  "name": "Robert G. Maunder",
+  "affiliation": "University of Southampton",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5072531465": {
+  "name": "Haocheng Hua",
+  "affiliation": "Chinese University of Hong Kong, Shenzhen",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5008162410": {
+  "name": "Jie Xu",
+  "affiliation": "Chinese University of Hong Kong, Shenzhen",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5090802886": {
+  "name": "Xian Qi Lin",
+  "affiliation": "University of Electronic Science and Technology of China",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100335635": {
+  "name": "Xiaojun Li",
+  "affiliation": "China Academy of Space Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5076771540": {
+  "name": "Runqiao Dong",
+  "affiliation": "University of Cambridge",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5017016318": {
+  "name": "Marwa Nassar",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5089930484": {
+  "name": "Barry Friend",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5091637487": {
+  "name": "Jason Teckoe",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5123021076": {
+  "name": "Xiaorui Zeng",
+  "affiliation": "University of Cambridge",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5019822053": {
+  "name": "Ali Mahbas",
+  "affiliation": "Brunel University of London",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5072900428": {
+  "name": "John Cosmas",
+  "affiliation": "Brunel University of London",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5093277013": {
+  "name": "Sarmad Mueen",
+  "affiliation": "University of Sheffield",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5049632490": {
+  "name": "Ahmed Elzanaty",
+  "affiliation": "University of Surrey",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5079975677": {
+  "name": "Reza Ghazalian",
+  "affiliation": "Aalto University",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5052704820": {
+  "name": "Musa Furkan Keskin",
+  "affiliation": "Chalmers University of Technology",
+  "country": "SE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5044183081": {
+  "name": "Giorgos Stratidakis",
+  "affiliation": "University of Piraeus",
+  "country": "GR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5064707442": {
+  "name": "Sotiris Droulias",
+  "affiliation": "University of Piraeus",
+  "country": "GR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5014035724": {
+  "name": "Mohammed Al‐Sharabi",
+  "affiliation": "University of Cambridge",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5024535039": {
+  "name": "Thomas Rades",
+  "affiliation": "University of Copenhagen",
+  "country": "DK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5028533329": {
+  "name": "Theona Mudley",
+  "affiliation": "University of Cambridge",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5056909223": {
+  "name": "Anssi-Pekka Karttunen",
+  "affiliation": "University of Eastern Finland",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5004426106": {
+  "name": "Cathy J. Ridgway",
+  "affiliation": "Omya (Switzerland)",
+  "country": "CH",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5108099799": {
+  "name": "Patrick A.C. Gane",
+  "affiliation": "Aalto University",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5069602936": {
+  "name": "Jarkko Ketolainen",
+  "affiliation": "University of Eastern Finland",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5111863685": {
+  "name": "Kai-Erik Peiponen∥",
+  "affiliation": "University of Eastern Finland",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5045096283": {
+  "name": "Kenji Watanabe",
+  "affiliation": "National Institute for Materials Science",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5041573207": {
+  "name": "Takashi Taniguchi",
+  "affiliation": "National Institute for Materials Science",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5103255600": {
+  "name": "Bo‐Chao Cheng",
+  "affiliation": "National Chung Cheng University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5021844836": {
+  "name": "Ying–Dar Lin",
+  "affiliation": "National Yang Ming Chiao Tung University",
+  "country": "TW",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5157750772": {
+  "name": "Runzhe Yang",
+  "affiliation": "UNSW Sydney",
+  "country": "AU",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5157772590": {
+  "name": "Yunlie Wang",
+  "affiliation": "UNSW Sydney",
+  "country": "AU",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5031507494": {
+  "name": "Aruna Prasad Seneviratne",
+  "affiliation": "UNSW Sydney",
+  "country": "AU",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5126087476": {
+  "name": "Xinquan Wang",
+  "affiliation": "New York University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5077214349": {
+  "name": "Mingjun Ying",
+  "affiliation": "New York University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5111513654": {
+  "name": "H. Chen",
+  "affiliation": "Pennsylvania State University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5069729691": {
+  "name": "G. Qian",
+  "affiliation": "New York University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100644714": {
+  "name": "Xingchen Liu",
+  "affiliation": "New York University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5126167495": {
+  "name": "Peijie Ma",
+  "affiliation": "New York University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5046281251": {
+  "name": "Christos Argyropoulos",
+  "affiliation": "Pennsylvania State University",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101895642": {
+  "name": "Seonghoon Yoo",
+  "affiliation": "Korea Advanced Institute of Science and Technology",
+  "country": "KR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5004169226": {
+  "name": "Jiwan Seo",
+  "affiliation": "Korea Advanced Institute of Science and Technology",
+  "country": "KR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5118899957": {
+  "name": "Sangwoo Park",
+  "affiliation": "King's College London",
+  "country": "GB",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5062994489": {
+  "name": "Joonhyuk Kang",
+  "affiliation": "Korea Advanced Institute of Science and Technology",
+  "country": "KR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5082873118": {
+  "name": "Lorenzo Cazzella",
+  "affiliation": "Politecnico di Milano",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5039693316": {
+  "name": "Dario Tagliaferri",
+  "affiliation": "Politecnico di Milano",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5075306234": {
+  "name": "Marouan Mizmizi",
+  "affiliation": "Politecnico di Milano",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5082138628": {
+  "name": "Damiano Badini",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5052420317": {
+  "name": "Christian Mazzucco",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5003932703": {
+  "name": "Matteo Matteucci",
+  "affiliation": "Politecnico di Milano",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5033586394": {
+  "name": "Anouar Nechi",
+  "affiliation": "University of Lübeck",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5120743640": {
+  "name": "Zakaria Narjis",
+  "affiliation": "University of Lübeck",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5070129711": {
+  "name": "Rainer Buchty",
+  "affiliation": "University of Lübeck",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5039777488": {
+  "name": "Mladen Bereković",
+  "affiliation": "University of Lübeck",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5024325751": {
+  "name": "Saleh Mulhem",
+  "affiliation": "University of Lübeck",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5088546712": {
+  "name": "Zijiang Yan",
+  "affiliation": "York University",
+  "country": "CA",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5032160151": {
+  "name": "Muhammad Abul Hassan",
+  "affiliation": "University of Trento",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5076657886": {
+  "name": "Fabrizio Granelli",
+  "affiliation": "University of Trento",
+  "country": "IT",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5020552556": {
+  "name": "Trung Dung Nguyen",
+  "affiliation": "",
+  "country": "",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5134209443": {
+  "name": "Gaurav Sharma",
+  "affiliation": "Indian Institute of Technology Indore",
+  "country": "IN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5150939871": {
+  "name": "Deepak",
+  "affiliation": "Indian Institute of Technology Indore",
+  "country": "IN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5025531371": {
+  "name": "Saptarshi Ghosh",
+  "affiliation": "Indian Institute of Technology Indore",
+  "country": "IN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5002380285": {
+  "name": "Rajesh Mungasaji Bodade",
+  "affiliation": "Ministry of Defence",
+  "country": "IN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5093949887": {
+  "name": "Krishan Berwal",
+  "affiliation": "Ministry of Defence",
+  "country": "IN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101555959": {
+  "name": "Geng Sun",
+  "affiliation": "Jilin University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100462964": {
+  "name": "Jiahui Li",
+  "affiliation": "Jilin University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100688114": {
+  "name": "Shuang Liang",
+  "affiliation": "Northeast Normal University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5007756181": {
+  "name": "Hongyang Pan",
+  "affiliation": "Jilin University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5037445293": {
+  "name": "Xiaoya Zheng",
+  "affiliation": "Jilin University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5034784131": {
+  "name": "Koichi Ichige",
+  "affiliation": "Yokohama National University",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5150575386": {
+  "name": "Miao Cao",
+  "affiliation": "Northwestern Polytechnical University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101728119": {
+  "name": "Zicheng Liu",
+  "affiliation": "Northwestern Polytechnical University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5004086394": {
+  "name": "Bazargul Matkerim",
+  "affiliation": "Al-Farabi Kazakh National University",
+  "country": "KZ",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5044917311": {
+  "name": "Tongning Wu",
+  "affiliation": "China Academy of Information and Communications Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101660725": {
+  "name": "Changyou Li",
+  "affiliation": "Northwestern Polytechnical University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5015797840": {
+  "name": "Yali Zong",
+  "affiliation": "Northwestern Polytechnical University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5115597877": {
+  "name": "Bo Qi",
+  "affiliation": "Northwestern Polytechnical University",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5005136278": {
+  "name": "Zhaohui Wei",
+  "affiliation": "Aalborg University",
+  "country": "DK",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100783566": {
+  "name": "Kun Li",
+  "affiliation": "University of Electro-Communications",
+  "country": "JP",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5006608473": {
+  "name": "Anders Buvarp",
+  "affiliation": "Virginia Tech",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5073678278": {
+  "name": "Lamine Mili",
+  "affiliation": "DEVCOM Army Research Laboratory",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5036947880": {
+  "name": "Amir I. Zaghloul",
+  "affiliation": "Virginia Tech",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5100711354": {
+  "name": "Yuzhong Wang",
+  "affiliation": "Harbin Institute of Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5111130087": {
+  "name": "Axiang Yu",
+  "affiliation": "Harbin Institute of Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5067193548": {
+  "name": "Mingshuang Hu",
+  "affiliation": "Harbin Institute of Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5055014344": {
+  "name": "Yayun Cheng",
+  "affiliation": "Harbin Institute of Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5081243992": {
+  "name": "Ari Henrik Sihvola",
+  "affiliation": "Aalto University",
+  "country": "FI",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5050573928": {
+  "name": "Jiaran Qi",
+  "affiliation": "Harbin Institute of Technology",
+  "country": "CN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5039475527": {
+  "name": "Armin Farhadi",
+  "affiliation": "University of Tehran",
+  "country": "IR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5079339295": {
+  "name": "Ali Olfat",
+  "affiliation": "University of Tehran",
+  "country": "IR",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5033823067": {
+  "name": "Benjamin W. Domae",
+  "affiliation": "University of California, Los Angeles",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5038605489": {
+  "name": "Ruifu Li",
+  "affiliation": "University of California, Los Angeles",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5008128583": {
+  "name": "Danijela Čabrić",
+  "affiliation": "University of California, Los Angeles",
+  "country": "US",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5088695682": {
+  "name": "Jamsheed Manja Ppallan",
+  "affiliation": "Samsung (India)",
+  "country": "IN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5101656191": {
+  "name": "Sukhdeep Singh",
+  "affiliation": "Samsung (India)",
+  "country": "IN",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5011463341": {
+  "name": "Karthikeyan Arunachalam",
+  "affiliation": "Technology Innovation Institute",
+  "country": "AE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5129936949": {
+  "name": "Barış Sayitoğlu",
+  "affiliation": "RWTH Aachen University",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5046601699": {
+  "name": "Arish Sateesan",
+  "affiliation": "RWTH Aachen University",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5064915398": {
+  "name": "Marina Petrova",
+  "affiliation": "RWTH Aachen University",
+  "country": "DE",
+  "homepage": "",
+  "orcid": ""
+ },
+ "A5037938296": {
+  "name": "Ljiljana Simić",
+  "affiliation": "RWTH Aachen University",
   "country": "DE",
   "homepage": "",
   "orcid": ""

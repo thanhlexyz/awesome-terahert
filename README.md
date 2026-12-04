@@ -1,15 +1,15 @@
 # Awesome Terahertz
 
-A data-driven static site that surveys state-of-the-art research in **terahertz wireless communications (`THz Comms`)**, **indoor THz propagation and channel modeling (`Indoor`)**, and **terahertz integrated sensing and communications (`ISAC`)** since 2019, seeded from Hirokazu Sawada's (NICT) 300 GHz propagation and OFDM THz communications research.
+A data-driven static site that surveys state-of-the-art research in **terahertz communications** since 2019.
 
-Fourteen IEEE journals and conferences are tracked across four venue categories:
+Twelve IEEE journals and conferences are tracked across four venue categories:
 
 - **Comms J.:** IEEE JSAC, IEEE TWC, IEEE TCOM, IEEE ComMag
 - **THz & RF J.:** IEEE T-TST, IEEE TAP, IEEE TMTT
-- **Comms Conf.:** IEEE ICC, IEEE GLOBECOM, IEEE VTC, IEEE PIMRC, WPMC
-- **Ant. & THz Conf.:** EuCAP, IRMMW-THz
+- **Comms Conf.:** IEEE ICC, IEEE GLOBECOM, IEEE VTC, IEEE PIMRC
+- **Ant. & Prop. Conf.:** EuCAP
 
-The **Areas** buttons in the site header choose any mix of the three areas (`/` all three, `/thz/`, `/indoor/`, `/isac/`, `/thz-indoor/`, `/thz-isac/`, `/indoor-isac/`, 7 views). All bibliographic records, author IDs, affiliations, abstracts, and citation counts come from [OpenAlex](https://openalex.org/).
+Papers are organized into ten topics within THz communications: channel modeling & ray tracing, PHY/OFDM & coding, UM-MIMO/RIS, experimental testbeds, MAC/networks, information theory, AI/ML, ISAC, indoor localization, and other THz communications. All bibliographic records, author IDs, affiliations, abstracts, and citation counts come from [OpenAlex](https://openalex.org/).
 
 Forked from [awesome-adv-ml](https://github.com/dynaroars/awesome-adv-ml). See [AGENT.md](AGENT.md) for operating rules and workflows.
 
@@ -20,7 +20,7 @@ Forked from [awesome-adv-ml](https://github.com/dynaroars/awesome-adv-ml). See [
 - `OPENALEX_API_KEY` set in the shell environment (for `make fetch`)
 
 ```bash
-make fetch       # download 2019+ THz, indoor, and ISAC papers + Sawada seeds from OpenAlex
+make fetch       # download 2019+ THz communications papers from OpenAlex
 make topics      # classify papers into areas and topics in topics.csv
 make candidates  # rank undecided authors of tracked papers
 make data        # rebuild frontend/data/<variant> and frontend/generated/<variant>

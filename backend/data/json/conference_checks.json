@@ -11,16 +11,6 @@
       ],
       "deferredUntil": null
     },
-    "IRMMW-THz": {
-      "lastCheckedAt": "2026-12-04T02:56:38Z",
-      "outcome": "complete",
-      "summary": "IRMMW-THz 2027 (Fukuoka, Japan, Sept 5-10, 2027) verified directly from irmmwthz2027.org. Paper submission deadline is 2027-02-28.",
-      "checkedUrls": [
-        "https://irmmwthz2027.org/",
-        "https://www.irmmw-thz.org/"
-      ],
-      "deferredUntil": null
-    },
     "EuCAP": {
       "lastCheckedAt": "2026-12-04T02:56:38Z",
       "outcome": "complete",
@@ -56,15 +46,6 @@
         "https://pimrc2027.ieee-pimrc.org/"
       ],
       "deferredUntil": "2027-01-15T00:00:00Z"
-    },
-    "WPMC": {
-      "lastCheckedAt": "2026-12-04T02:56:38Z",
-      "outcome": "not_found",
-      "summary": "WPMC 2027 not yet announced on wpmc-home.com (WPMC 2026 was Nov 8-11, 2026 in Natal, Brazil).",
-      "checkedUrls": [
-        "https://wpmc-home.com/"
-      ],
-      "deferredUntil": "2027-02-01T00:00:00Z"
     }
   }
 }

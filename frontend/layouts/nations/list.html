@@ -1,0 +1,49 @@
+{{ define "title" -}}
+{{ site.Params.title }} by nation, {{ (index hugo.Data site.Language.Lang).meta.first_year }}&ndash;{{ (index hugo.Data site.Language.Lang).meta.last_year }}
+{{- end }}
+{{ define "main" -}}
+{{ .Content }}
+{{- $d := index hugo.Data site.Language.Lang }}
+{{- $from := (time.AsTime (printf "%s-01" $d.meta.recent_from)).Format "January 2006" }}{{ $five := (time.AsTime (printf "%s-01" $d.meta.five_from)).Format "January 2006" }}
+<div class="table-box">
+<p class="table-tools"><span class="graph-view period-view" role="group" aria-label="Papers counted" data-for="nations-table"><button type="button" data-p="0" aria-pressed="true" title="Papers accepted since {{ $from }}">Last year</button><button type="button" data-p="1" aria-pressed="false" title="Papers accepted since {{ $five }}">Last 5 years</button><button type="button" data-p="2" aria-pressed="false" title="All tracked papers since {{ $d.meta.first_year }}">Total</button></span> <span class="table-search"><input type="search" data-search="nations-table" placeholder="Search nation or group…" aria-label="Search nations" autocomplete="off"><span class="note search-count" aria-live="polite"></span></span> <button type="button" class="more-columns" aria-expanded="false" aria-controls="nations-table" data-names="Hidden: {names}" data-show="Show {n} more columns" data-show-one="Show 1 more column" data-hide="Hide the field breakdown">Show the field breakdown</button></p>
+<div class="scroll pinned top">
+<table class="podium collapsed" id="nations-table" data-collapsible data-page-size="20">
+	<thead>
+	<tr>
+		<th rowspan="2" class="pin0 rank" data-nosort>#</th>
+		<th rowspan="2" class="l pin1">Nation</th>
+		<th rowspan="2" class="l members" title="Top three groups by tracked papers">Leading groups</th>
+		<th rowspan="2">Groups</th>
+		<th rowspan="2">Researchers</th>
+		<th colspan="{{ len $d.meta.fields }}" data-extra>Papers by category</th>
+		<th colspan="2" class="period">Last year</th>
+		<th rowspan="2" title="OpenAlex citations of tracked papers from this nation, all years">Citations</th>
+	</tr>
+	<tr>
+		{{ partial "field-heads.html" $d.meta.fields }}
+		<th class="good" title="Unique tracked papers with at least one listed researcher from this nation">Papers</th>
+		<th class="score" data-podium title="Geometric-mean score over venue categories for listed researchers in this nation. Ranked by score, then papers.">Score</th>
+	</tr>
+	</thead>
+	<tbody>
+	{{- range $n, $c := $d.nations }}
+	<tr{{ if ge $n 20 }} class="off-page"{{ end }} data-q="{{ .name }} {{ .code }} {{ range .groups }}{{ .label }} {{ .name }} {{ end }}">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">{{ add $n 1 }}</span></td>
+		<td class="l pin1">{{ partial "flag.html" .code }} <a href="{{ printf "nations/%s/" .slug | relLangURL }}">{{ .name }}</a></td>
+		<td class="l members" data-sort="{{ .group_count }}">{{ $lg := where .groups "papers" "ge" 2 }}{{ if $lg }}{{ range $k, $g := first 3 $lg }}{{ if $k }}, {{ end }}<a href="{{ printf "groups/%s/" $g.slug | relLangURL }}">{{ $g.label }}</a>{{ end }}{{ with sub (len $lg) 3 }}{{ if gt . 0 }}, <a class="more" href="{{ printf "nations/%s/" $c.slug | relLangURL }}">+{{ . }} more</a>{{ end }}{{ end }}{{ else }}<span class="na">&ndash;</span>{{ end }}</td>
+		<td>{{ .group_count }}</td>
+		<td>{{ .researchers }}</td>
+		{{ partial "field-cells.html" (dict "f" .fields "fl" $d.meta.fields) }}
+		<td class="total good" data-v0="{{ .recent_papers }}" data-v1="{{ .five_papers }}" data-v2="{{ .papers }}">{{ .recent_papers }}</td>
+		<td class="score" data-sort="{{ printf "%012.4f" (add (mul .recent_score 10000.0) .recent_papers) }}" data-v0="{{ printf "%.2f" .recent_score }}" data-v1="{{ printf "%.2f" .five_score }}" data-v2="{{ printf "%.2f" .score }}" data-s0="{{ printf "%012.4f" (add (mul .recent_score 10000.0) .recent_papers) }}" data-s1="{{ printf "%012.4f" (add (mul .five_score 10000.0) .five_papers) }}" data-s2="{{ printf "%012.4f" (add (mul .score 10000.0) .papers) }}">{{ printf "%.2f" .recent_score }}</td>
+		<td>{{ .citations }}</td>
+	</tr>
+	{{- end }}
+	</tbody>
+</table>
+</div>
+<nav class="pager" aria-controls="nations-table" aria-label="Pages" data-prev="Previous" data-next="Next" hidden></nav>
+<noscript><style>#nations-table tr.off-page { display: table-row ; }</style></noscript>
+</div>
+{{- end }}

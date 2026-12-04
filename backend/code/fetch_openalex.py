@@ -75,19 +75,23 @@ def main():
     ap.add_argument("--refresh", action="store_true")
     args = ap.parse_args()
 
-    non_irmmw = "|".join(v["oa_id"] for v in VENUES if v["key"] != "irmmw")
-    irmmw = next(v["oa_id"] for v in VENUES if v["key"] == "irmmw")
+    all_src = "|".join(v["oa_id"] for v in VENUES)
     yr = f"{FIRST_YEAR}-{LAST_YEAR}"
 
-    q_main = (f"primary_location.source.id:{non_irmmw},publication_year:{yr},"
+    q_main = (f"primary_location.source.id:{all_src},publication_year:{yr},"
               'title.search:terahertz OR THz OR "sub-THz" OR "300 GHz" OR "300-GHz" OR "D-band" OR "140 GHz" OR "200 GHz" OR "220 GHz" OR "240 GHz"')
-    q_irmmw = (f"primary_location.source.id:{irmmw},publication_year:{yr},"
-               'title.search:communication OR communications OR channel OR propagation OR indoor OR corridor OR "ray tracing" OR "ray-tracing" '
-               'OR ISAC OR sensing OR localization OR positioning OR MIMO OR RIS OR OFDM OR beamforming OR wireless OR 6G OR "300 GHz"')
+    q_indloc = (f"primary_location.source.id:{all_src},publication_year:{yr},"
+                'title.search:(indoor AND (localization OR positioning OR tracking OR fingerprinting OR SLAM))')
+    q_thzloc = (f"primary_location.source.id:{all_src},publication_year:{yr},"
+                'title.search:(localization OR positioning OR tracking OR SLAM),'
+                'abstract.search:(terahertz OR THz OR "300 GHz" OR "sub-THz" OR "D-band")')
+    q_aiml = (f"primary_location.source.id:{all_src},publication_year:{yr},"
+              'title.search:("deep learning" OR "machine learning" OR "neural network" OR "reinforcement learning" OR transformer OR LLM OR "federated learning"),'
+              'abstract.search:(terahertz OR THz OR "300 GHz" OR "sub-THz")')
     q_seed = f"authorships.author.id:{SAWADA},publication_year:{yr}"
 
     raw_works = []
-    for tag, flt in (("main", q_main), ("irmmw", q_irmmw), ("seed", q_seed)):
+    for tag, flt in (("main", q_main), ("indloc", q_indloc), ("thzloc", q_thzloc), ("aiml", q_aiml), ("seed", q_seed)):
         raw_works.extend(pull(tag, flt, args.refresh))
 
     papers, seen_id, seen_vt = [], set(), set()

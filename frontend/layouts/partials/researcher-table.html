@@ -16,8 +16,8 @@
 	</tr>
 	<tr>
 		{{ partial "field-heads.html" $fl }}
-		<th class="good" data-podium title="Papers: their tracked papers, in the period chosen above (last year from {{ $from }}, last 5 years from {{ $five }}, or all years). Ranked by papers, then score.">Papers</th>
-		<th class="score" title="Score: adjusted author-credit count over the same papers. Each paper gives 1 / (number of authors) to every author.">Score</th>
+		<th class="good" title="Papers: their tracked papers, in the period chosen above (last year from {{ $from }}, last 5 years from {{ $five }}, or all years).">Papers</th>
+		<th class="score" data-podium title="Score: adjusted author-credit count over the same papers (1 / number of authors per paper). Ranked by score, then papers.">Score</th>
 	</tr>
 	</thead>
 	<tbody>
@@ -28,8 +28,8 @@
 		{{- if $group }}<td class="l pin2">{{ partial "swatch.html" . }} <a href="{{ printf "groups/%s/" .group | relLangURL }}" title="{{ .group_name }}">{{ cond site.Params.local .group_label_local .group_label }}</a></td>{{ end }}
 		<td class="l">{{ if site.Params.local }}{{ partial "flag.html" .country_local }} {{ .institution_local_name }}{{ with .institution_local_via }}<span class="note" title="Institution of {{ . }}, their likely supervisor">*</span>{{ end }}{{ else }}{{ partial "flag.html" .country }} {{ .institution_name }}{{ with .institution_via }}<span class="note" title="Institution of {{ . }}, their likely supervisor">*</span>{{ end }}{{ end }}</td>
 		{{ partial "field-cells.html" (dict "f" .fields "fl" $fl) }}
-		<td class="total good" data-sort="{{ printf "%010.4f" (add (mul .recent_papers 1000.0) .recent_score) }}" data-v0="{{ .recent_papers }}" data-v1="{{ .five_papers }}" data-v2="{{ .papers }}" data-s0="{{ printf "%010.4f" (add (mul .recent_papers 1000.0) .recent_score) }}" data-s1="{{ printf "%010.4f" (add (mul .five_papers 1000.0) .five_score) }}" data-s2="{{ printf "%010.4f" (add (mul .papers 1000.0) .score) }}">{{ .recent_papers }}</td>
-		<td class="score" data-v0="{{ printf "%.2f" .recent_score }}" data-v1="{{ printf "%.2f" .five_score }}" data-v2="{{ printf "%.2f" .score }}">{{ printf "%.2f" .recent_score }}</td>
+		<td class="total good" data-v0="{{ .recent_papers }}" data-v1="{{ .five_papers }}" data-v2="{{ .papers }}">{{ .recent_papers }}</td>
+		<td class="score" data-sort="{{ printf "%012.4f" (add (mul .recent_score 10000.0) .recent_papers) }}" data-v0="{{ printf "%.2f" .recent_score }}" data-v1="{{ printf "%.2f" .five_score }}" data-v2="{{ printf "%.2f" .score }}" data-s0="{{ printf "%012.4f" (add (mul .recent_score 10000.0) .recent_papers) }}" data-s1="{{ printf "%012.4f" (add (mul .five_score 10000.0) .five_papers) }}" data-s2="{{ printf "%012.4f" (add (mul .score 10000.0) .papers) }}">{{ printf "%.2f" .recent_score }}</td>
 		<td>{{ .citations }}</td>
 	</tr>
 	{{- end }}

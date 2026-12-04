@@ -24,17 +24,17 @@ def edges_of(papers, group_of):
     return weight, gpapers
 
 
-def radius_of(papers):
-    return round(7 + 2.0 * math.sqrt(papers), 1)
+def radius_of(deg):
+    return round(6.5 + 3.6 * math.sqrt(deg), 1)
 
 
 def boxes(pos, size):
-    return {k: (x - size[k][0], y - 11, x + size[k][1], y + 11) for k, (x, y) in pos.items()}
+    return {k: (x - size[k][0], y - size[k][2], x + size[k][1], y + size[k][2]) for k, (x, y) in pos.items()}
 
 
 def separate(pos, size, rounds=400, gap=6):
     pos = {k: list(v) for k, v in pos.items()}
-    w = max((l + r for l, r in size.values()), default=0) + gap
+    w = max((l + r for l, r, _ in size.values()), default=0) + gap
     for _ in range(rounds):
         moved = False
         b = boxes(pos, size)
@@ -58,8 +58,8 @@ def separate(pos, size, rounds=400, gap=6):
                     d = ox / 2 * (1 if pos[a][0] >= pos[c][0] else -1)
                     pos[a][0] += d
                     pos[c][0] -= d
-                b[a] = (pos[a][0] - size[a][0], pos[a][1] - 11, pos[a][0] + size[a][1], pos[a][1] + 11)
-                b[c] = (pos[c][0] - size[c][0], pos[c][1] - 11, pos[c][0] + size[c][1], pos[c][1] + 11)
+                b[a] = (pos[a][0] - size[a][0], pos[a][1] - size[a][2], pos[a][0] + size[a][1], pos[a][1] + size[a][2])
+                b[c] = (pos[c][0] - size[c][0], pos[c][1] - size[c][2], pos[c][0] + size[c][1], pos[c][1] + size[c][2])
         if not moved:
             break
     return {k: tuple(v) for k, v in pos.items()}
@@ -117,9 +117,11 @@ def layout(researchers, groups, papers):
     g = nx.Graph()
     for (a, b), w in sorted(weight.items()):
         g.add_edge(a, b, weight=w)
+    degree = dict(g.degree())
     comps = sorted(nx.connected_components(g), key=lambda c: (-len(c), min(c)))
-    size = {s: (radius_of(gpapers[s] or gr["papers"]) + 2,
-                radius_of(gpapers[s] or gr["papers"]) + 8 + LABEL_W * len(gr["name"]))
+    size = {s: (radius_of(degree.get(s, 1)) + 2,
+                radius_of(degree.get(s, 1)) + 8 + LABEL_W * len(gr["name"]),
+                max(11, radius_of(degree.get(s, 1)) + 3))
             for s, gr in by_slug.items()}
     blocks = []
     for k, comp in enumerate(comps):
@@ -140,12 +142,11 @@ def layout(researchers, groups, papers):
         row = max(row, h)
     height = y0 + row + PAD
     width = max([WIDTH] + [x + LABEL_W * len(by_slug[s]["name"]) + 30 for s, (x, _) in placed.items()])
-    degree = dict(g.degree())
     nodes = []
     for s, (x, y) in placed.items():
         gr = by_slug[s]
         pc = gpapers[s] or gr["papers"]
-        radius = radius_of(pc)
+        radius = radius_of(degree[s])
         nodes.append({"id": s, "name": gr["name"], "x": round(x, 1), "y": round(y, 1), "r": radius,
                       "lx": round(x + radius + 4, 1), "ly": round(y + 4, 1), "color": gr["color"], "hue": gr["hue"],
                       "shape": gr["shape"], "filled": gr["filled"], **geometry(gr["shape"], x, y, radius),

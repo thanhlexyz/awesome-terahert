@@ -765,7 +765,8 @@ html { overflow-anchor: none ; }
 .chart .vs0 { fill: #257de0 ; } .chart .vs1 { fill: #f47230 ; } .chart .vs2 { fill: #00b894 ; } .chart .vs3 { fill: #f2a600 ; } .chart .vs4 { fill: #ee7fac ; }
 :root[data-theme="dark"] .chart .vs0 { fill: #338ced ; } :root[data-theme="dark"] .chart .vs1 { fill: #e76624 ; } :root[data-theme="dark"] .chart .vs2 { fill: #00a888 ; } :root[data-theme="dark"] .chart .vs3 { fill: #d28e05 ; } :root[data-theme="dark"] .chart .vs4 { fill: #e24d8b ; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .chart .vs0 { fill: #338ced ; } :root:not([data-theme="light"]) .chart .vs1 { fill: #e76624 ; } :root:not([data-theme="light"]) .chart .vs2 { fill: #00a888 ; } :root:not([data-theme="light"]) .chart .vs3 { fill: #d28e05 ; } :root:not([data-theme="light"]) .chart .vs4 { fill: #e24d8b ; } }
-.field-grid { display: grid ; grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr)) ; gap: 1rem 1.5rem ; }
+.field-grid { display: grid ; grid-template-columns: repeat(2, minmax(0, 1fr)) ; gap: 1rem 1.5rem ; }
+@media (max-width: 720px) { .field-grid { grid-template-columns: 1fr ; } }
 .field-grid figure { margin: 0.5em 0 0 ; }
 .field-grid figcaption { margin-bottom: 0.2em ; }
 .field-grid .chart { width: 100% ; height: auto ; min-width: 0 ; }
@@ -1151,3 +1152,57 @@ nav .area-view .chip[aria-disabled="true"] { cursor: default ; }
 .table-search { display: inline-flex ; align-items: center ; gap: 0.45em ; }
 .table-search input { background: var(--bg) ; color: var(--fg) ; border: 1px solid var(--line) ; border-radius: 4px ; padding: 0.2em 0.55em ; font: inherit ; width: 17em ; max-width: 100% ; }
 .table-search input:focus { outline: 1px solid var(--link) ; border-color: var(--link) ; }
+
+.chart.pie .pie-aiml .slice { fill: #f2a600 ; }
+.chart.pie .pie-thz-channel .slice { fill: #008a17 ; }
+.chart.pie .pie-ai-theory .slice { fill: #f47230 ; }
+.chart.pie .pie-ai-channel .slice { fill: #257de0 ; }
+.chart.pie .pie-ai-beam .slice { fill: #00b894 ; }
+.chart.pie .pie-ai-rl .slice { fill: #f2a600 ; }
+.chart.pie .pie-ai-phy .slice { fill: #ee7fac ; }
+.chart.pie .pie-ai-other .slice { fill: #6a4ce2 ; }
+.chart.pie .pie-in-theory .slice { fill: #f47230 ; }
+.chart.pie .pie-in-finger .slice { fill: #257de0 ; }
+.chart.pie .pie-in-geo .slice { fill: #00b894 ; }
+.chart.pie .pie-in-ris .slice { fill: #f2a600 ; }
+.chart.pie .pie-in-slam .slice { fill: #ee7fac ; }
+:root[data-theme="dark"] .chart.pie .pie-aiml .slice { fill: #d28e05 ; }
+:root[data-theme="dark"] .chart.pie .pie-thz-channel .slice { fill: #0aac23 ; }
+:root[data-theme="dark"] .chart.pie .pie-ai-theory .slice { fill: #e76624 ; }
+:root[data-theme="dark"] .chart.pie .pie-ai-channel .slice { fill: #338ced ; }
+:root[data-theme="dark"] .chart.pie .pie-ai-beam .slice { fill: #00a888 ; }
+:root[data-theme="dark"] .chart.pie .pie-ai-rl .slice { fill: #d28e05 ; }
+:root[data-theme="dark"] .chart.pie .pie-ai-phy .slice { fill: #e24d8b ; }
+:root[data-theme="dark"] .chart.pie .pie-ai-other .slice { fill: #9887ef ; }
+:root[data-theme="dark"] .chart.pie .pie-in-theory .slice { fill: #e76624 ; }
+:root[data-theme="dark"] .chart.pie .pie-in-finger .slice { fill: #338ced ; }
+:root[data-theme="dark"] .chart.pie .pie-in-geo .slice { fill: #00a888 ; }
+:root[data-theme="dark"] .chart.pie .pie-in-ris .slice { fill: #d28e05 ; }
+:root[data-theme="dark"] .chart.pie .pie-in-slam .slice { fill: #e24d8b ; }
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .chart.pie .pie-aiml .slice { fill: #d28e05 ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-thz-channel .slice { fill: #0aac23 ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-ai-theory .slice { fill: #e76624 ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-ai-channel .slice { fill: #338ced ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-ai-beam .slice { fill: #00a888 ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-ai-rl .slice { fill: #d28e05 ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-ai-phy .slice { fill: #e24d8b ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-ai-other .slice { fill: #9887ef ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-in-theory .slice { fill: #e76624 ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-in-finger .slice { fill: #338ced ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-in-geo .slice { fill: #00a888 ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-in-ris .slice { fill: #d28e05 ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-in-slam .slice { fill: #e24d8b ; }
+}
+
+.chart.pie .pie-thz-aiml .slice { fill: #ec4647 ; }
+.chart.pie .pie-thz-isac .slice { fill: #00b894 ; }
+.chart.pie .pie-thz-indoor .slice { fill: #8c6d1f ; }
+:root[data-theme="dark"] .chart.pie .pie-thz-aiml .slice { fill: #eb6263 ; }
+:root[data-theme="dark"] .chart.pie .pie-thz-isac .slice { fill: #00a888 ; }
+:root[data-theme="dark"] .chart.pie .pie-thz-indoor .slice { fill: #b8954a ; }
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .chart.pie .pie-thz-aiml .slice { fill: #eb6263 ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-thz-isac .slice { fill: #00a888 ; }
+    :root:not([data-theme="light"]) .chart.pie .pie-thz-indoor .slice { fill: #b8954a ; }
+}

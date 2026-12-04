@@ -11,15 +11,14 @@ You are maintaining an English-only Hugo site, **Awesome Terahertz**, that track
 
 ## Scope
 
-- **Areas** (`common.AREAS`, 3 areas -> 7 Hugo variants):
-  - `thz` (**THz Comms**, since 2019, formal/theory topic `thz-theory`): 300 GHz / sub-THz / D-band wireless communications — waveforms & coding (`thz-phy`), UM-MIMO/RIS/beamforming (`thz-mimo`), experimental testbeds & transceivers (`thz-testbed`), MAC/networking (`thz-mac`), capacity & information theory (`thz-theory`), and `thz-other`.
-  - `indoor` (**Indoor**, since 2019, formal/modeling topic `in-model`): indoor THz/sub-THz channel measurements & PDPs (`in-meas`), ray tracing & wireless emulators (`in-raytrace`), material/reflection/blockage (`in-material`), statistical/analytical channel models (`in-model`), and `in-other`.
-  - `isac` (**ISAC**, since 2019, formal/theory topic `isac-theory`): THz integrated sensing and communications — localization/imaging/mapping (`isac-loc`), joint beamforming/MIMO/RIS (`isac-beam`), joint waveforms & signal processing (`isac-waveform`), CRB/capacity-distortion theory (`isac-theory`), and `isac-other`.
-- **Venues** (`common.VENUES`, 14 IEEE venues in 4 categories):
+- **Area & Topics** (`common.AREAS`, single area `thz` -> 1 Hugo view):
+  - `thz` (**THz Comms**, since 2019, formal/theory topic `thz-theory`) with 10 topics: channel modeling/measurements/ray tracing (`thz-channel`), waveforms & coding (`thz-phy`), UM-MIMO/RIS/beamforming (`thz-mimo`), experimental testbeds & transceivers (`thz-testbed`), MAC/networking (`thz-mac`), information theory & capacity (`thz-theory`), **AI/ML** (`thz-aiml`), **ISAC** (`thz-isac`), **Indoor localization** (`thz-indoor`), and `thz-other`.
+  - **Expanding to other lab areas**: the header multi-area selector (`frontend/layouts/partials/area-chips.html`) and variant generator (`site_languages.py`) are kept intact and stay hidden while `len(AREAS) == 1`. To expand the survey to another Wireless Systems Laboratory area later, append the area to `common.AREAS`, add its topics to `common.TOPIC_LIST`, add pie colors in `style.css`, and rerun `python3 site_languages.py && make data`; the header chips will appear automatically.
+- **Venues** (`common.VENUES`, 12 IEEE/flagship venues in 4 categories):
   - Comms J. (`commj`): JSAC, TWC, TCOM, ComMag
   - THz & RF J. (`rfj`): T-TST, TAP, TMTT
-  - Comms Conf. (`commc`): ICC, GLOBECOM, VTC, PIMRC, WPMC
-  - Ant. & THz Conf. (`rfc`): EuCAP, IRMMW-THz
+  - Comms Conf. (`commc`): ICC, GLOBECOM, VTC, PIMRC
+  - Ant. & Prop. Conf. (`rfc`): EuCAP
 - **Out of scope**: pure THz spectroscopy, biomedical/cancer imaging, astronomy, and laser physics without a wireless communication, propagation, or sensing-comms contribution.
 - **Data source**: OpenAlex (`fetch_openalex.py`) provides works, DOIs, abstracts, OpenAlex author IDs (`A...`, stored in `dblp_pids` for pipeline compatibility), affiliations, countries, and citation counts.
 - **Views**: all views enabled (`HIDDEN = []`), including Researchers and Collaboration graph.

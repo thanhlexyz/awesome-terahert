@@ -6,7 +6,7 @@
 {{- with (index hugo.Data site.Language.Lang).overview }}
 <figure>
 {{ .topic_trends | safeHTML }}
-<figcaption>{{ if gt (len (index hugo.Data site.Language.Lang).meta.areas) 1 }}Attack papers per year in each area. Choose one area with the buttons at the top to see its topics as lines.{{ else }}Attack papers per year in each topic, counting a paper in every topic it belongs to (main topic or tag). Colour and line style together identify a topic; hover a line, its label or a table row to pick it out.{{ end }}{{ partial "gap-note.html" . }}</figcaption>
+<figcaption>{{ if gt (len (index hugo.Data site.Language.Lang).meta.areas) 1 }}Papers per year in each area. Choose one area with the buttons at the top to see its topics as lines.{{ else }}Papers per year in each topic, counting a paper in every topic it belongs to (main topic or tag). Colour and line style together identify a topic; hover a line, its label or a table row to pick it out.{{ end }}{{ partial "gap-note.html" . }}</figcaption>
 </figure>
 {{- end }}
 </div>
@@ -17,7 +17,7 @@
 		{{ if gt (len (index hugo.Data site.Language.Lang).meta.areas) 1 }}<th class="l">Area</th>{{ end }}<th class="l">Topic</th>
 		<th class="l" data-nosort>What it covers</th>
 		<th class="l" data-nosort>Leading groups</th>
-		<th class="good" title="attack papers in this topic, as their main topic or as a secondary tag">Papers</th>
+		<th class="good" title="papers in this topic, as their main topic or as a secondary tag">Papers</th>
 	</tr>
 	</thead>
 	<tbody>

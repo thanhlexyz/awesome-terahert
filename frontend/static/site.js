@@ -250,7 +250,7 @@
 		var st = inp.parentNode.querySelector(".search-count");
 		function norm(s) { return (s || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
 		var rows = Array.prototype.map.call(t.tBodies[0].rows, function (tr) {
-			var txt = [tr.cells[1], tr.cells[2], tr.cells[3]].map(function (c) { return c ? c.textContent : ""; }).join(" ");
+			var txt = tr.dataset.q || [tr.cells[1], tr.cells[2], tr.cells[3]].map(function (c) { return c ? c.textContent : ""; }).join(" ");
 			return [tr, norm(txt)];
 		});
 		inp.addEventListener("input", function () {
@@ -371,7 +371,7 @@
 			var g = info[slug], html = "";
 			if (person) {
 				var d = person.dataset;
-				html += "<p class=\"card-person\">" + esc(d.name) + "</p><p class=\"note\">" + d.papers + " attack paper" +
+				html += "<p class=\"card-person\">" + esc(d.name) + "</p><p class=\"note\">" + d.papers + " paper" +
 					(d.papers === "1" ? "" : "s") + ", " + d.degree + " collaborating group" + (d.degree === "1" ? "" : "s") + "</p>";
 			}
 			if (g) {
@@ -381,7 +381,7 @@
 				if (g.description) html += "<p>" + esc(g.description) + "</p>";
 				if (g.tools && g.tools.length) html += "<p><span class=\"note\">Tools:</span> " + esc(g.tools.join(", ")) + "</p>";
 				html += "<p class=\"note\">" + g.researchers + " researcher" + (g.researchers === 1 ? "" : "s") + " on the list, " +
-					g.papers + " attack paper" + (g.papers === 1 ? "" : "s") + "</p>";
+					g.papers + " paper" + (g.papers === 1 ? "" : "s") + "</p>";
 			}
 			if (!html) { card.hidden = true; return; }
 			card.innerHTML = html;

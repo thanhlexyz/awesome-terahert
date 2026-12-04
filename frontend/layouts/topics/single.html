@@ -2,11 +2,11 @@
 {{- $a := index (where (index hugo.Data site.Language.Lang).topics "key" .Params.key) 0 }}
 <p>{{ $a.description }}</p>
 {{- $total := add $a.papers $a.tagged }}
-<p>{{ $total }} attack paper{{ if ne (int $total) 1 }}s{{ end }} in this topic.</p>
+<p>{{ $total }} paper{{ if ne (int $total) 1 }}s{{ end }} in this topic.</p>
 <div class="fig-row clear">
 <figure>
 {{ $a.chart | safeHTML }}
-<figcaption>Papers per year, by CSRankings field.</figcaption>
+<figcaption>Papers per year, by venue category.</figcaption>
 </figure>
 <figure>
 {{ $a.group_pie | safeHTML }}

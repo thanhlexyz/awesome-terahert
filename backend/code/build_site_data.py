@@ -280,10 +280,10 @@ def build_researchers(people, groups, papers, dblp_people):
         r["five_score"] = round(sum(score_fields(f, {r["slug"]}).values()), 3)
         r.update(aw(by_slug.get(r["slug"], [])))
     aw_rank(out)
-    for k, r in enumerate(sorted(out, key=lambda r: (-r["recent_papers"], -r["recent_score"], -r["score"],
+    for k, r in enumerate(sorted(out, key=lambda r: (-r["recent_score"], -r["recent_papers"], -r["score"],
                                                     -r["papers"], r["name"]))):
         r["recent_rank"] = k
-    for k, r in enumerate(sorted(out, key=lambda r: (-r["recent_papers"], -r["recent_score"], -r["papers"], -r["score"],
+    for k, r in enumerate(sorted(out, key=lambda r: (-r["recent_score"], -r["recent_papers"], -r["score"], -r["papers"],
                                                     -(r.get("citations") or 0), r["name"]))):
         r["member_rank"] = k
     for r in out:
@@ -471,13 +471,53 @@ def build_groups(groups, researchers, papers, names):
                                  "papers": r["papers"], "score": r["score"]} for r in members],
                     "institutions": list(dict.fromkeys(r["institution_name"] for r in members if r["institution_name"])),
                     **counts(mine), "score_fields": sf, "score": geomean(sf.values()),
-                    "logo": logo_of(slug), "chart": year_chart(f"{g['name']}: attack papers per year by field", mine, 342),
+                    "logo": logo_of(slug), "chart": year_chart(f"{g['name']}: papers per year by category", mine, 342),
                     "pie": topic_pie(g["name"], mine, "../../"),
                     "paper_list": [paper_entry(p, names) for p in mine]})
     out = [g for g in out if g["members"]]
     aw_rank(out)
-    out.sort(key=lambda g: (-g["recent_papers"], -g["recent_score"], -g["score"], -g["papers"], g["name"]))
+    out.sort(key=lambda g: (-g["recent_score"], -g["recent_papers"], -g["score"], -g["papers"], g["name"]))
     assign_marks(out, groups, papers)
+    return out
+
+
+def build_nations(group_list, researchers, papers, names):
+    by_r = collections.defaultdict(list)
+    for r in researchers:
+        if r["country"]:
+            by_r[r["country"]].append(r)
+    by_g = collections.defaultdict(list)
+    for g in group_list:
+        if g["country"]:
+            by_g[g["country"]].append(g)
+    out = []
+    for cc, members in by_r.items():
+        ids = {r["slug"] for r in members}
+        mine = [p for p in papers if ids & set(p["slugs"])]
+        if not mine:
+            continue
+        recent = [p for p in mine if p["recent"]]
+        f = [p for p in mine if p["five"]]
+        sf = score_fields(mine, ids)
+        sf_recent = score_fields(recent, ids)
+        sf_five = score_fields(f, ids)
+        gs = sorted(by_g.get(cc, []), key=lambda g: (-g["papers"], -g["score"], g["name"]))
+        ms = sorted(members, key=lambda r: (-r["papers"], -r["score"], r["name"]))
+        nm = COUNTRY_NAME.get(cc, cc)
+        out.append({
+            "slug": cc.lower(), "code": cc, "name": nm,
+            "researchers": len(ms), "group_count": len(gs),
+            "groups": [{"slug": g["slug"], "name": g["name"], "label": g["label"], "papers": g["papers"],
+                        "recent_papers": g["recent_papers"], "members": len(g["members"])} for g in gs],
+            "members": [{"slug": r["slug"], "name": r["name"], "group": r["group"], "group_name": r["group_name"],
+                         "institution_name": r["institution_name"], "papers": r["papers"], "score": r["score"]} for r in ms],
+            "recent_papers": len(recent), "recent_score": geomean(sf_recent.values()),
+            "five_papers": len(f), "five_score": geomean(sf_five.values()),
+            **counts(mine), "score_fields": sf, "score": geomean(sf.values()),
+            "chart": year_chart(f"{nm}: papers per year by category", mine, 342),
+            "pie": topic_pie(nm, mine, "../../"),
+        })
+    out.sort(key=lambda n: (-n["recent_score"], -n["recent_papers"], -n["score"], -n["papers"], n["name"]))
     return out
 
 
@@ -491,21 +531,21 @@ def top(items, key, n=10):
 
 
 def group_pie(a, mine, groups):
-    lead = formal_top(groups, a["area"], 8) if a["key"] in FORMAL_OF.values() else top(groups, topic_count(a["key"]))
+    lead = formal_top(groups, a["area"], 8, LEADING_MIN) if a["key"] in FORMAL_OF.values() else top(groups, topic_count(a["key"]))
     ids = {g["slug"]: {m["slug"] for m in g["members"]} for g in lead}
     rest = sum(1 for p in mine if not any(ids[g["slug"]] & set(p["slugs"]) for g in lead))
     rows = [(f"g{k}", g["name"], sum(1 for p in mine if ids[g["slug"]] & set(p["slugs"])), f"../../groups/{g['slug']}/") for k, g in enumerate(lead)]
-    return charts.pie(f"{a['name']}: attack papers of the leading groups", rows + [("rest", "Other groups", rest, "../")], r=140)
+    return charts.pie(f"{a['name']}: papers of the leading groups", rows + [("rest", "Other groups", rest, "../")], r=140)
 
 
 def topic_count(t):
     return (lambda x: x["formal_of"][TOPIC_AREA[t]]["n"]) if t in FORMAL_OF.values() else (lambda x: x["topics"][t])
 
 
-def formal_top(items, area, n=30):
+def formal_top(items, area, n=30, min_n=1):
     f = lambda i: i["formal_of"][area]
     ky = lambda i: (-f(i)["primary"], -f(i)["n"], -i.get("formal_last", {}).get(area, 0), -f(i)["cites"], i["name"])
-    return sorted((i for i in items if f(i)["n"]), key=ky)[:n]
+    return sorted((i for i in items if f(i)["n"] >= min_n), key=ky)[:n]
 
 
 def build_topics(papers, researchers, groups, names):
@@ -515,9 +555,9 @@ def build_topics(papers, researchers, groups, names):
         n = topic_count(a["key"])
         mine = [p for p in papers if p["topic"] == a["key"]]
         tagged = [p for p in papers if a["key"] in p["tags"]]
-        pick = (lambda xs: formal_top(xs, a["area"])) if formal else (lambda xs: top(xs, n))
+        pick = (lambda xs: formal_top(xs, a["area"], 30, LEADING_MIN)) if formal else (lambda xs: top(xs, n))
         out.append({**a, "area_name": AREA_NAME[a["area"]], **counts(mine), "tagged": len(tagged), "total": len(mine) + len(tagged),
-                    "chart": year_chart(f"{a['name']}: attack papers per year by field", mine + tagged, 342),
+                    "chart": year_chart(f"{a['name']}: papers per year by category", mine + tagged, 342),
                     "tracked": sum(1 for p in mine if p["slugs"]),
                     "researchers": [{"slug": r["slug"], "name": r["name"], "papers": n(r),
                                      "group": r["group"], "group_name": r["group_name"]} for r in pick(researchers)],
@@ -584,13 +624,13 @@ def field_charts(papers, venues):
         vs = sorted((v for v in venues if v["field"] == f["key"] and v["papers"]), key=lambda v: -v["papers"])
         s = [(f"vs{i}", v["name"], [v["years"].get(str(y), 0) for y in YEARS]) for i, v in enumerate(vs)]
         out.append({"key": f["key"], "name": f["full_name"], "short": f["name"], "papers": sum(v["papers"] for v in vs),
-                    "chart": charts.stacked_columns(f"{f['full_name']}: attack papers per year", YEARS, s)})
+                    "chart": charts.stacked_columns(f"{f['full_name']}: papers per year", YEARS, s)})
     if rest:
         s = [(f"vs{i}", f["name"], [sum(1 for p in papers if p["year"] == y and FIELD_OF[p["venue"]] == f["key"])
                                     for y in YEARS]) for i, f in enumerate(rest)]
         out.append({"key": "other", "name": "Other fields", "short": ", ".join(f["name"] for f in rest),
                     "papers": sum(sum(x[2]) for x in s),
-                    "chart": charts.stacked_columns("Other fields: attack papers per year", YEARS, [x for x in s if sum(x[2])])})
+                    "chart": charts.stacked_columns("Other categories: papers per year", YEARS, [x for x in s if sum(x[2])])})
     return out
 
 
@@ -600,9 +640,9 @@ def year_chart(label, papers, h=180):
 
 def topic_pie(name, papers, up):
     if multi():
-        return charts.pie(f"{name}: attack papers per area", [(a, AREA_NAME[a], sum(1 for p in papers if p["area"] == a)) for a in SEL],
+        return charts.pie(f"{name}: papers per area", [(a, AREA_NAME[a], sum(1 for p in papers if p["area"] == a)) for a in SEL],
                           link=up + ROOT[0] + "{key}/")
-    return charts.pie(f"{name}: attack papers per primary topic",
+    return charts.pie(f"{name}: papers per primary topic",
                       [(t["key"], t["name"], sum(1 for p in papers if p["topic"] == t["key"])) for t in TOPICS_SEL], link=up + "topics/{key}/")
 
 
@@ -611,22 +651,22 @@ def topic_trends(papers):
     if multi():
         series = [(f"hue{AREA_KEYS.index(a) + 1} solid", AREA_NAME[a], [sum(1 for p in papers if p["year"] == y and p["area"] == a) for y in years], a)
                   for a in SEL]
-        return charts.multi_lines("attack papers per year by area", years, series)
+        return charts.multi_lines("papers per year by area", years, series)
     count = {a["key"]: [sum(1 for p in papers if p["year"] == y and (p["topic"] == a["key"] or a["key"] in p["tags"]))
                         for y in years] for a in TOPICS_SEL}
     ranked = sorted(TOPICS_SEL, key=lambda a: -sum(count[a["key"]]))
     series = [(f"hue{a['line'][0]} {a['line'][1]}", a["name"], count[a["key"]], a["key"]) for a in ranked]
-    return charts.multi_lines("attack papers per year by topic", years, series)
+    return charts.multi_lines("papers per year by topic", years, series)
 
 
 def overview(papers):
     if multi():
-        pie = charts.pie("attack papers per area", [(a, AREA_NAME[a], sum(1 for p in papers if p["area"] == a)) for a in SEL],
+        pie = charts.pie("papers per area", [(a, AREA_NAME[a], sum(1 for p in papers if p["area"] == a)) for a in SEL],
                          link=ROOT[0] + "{key}/")
     else:
-        pie = charts.pie("attack papers per primary topic",
+        pie = charts.pie("papers per primary topic",
                          [(t["key"], t["name"], sum(1 for p in papers if p["topic"] == t["key"])) for t in TOPICS_SEL], link="topics/{key}/")
-    return {"years": charts.stacked_columns("attack papers per year by field", YEARS, field_series(papers), plot_h=342),
+    return {"years": charts.stacked_columns("papers per year by category", YEARS, field_series(papers), plot_h=342),
             "topics": pie, "topic_trends": topic_trends(papers)}
 
 
@@ -749,6 +789,8 @@ def build(variant):
     write_json(DATA / "meta.json", meta)
     write_json(DATA / "researchers.json", researchers)
     write_json(DATA / "groups.json", group_list)
+    nations = build_nations(group_list, researchers, papers, names)
+    write_json(DATA / "nations.json", nations)
     write_json(DATA / "topics.json", topics_out)
     write_json(DATA / "venues.json", venues)
     entries = [{**paper_entry(p, names), "tracked": bool(p["slugs"])} for p in papers]
@@ -771,11 +813,12 @@ def build(variant):
     write_json(DATA / "candidates.json", candidates({r["slug"] for r in researchers}, hidden, count))
     write_stubs("researchers", [] if "researchers" in HIDDEN else [(r["slug"], r["name"]) for r in researchers])
     write_stubs("groups", [(g["slug"], g["name"]) for g in group_list])
+    write_stubs("nations", [(n["slug"], n["name"]) for n in nations])
     write_stubs("topics", [(t["key"], t["name"]) for t in TOPICS_SEL])
     write_stubs("conferences", [(v["key"], v["name"]) for v in VENUES])
     WORK.mkdir(parents=True, exist_ok=True)
     (WORK / f"build_report_{variant}.txt").write_text("\n".join(warnings) + "\n", encoding="utf-8")
-    print(f"[{variant}] {len(papers)} attack papers, {meta['tracked_papers']} with a listed researcher, {len(researchers)} researchers, "
+    print(f"[{variant}] {len(papers)} papers, {meta['tracked_papers']} with a listed researcher, {len(researchers)} researchers, "
           f"{len(group_list)} groups, {len(warnings)} warnings", file=sys.stderr)
 
 

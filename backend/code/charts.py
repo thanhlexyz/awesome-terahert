@@ -166,7 +166,7 @@ def venue_panel(name, field, years, counts, totals, missing, not_held, top):
     band = plot_w / len(years)
     bar = band * 0.62
     out = [f'<svg class="chart mini" viewBox="0 0 {width} {base + bottom}" role="img" '
-           f'aria-label="{_esc(name)}: attack papers per year">',
+           f'aria-label="{_esc(name)}: papers per year">',
            f'<line class="grid" x1="{left}" y1="{top_pad}" x2="{width - right}" y2="{top_pad}"/>',
            f'<text x="{left - 4}" y="{top_pad + 4}" text-anchor="end">{top}</text>',
            f'<line class="axis" x1="{left}" y1="{base}" x2="{width - right}" y2="{base}"/>',

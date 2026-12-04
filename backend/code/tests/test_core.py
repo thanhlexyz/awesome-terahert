@@ -50,7 +50,7 @@ class ClassifyTest(unittest.TestCase):
         p1 = {"venue": "eucap", "title": "Characterization of 300 GHz Power Delay Profiles in Corridor Environment",
               "authors": [{"pid": "A5052554000"}]}
         d, a, t, _, _ = classify(p1, "")
-        self.assertEqual((d, a, t), ("yes", "indoor", "in-meas"))
+        self.assertEqual((d, a, t), ("yes", "thz", "thz-channel"))
 
         p2 = {"venue": "vtc", "title": "Experimental Evaluation of OFDM-Based THz Communications in the 300 GHz Band using LDPC and Turbo Codes",
               "authors": [{"pid": "A5052554000"}]}
@@ -60,11 +60,21 @@ class ClassifyTest(unittest.TestCase):
         p3 = {"venue": "twc", "title": "Near-Field Beamforming for Terahertz Integrated Sensing and Communications",
               "authors": [{"pid": "A1"}]}
         d, a, t, _, _ = classify(p3, "")
-        self.assertEqual((d, a, t), ("yes", "isac", "isac-beam"))
+        self.assertEqual((d, a, t), ("yes", "thz", "thz-isac"))
 
-        p4 = {"venue": "ttst", "title": "Terahertz Time-Domain Spectroscopy of Biological Cancer Tissue",
+        p4 = {"venue": "icc", "title": "RIS-Assisted 3D Terahertz Indoor Localization via Channel Fingerprinting",
               "authors": [{"pid": "A1"}]}
-        d, _, _, _, _ = classify(p4, "")
+        d, a, t, _, _ = classify(p4, "")
+        self.assertEqual((d, a, t), ("yes", "thz", "thz-indoor"))
+
+        p5 = {"venue": "tcom", "title": "Deep Learning-Based Hybrid Beamforming for Terahertz UM-MIMO Systems",
+              "authors": [{"pid": "A1"}]}
+        d, a, t, _, _ = classify(p5, "")
+        self.assertEqual((d, a, t), ("yes", "thz", "thz-aiml"))
+
+        p6 = {"venue": "ttst", "title": "Terahertz Time-Domain Spectroscopy of Biological Cancer Tissue",
+              "authors": [{"pid": "A1"}]}
+        d, _, _, _, _ = classify(p6, "")
         self.assertEqual(d, "no")
 
 

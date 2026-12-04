@@ -64,10 +64,6 @@ VENUES = [
      "oa_id": "S4210185404", "kind": "conf"},
     {"key": "pimrc", "name": "PIMRC", "full_name": "IEEE International Symposium on Personal, Indoor and Mobile Radio Communications",
      "oa_id": "S4363605306", "kind": "conf"},
-    {"key": "wpmc", "name": "WPMC", "full_name": "International Symposium on Wireless Personal Multimedia Communications",
-     "oa_id": "S4363607502", "kind": "conf"},
-    {"key": "irmmw", "name": "IRMMW-THz", "full_name": "International Conference on Infrared, Millimeter, and Terahertz Waves",
-     "oa_id": "S4363607742", "kind": "conf"},
 ]
 VENUE_KEYS = [v["key"] for v in VENUES]
 VENUE_NAME = {v["key"]: v["name"] for v in VENUES}
@@ -75,7 +71,7 @@ VENUE_OA = {v["oa_id"]: v["key"] for v in VENUES}
 
 VENUE_MONTH = {
     "ttst": 7, "jsac": 6, "twc": 6, "tcom": 6, "tap": 6, "tmtt": 6, "commag": 6,
-    "icc": 6, "globecom": 12, "eucap": 4, "vtc": 9, "pimrc": 9, "wpmc": 11, "irmmw": 9,
+    "icc": 6, "globecom": 12, "eucap": 4, "vtc": 9, "pimrc": 9,
 }
 MONTH_EXCEPTIONS = {}
 
@@ -94,9 +90,9 @@ FIELDS = [
     {"key": "rfj", "name": "THz & RF J.", "full_name": "THz, antennas and microwave journals",
      "venues": ["ttst", "tap", "tmtt"]},
     {"key": "commc", "name": "Comms Conf.", "full_name": "Communications conferences",
-     "venues": ["icc", "globecom", "vtc", "pimrc", "wpmc"]},
-    {"key": "rfc", "name": "Ant. & THz Conf.", "full_name": "Antennas and THz conferences",
-     "venues": ["eucap", "irmmw"]},
+     "venues": ["icc", "globecom", "vtc", "pimrc"]},
+    {"key": "rfc", "name": "Ant. & Prop. Conf.", "full_name": "Antennas and propagation conferences",
+     "venues": ["eucap"]},
 ]
 for _f in FIELDS:
     _f["names"] = [VENUE_NAME[k] for k in _f["venues"]]
@@ -106,48 +102,30 @@ SCORED_FIELDS = [f["key"] for f in FIELDS]
 TOPIC_LIST = [
     {"key": "thz-theory", "area": "thz", "line": (1, "solid"), "name": "Information theory & channel capacity",
      "description": "Fundamental capacity bounds, outage and ergodic performance analysis, and information-theoretic limits of terahertz and sub-THz wireless links."},
-    {"key": "thz-phy", "area": "thz", "line": (2, "solid"), "name": "Modulation, waveforms & coding",
+    {"key": "thz-channel", "area": "thz", "line": (2, "solid"), "name": "Channel modeling, measurements & ray tracing",
+     "description": "300 GHz, 140 GHz and D-band propagation measurements, power delay profiles, deterministic ray tracing, material scattering, blockage, and wireless channel emulators."},
+    {"key": "thz-phy", "area": "thz", "line": (3, "solid"), "name": "Modulation, waveforms & coding",
      "description": "OFDM, DFT-s-OFDM, OTFS, single-carrier waveforms, LDPC, Turbo and Polar coding, and phase-noise or RF-impairment compensation for 300 GHz and sub-THz communications."},
-    {"key": "thz-mimo", "area": "thz", "line": (3, "solid"), "name": "Beamforming, UM-MIMO & RIS",
-     "description": "Ultra-massive MIMO, hybrid precoding, near-field and beam-squint compensation, and reconfigurable intelligent surfaces for THz links."},
-    {"key": "thz-testbed", "area": "thz", "line": (1, "dashed"), "name": "Experimental testbeds & transceivers",
+    {"key": "thz-mimo", "area": "thz", "line": (1, "dashed"), "name": "Beamforming, UM-MIMO & RIS",
+     "description": "Ultra-massive MIMO, hybrid precoding, near-field and beam-squint compensation, and reconfigurable intelligent surfaces using classical signal processing."},
+    {"key": "thz-testbed", "area": "thz", "line": (2, "dashed"), "name": "Experimental testbeds & transceivers",
      "description": "Over-the-air 300 GHz and sub-THz communication demonstrations, photonics-aided and CMOS/III-V RFIC transceivers, and hardware testbeds."},
-    {"key": "thz-mac", "area": "thz", "line": (2, "dashed"), "name": "MAC, networks & resource allocation",
+    {"key": "thz-mac", "area": "thz", "line": (3, "dashed"), "name": "MAC, networks & resource allocation",
      "description": "Beam alignment and tracking, directional MAC protocols, scheduling, interference management, and 6G THz backhaul or access networks."},
-    {"key": "thz-other", "area": "thz", "line": (3, "dashed"), "name": "Other THz communications",
+    {"key": "thz-aiml", "area": "thz", "line": (1, "dotted"), "name": "AI/ML",
+     "description": "Deep learning, reinforcement learning, neural transceivers, transformers, federated learning, and learned radio maps applied to THz communications."},
+    {"key": "thz-isac", "area": "thz", "line": (2, "dotted"), "name": "ISAC",
+     "description": "Terahertz integrated sensing and communications (ISAC / JCAS): dual-function waveforms, joint beamforming, imaging, mapping, and CRB/capacity-distortion limits."},
+    {"key": "thz-indoor", "area": "thz", "line": (3, "dotted"), "name": "Indoor localization",
+     "description": "THz and sub-THz indoor localization, 3D positioning, radio SLAM, tracking, and multipath or RIS-assisted indoor positioning."},
+    {"key": "thz-other", "area": "thz", "line": (4, "dotted"), "name": "Other THz communications",
      "description": "Molecular absorption, atmospheric and weather attenuation, space/UAV THz links, and broader THz communication system studies."},
-    {"key": "in-model", "area": "indoor", "line": (1, "solid"), "name": "Statistical & analytical channel models",
-     "description": "Stochastic, Saleh-Valenzuela, cluster, multipath and power-delay-profile models for indoor terahertz and sub-THz channels."},
-    {"key": "in-meas", "area": "indoor", "line": (2, "solid"), "name": "Indoor channel measurements & characterization",
-     "description": "Empirical 300 GHz, 140 GHz and D-band propagation measurements in corridors, offices, conference rooms, labs and data centers."},
-    {"key": "in-raytrace", "area": "indoor", "line": (3, "solid"), "name": "Ray tracing & wireless emulators",
-     "description": "Deterministic ray-tracing channel modeling, site-specific calibration in industrial and smart-factory environments, and wireless channel emulators."},
-    {"key": "in-material", "area": "indoor", "line": (1, "dashed"), "name": "Material, reflection & blockage modeling",
-     "description": "Building-material reflection and penetration loss, rough-surface scattering, diffuse multipath, and human-body blockage at sub-THz and THz frequencies."},
-    {"key": "in-other", "area": "indoor", "line": (2, "dashed"), "name": "Other indoor THz propagation",
-     "description": "Indoor antenna-channel interaction, coverage planning, and indoor THz propagation studies outside the main categories."},
-    {"key": "isac-theory", "area": "isac", "line": (1, "solid"), "name": "ISAC fundamental limits & theory",
-     "description": "Cramér-Rao bounds, capacity-distortion tradeoffs, and theoretical foundations of terahertz integrated sensing and communications."},
-    {"key": "isac-waveform", "area": "isac", "line": (2, "solid"), "name": "Joint waveform & signal processing",
-     "description": "OFDM, OTFS, chirp and dual-function waveforms, pilot design, and joint target and channel estimation for THz ISAC."},
-    {"key": "isac-beam", "area": "isac", "line": (3, "solid"), "name": "ISAC beamforming, MIMO & RIS",
-     "description": "Near-field and far-field joint beamforming, holographic MIMO, beam-squint-aware sensing, and RIS-assisted THz ISAC."},
-    {"key": "isac-loc", "area": "isac", "line": (1, "dashed"), "name": "Localization, imaging & mapping",
-     "description": "Centimeter- and millimeter-level 3D localization, SLAM, indoor environment mapping, and joint THz radar-imaging with communications."},
-    {"key": "isac-other", "area": "isac", "line": (2, "dashed"), "name": "Other THz ISAC & sensing",
-     "description": "Experimental THz ISAC testbeds, vehicular and UAV THz ISAC, security, and architectural studies."},
 ]
 
 AREAS = [
-    {"key": "thz", "name": "THz Comms", "full_name": "Terahertz communications & systems", "first_year": 2019, "formal": "thz-theory",
-     "what": "terahertz communications and systems",
-     "description": "Terahertz and sub-THz (100–300+ GHz) wireless communications: OFDM/waveforms, channel coding, UM-MIMO, RIS, experimental testbeds, and 6G THz networking."},
-    {"key": "indoor", "name": "Indoor", "full_name": "Indoor THz propagation & channel modeling", "first_year": 2019, "formal": "in-model",
-     "what": "indoor terahertz propagation and channel modeling",
-     "description": "Indoor sub-THz and 300 GHz channel measurements, power delay profiles, corridor and industrial ray tracing, material scattering, blockage, and wireless emulators."},
-    {"key": "isac", "name": "ISAC", "full_name": "Terahertz integrated sensing & communications", "first_year": 2019, "formal": "isac-theory",
-     "what": "terahertz integrated sensing and communications (ISAC)",
-     "description": "Joint communication and sensing (ISAC/JCAS) in terahertz and sub-THz bands: waveforms, near-field beamforming, RIS, localization, imaging, and mapping."},
+    {"key": "thz", "name": "THz Comms", "full_name": "Terahertz communications", "first_year": 2019, "formal": "thz-theory",
+     "what": "terahertz communications",
+     "description": "Terahertz and sub-THz (100–300+ GHz) wireless communications: channel modeling & ray tracing, OFDM/coding, UM-MIMO/RIS, experimental testbeds, MAC/networks, AI/ML, ISAC, and indoor localization."},
 ]
 HIDDEN = []
 AREA_KEYS = [a["key"] for a in AREAS]
