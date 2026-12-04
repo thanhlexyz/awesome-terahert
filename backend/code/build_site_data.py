@@ -501,8 +501,8 @@ def build_nations(group_list, researchers, papers, names):
         sf = score_fields(mine, ids)
         sf_recent = score_fields(recent, ids)
         sf_five = score_fields(f, ids)
-        gs = sorted(by_g.get(cc, []), key=lambda g: (-g["papers"], -g["score"], g["name"]))
-        ms = sorted(members, key=lambda r: (-r["papers"], -r["score"], r["name"]))
+        gs = sorted(by_g.get(cc, []), key=lambda g: (-g["recent_score"], -g["recent_papers"], -g["score"], -g["papers"], g["name"]))
+        ms = sorted(members, key=lambda r: (-r["recent_score"], -r["recent_papers"], -r["score"], -r["papers"], r["name"]))
         nm = COUNTRY_NAME.get(cc, cc)
         out.append({
             "slug": cc.lower(), "code": cc, "name": nm,
