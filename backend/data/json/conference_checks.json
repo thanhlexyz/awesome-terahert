@@ -20,6 +20,16 @@
       ],
       "deferredUntil": null
     },
+    "AP-S/URSI": {
+      "lastCheckedAt": "2026-12-04T05:10:30Z",
+      "outcome": "complete",
+      "summary": "IEEE AP-S/URSI 2027 (Kyoto, Japan, June 20-25, 2027) verified via 2027.apsursi.org and IEEE APS announcements. Paper submission deadline 2027-01-11.",
+      "checkedUrls": [
+        "https://2027.apsursi.org/",
+        "https://ieeeaps.org/"
+      ],
+      "deferredUntil": null
+    },
     "ICC": {
       "lastCheckedAt": "2026-12-04T02:56:38Z",
       "outcome": "complete",

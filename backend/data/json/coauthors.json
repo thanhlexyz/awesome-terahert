@@ -1,7 +1,7 @@
 {
  "components": [
   {
-   "size": 926,
+   "size": 931,
    "members": [
     "a-g-pino",
     "a-ozan-bicen",
@@ -10,6 +10,7 @@
     "a-valavanis",
     "aarno-parssinen",
     "abdelaziz-hamani",
+    "abdoalbaset-abohmra",
     "abdu-subahan-mohammed",
     "abdulkadir-celik",
     "abhisha-garg",
@@ -23,6 +24,7 @@
     "aki-karttunen",
     "akifumi-kasamatsu",
     "akihiko-hirata",
+    "akram-alomainy",
     "akram-shafie",
     "albert-diez-comas",
     "alberto-tarable",
@@ -249,6 +251,7 @@
     "haoyi-cao",
     "hardy-halbauer",
     "hartmut-g-roskos",
+    "hasan-tahir-abbas",
     "heekang-son",
     "heinz-wilhelm-hubers",
     "henk-wymeersch",
@@ -524,6 +527,7 @@
     "mohanad-dawood-al-dabbagh",
     "morgan-dryhurst",
     "motoharu-sasaki",
+    "muhammad-ali-imran",
     "mustafa-a-kishk",
     "mustafa-alper-akkas",
     "namyoon-lee",
@@ -579,6 +583,7 @@
     "ping-jack-soh",
     "pinjun-zheng",
     "priyangshu-sen",
+    "qammer-h-abbasi",
     "qi-he",
     "qi-wang",
     "qi-zhen-yang",
@@ -950,6 +955,7 @@
     "openalex/W2965511173",
     "openalex/W2966041773",
     "openalex/W2966983764",
+    "openalex/W2969187730",
     "openalex/W2972137186",
     "openalex/W2972152258",
     "openalex/W2972191603",
@@ -960,6 +966,10 @@
     "openalex/W2975463139",
     "openalex/W2977587750",
     "openalex/W2977706665",
+    "openalex/W2982353381",
+    "openalex/W2982476805",
+    "openalex/W2982478499",
+    "openalex/W2982586408",
     "openalex/W2983101356",
     "openalex/W2989297769",
     "openalex/W2991956142",
@@ -1021,12 +1031,14 @@
     "openalex/W3126485115",
     "openalex/W3128510584",
     "openalex/W3128770946",
+    "openalex/W3128912160",
     "openalex/W3129205268",
     "openalex/W3130042695",
     "openalex/W3130316747",
     "openalex/W3131417164",
     "openalex/W3131882854",
     "openalex/W3132669100",
+    "openalex/W3133289841",
     "openalex/W3134086252",
     "openalex/W3138551908",
     "openalex/W3139000785",
@@ -1112,6 +1124,9 @@
     "openalex/W4210737072",
     "openalex/W4210766071",
     "openalex/W4210978891",
+    "openalex/W4212764637",
+    "openalex/W4212895390",
+    "openalex/W4213122637",
     "openalex/W4214860551",
     "openalex/W4225501696",
     "openalex/W4226019069",
@@ -1157,8 +1172,16 @@
     "openalex/W4294068607",
     "openalex/W4294310794",
     "openalex/W4294891523",
+    "openalex/W4296908371",
+    "openalex/W4296908405",
+    "openalex/W4296910897",
+    "openalex/W4296911514",
+    "openalex/W4296912510",
+    "openalex/W4296913559",
+    "openalex/W4296924723",
     "openalex/W4297094911",
     "openalex/W4297094927",
+    "openalex/W4297878272",
     "openalex/W4299051385",
     "openalex/W4300650914",
     "openalex/W4300678793",
@@ -1234,6 +1257,7 @@
     "openalex/W4378842112",
     "openalex/W4378842284",
     "openalex/W4378842365",
+    "openalex/W4378842392",
     "openalex/W4378842457",
     "openalex/W4378842606",
     "openalex/W4378842653",
@@ -1260,6 +1284,13 @@
     "openalex/W4386078183",
     "openalex/W4386233291",
     "openalex/W4386431935",
+    "openalex/W4386494794",
+    "openalex/W4386494795",
+    "openalex/W4386494834",
+    "openalex/W4386495496",
+    "openalex/W4386495554",
+    "openalex/W4386523515",
+    "openalex/W4386524653",
     "openalex/W4386536446",
     "openalex/W4386590695",
     "openalex/W4386766970",
@@ -1374,6 +1405,7 @@
     "openalex/W4395663382",
     "openalex/W4395663399",
     "openalex/W4395663816",
+    "openalex/W4395663825",
     "openalex/W4395664646",
     "openalex/W4395664650",
     "openalex/W4395664924",
@@ -1432,6 +1464,12 @@
     "openalex/W4402835237",
     "openalex/W4402835719",
     "openalex/W4402835736",
+    "openalex/W4402968236",
+    "openalex/W4402978424",
+    "openalex/W4402978508",
+    "openalex/W4402978539",
+    "openalex/W4402979638",
+    "openalex/W4402980207",
     "openalex/W4403278240",
     "openalex/W4403407829",
     "openalex/W4403422864",
@@ -1610,7 +1648,14 @@
     "openalex/W4416750143",
     "openalex/W4417098630",
     "openalex/W4417131113",
+    "openalex/W4417131239",
+    "openalex/W4417131332",
+    "openalex/W4417131476",
     "openalex/W4417131480",
+    "openalex/W4417131522",
+    "openalex/W4417131655",
+    "openalex/W4417131768",
+    "openalex/W4417132085",
     "openalex/W4417201806",
     "openalex/W4417281869",
     "openalex/W4417282057",
@@ -1620,6 +1665,7 @@
     "openalex/W4417405378",
     "openalex/W4417468088",
     "openalex/W7105828471",
+    "openalex/W7110204090",
     "openalex/W7113895454",
     "openalex/W7114909857",
     "openalex/W7117120063",
@@ -1666,6 +1712,7 @@
     "openalex/W7139078473",
     "openalex/W7139080987",
     "openalex/W7139139593",
+    "openalex/W7139952349",
     "openalex/W7140359854",
     "openalex/W7140699959",
     "openalex/W7141549033",
@@ -1751,6 +1798,8 @@
     "openalex/W7204115515",
     "openalex/W7204189870",
     "openalex/W7204785916",
+    "openalex/W7212229272",
+    "openalex/W7212304516",
     "openalex/W7214078208",
     "openalex/W7214090655",
     "openalex/W7214748522",
@@ -1814,12 +1863,16 @@
     "openalex/W2972315988",
     "openalex/W2973007429",
     "openalex/W2978697003",
+    "openalex/W2982433037",
+    "openalex/W2982689764",
+    "openalex/W2982702576",
     "openalex/W2986285579",
     "openalex/W3006237619",
     "openalex/W3041796797",
     "openalex/W3041917331",
     "openalex/W3041945238",
     "openalex/W3045923465",
+    "openalex/W3131627289",
     "openalex/W3163004904",
     "openalex/W3170737104",
     "openalex/W3191037719",
@@ -1827,12 +1880,16 @@
     "openalex/W3202263623",
     "openalex/W4225552035",
     "openalex/W4281389351",
+    "openalex/W4296913483",
     "openalex/W4301477108",
     "openalex/W4378365145",
     "openalex/W4378805569",
     "openalex/W4384028545",
+    "openalex/W4386494908",
     "openalex/W4387870107",
     "openalex/W4387872849",
+    "openalex/W4402979208",
+    "openalex/W4402979984",
     "openalex/W4406267108",
     "openalex/W4406728905",
     "openalex/W7165360291",
@@ -2332,6 +2389,7 @@
    "papers": [
     "openalex/W4281553118",
     "openalex/W4293075259",
+    "openalex/W4296908487",
     "openalex/W4317419671",
     "openalex/W4378841991",
     "openalex/W4385062686",
@@ -2339,20 +2397,6 @@
     "openalex/W4389545406",
     "openalex/W4402834760",
     "openalex/W7138937957"
-   ]
-  },
-  {
-   "size": 5,
-   "members": [
-    "abdoalbaset-abohmra",
-    "akram-alomainy",
-    "hasan-tahir-abbas",
-    "muhammad-ali-imran",
-    "qammer-h-abbasi"
-   ],
-   "papers": [
-    "openalex/W4378842392",
-    "openalex/W4395663825"
    ]
   },
   {
@@ -2382,7 +2426,8 @@
     "openalex/W2946819670",
     "openalex/W4296916245",
     "openalex/W4408609921",
-    "openalex/W4417170397"
+    "openalex/W4417170397",
+    "openalex/W7212281121"
    ]
   },
   {
@@ -2399,6 +2444,7 @@
     "openalex/W3132962717",
     "openalex/W3196575122",
     "openalex/W4412404068",
+    "openalex/W4417132169",
     "openalex/W7124456361",
     "openalex/W7203918278"
    ]
@@ -2874,6 +2920,7 @@
    ],
    "papers": [
     "openalex/W3040952639",
+    "openalex/W3130506375",
     "openalex/W4281381474"
    ]
   },
@@ -3170,7 +3217,9 @@
    "papers": [
     "openalex/W4319990050",
     "openalex/W4395662028",
-    "openalex/W4405231811"
+    "openalex/W4405231811",
+    "openalex/W7212269737",
+    "openalex/W7212307244"
    ]
   },
   {
@@ -3211,6 +3260,16 @@
    "papers": [
     "openalex/W4378842008",
     "openalex/W4415366460"
+   ]
+  },
+  {
+   "size": 1,
+   "members": [
+    "safieddin-safavi-naeini"
+   ],
+   "papers": [
+    "openalex/W3121011180",
+    "openalex/W4213172527"
    ]
   },
   {
@@ -3362,6 +3421,7 @@
     "openalex/W4395662013",
     "openalex/W4395678963",
     "openalex/W4395685333",
+    "openalex/W4402979638",
     "openalex/W4404132516",
     "openalex/W4406949443",
     "openalex/W4410581741",
@@ -3378,6 +3438,7 @@
    ],
    "papers": [
     "openalex/W4225501696",
+    "openalex/W4296912510",
     "openalex/W4395664646"
    ]
   },
@@ -3388,8 +3449,12 @@
     "A5053509594"
    ],
    "papers": [
+    "openalex/W4296910897",
     "openalex/W4378842392",
-    "openalex/W4395663825"
+    "openalex/W4386495496",
+    "openalex/W4386523515",
+    "openalex/W4395663825",
+    "openalex/W4402968236"
    ]
   },
   "abdu-subahan-mohammed": {
@@ -3648,7 +3713,9 @@
     "A5107519635"
    ],
    "papers": [
+    "openalex/W4386494834",
     "openalex/W4399728211",
+    "openalex/W4402978424",
     "openalex/W4405844410"
    ]
   },
@@ -3659,7 +3726,9 @@
     "A5022863238"
    ],
    "papers": [
-    "openalex/W4378842392"
+    "openalex/W2982478499",
+    "openalex/W4378842392",
+    "openalex/W4386495496"
    ]
   },
   "akram-shafie": {
@@ -3754,13 +3823,18 @@
     "openalex/W2969833124",
     "openalex/W2972315988",
     "openalex/W2973007429",
+    "openalex/W2982433037",
+    "openalex/W2982689764",
+    "openalex/W2982702576",
     "openalex/W2986285579",
     "openalex/W3006237619",
     "openalex/W3041796797",
     "openalex/W3041945238",
+    "openalex/W3131627289",
     "openalex/W3163004904",
     "openalex/W3200009960",
     "openalex/W4281389351",
+    "openalex/W4296913483",
     "openalex/W4378365145",
     "openalex/W4378805569"
    ]
@@ -3773,6 +3847,7 @@
    ],
    "papers": [
     "openalex/W4395662416",
+    "openalex/W4417131522",
     "openalex/W7224341998"
    ]
   },
@@ -3845,6 +3920,7 @@
    ],
    "papers": [
     "openalex/W4225501696",
+    "openalex/W4296912510",
     "openalex/W4395664646",
     "openalex/W4410553044"
    ]
@@ -3884,6 +3960,7 @@
    ],
    "papers": [
     "openalex/W3040952639",
+    "openalex/W3130506375",
     "openalex/W4281381474"
    ]
   },
@@ -3988,12 +4065,14 @@
    ],
    "papers": [
     "openalex/W4293057524",
+    "openalex/W4296924723",
     "openalex/W4378842653",
     "openalex/W4386233291",
     "openalex/W4391934449",
     "openalex/W4395663382",
     "openalex/W4408325873",
-    "openalex/W4410583697"
+    "openalex/W4410583697",
+    "openalex/W7139952349"
    ]
   },
   "alperen-sari": {
@@ -4004,6 +4083,7 @@
    ],
    "papers": [
     "openalex/W4407450141",
+    "openalex/W4417131332",
     "openalex/W7136063838"
    ]
   },
@@ -4028,7 +4108,9 @@
     "A5075599247"
    ],
    "papers": [
-    "openalex/W3041456013"
+    "openalex/W3041456013",
+    "openalex/W4386494794",
+    "openalex/W4386495554"
    ]
   },
   "amar-al-jzari": {
@@ -4182,7 +4264,11 @@
     "A5072293295"
    ],
    "papers": [
-    "openalex/W4281561037"
+    "openalex/W4212764637",
+    "openalex/W4281561037",
+    "openalex/W4297878272",
+    "openalex/W4386494794",
+    "openalex/W4386495554"
    ]
   },
   "andreas-steiger": {
@@ -4375,6 +4461,7 @@
    "papers": [
     "openalex/W2972137186",
     "openalex/W4225501696",
+    "openalex/W4296912510",
     "openalex/W4380839024",
     "openalex/W4395664646",
     "openalex/W4395685348",
@@ -4382,6 +4469,7 @@
     "openalex/W4410553351",
     "openalex/W4410583458",
     "openalex/W4410584119",
+    "openalex/W7110204090",
     "openalex/W7202162902",
     "openalex/W7202196112"
    ]
@@ -4428,6 +4516,8 @@
    "papers": [
     "openalex/W3035556200",
     "openalex/W3041972122",
+    "openalex/W4213122637",
+    "openalex/W4296908371",
     "openalex/W4392158110",
     "openalex/W4392616888",
     "openalex/W4403678727",
@@ -4592,6 +4682,7 @@
    "papers": [
     "openalex/W4410582515",
     "openalex/W4410583143",
+    "openalex/W4417132085",
     "openalex/W7202166167",
     "openalex/W7202204754"
    ]
@@ -5312,6 +5403,7 @@
    "papers": [
     "openalex/W2952894823",
     "openalex/W2973007429",
+    "openalex/W2982702576",
     "openalex/W2986285579",
     "openalex/W3041796797"
    ]
@@ -5532,6 +5624,7 @@
     "openalex/W4409311101",
     "openalex/W4410582323",
     "openalex/W4412171601",
+    "openalex/W4417131768",
     "openalex/W7202167129",
     "openalex/W7202182230",
     "openalex/W7202213092",
@@ -5694,6 +5787,7 @@
     "openalex/W2972152258",
     "openalex/W4386233291",
     "openalex/W4407450141",
+    "openalex/W4417131332",
     "openalex/W7136063838"
    ]
   },
@@ -6064,10 +6158,12 @@
    ],
    "papers": [
     "openalex/W2975463139",
+    "openalex/W2982476805",
     "openalex/W2991956142",
     "openalex/W3110173372",
     "openalex/W3110359847",
-    "openalex/W3185526557"
+    "openalex/W3185526557",
+    "openalex/W4212895390"
    ]
   },
   "dileepa-marasinghe": {
@@ -6242,7 +6338,8 @@
    ],
    "papers": [
     "openalex/W4415481754",
-    "openalex/W7171866128"
+    "openalex/W7171866128",
+    "openalex/W7212304516"
    ]
   },
   "doohwan-lee": {
@@ -6265,6 +6362,7 @@
    ],
    "papers": [
     "openalex/W4407450141",
+    "openalex/W4417131332",
     "openalex/W7136063838"
    ]
   },
@@ -6335,6 +6433,7 @@
     "openalex/W4378841849",
     "openalex/W4381804327",
     "openalex/W4395685333",
+    "openalex/W4402979638",
     "openalex/W7237261472"
    ]
   },
@@ -6369,6 +6468,7 @@
    ],
    "papers": [
     "openalex/W4395662416",
+    "openalex/W4417131522",
     "openalex/W7133568521",
     "openalex/W7224341998"
    ]
@@ -6437,7 +6537,8 @@
     "openalex/W2946819670",
     "openalex/W4296916245",
     "openalex/W4408609921",
-    "openalex/W4417170397"
+    "openalex/W4417170397",
+    "openalex/W7212281121"
    ]
   },
   "ekram-hossain": {
@@ -6607,6 +6708,7 @@
    ],
    "papers": [
     "openalex/W4281389351",
+    "openalex/W4296913483",
     "openalex/W4378365145"
    ]
   },
@@ -6763,9 +6865,16 @@
     "A5000166770"
    ],
    "papers": [
+    "openalex/W2969187730",
     "openalex/W2977706665",
+    "openalex/W2982353381",
     "openalex/W3159861811",
-    "openalex/W4281561037"
+    "openalex/W4212764637",
+    "openalex/W4281561037",
+    "openalex/W4296908405",
+    "openalex/W4297878272",
+    "openalex/W4386494794",
+    "openalex/W4386495554"
    ]
   },
   "federico-garcia-rial": {
@@ -6900,7 +7009,8 @@
     "A5021928137"
    ],
    "papers": [
-    "openalex/W4386233291"
+    "openalex/W4386233291",
+    "openalex/W7139952349"
    ]
   },
   "filip-lemic": {
@@ -6937,6 +7047,7 @@
    "papers": [
     "openalex/W2972137186",
     "openalex/W4225501696",
+    "openalex/W4296912510",
     "openalex/W4380839024",
     "openalex/W4395664646"
    ]
@@ -6960,7 +7071,8 @@
     "A5087170169"
    ],
    "papers": [
-    "openalex/W4386233291"
+    "openalex/W4386233291",
+    "openalex/W7139952349"
    ]
   },
   "frederic-dutin": {
@@ -7051,6 +7163,7 @@
     "openalex/W3191037719",
     "openalex/W3202263623",
     "openalex/W4301477108",
+    "openalex/W4386494908",
     "openalex/W4387870107",
     "openalex/W4406728905"
    ]
@@ -7867,8 +7980,10 @@
     "A5036494932"
    ],
    "papers": [
+    "openalex/W4296910897",
     "openalex/W4378842392",
-    "openalex/W4395663825"
+    "openalex/W4395663825",
+    "openalex/W4402968236"
    ]
   },
   "hebin-geng": {
@@ -7985,9 +8100,11 @@
     "A5068910375"
    ],
    "papers": [
+    "openalex/W2982476805",
     "openalex/W2991956142",
     "openalex/W3110173372",
-    "openalex/W3138551908"
+    "openalex/W3138551908",
+    "openalex/W4212895390"
    ]
   },
   "hichem-guerboukha": {
@@ -7997,9 +8114,11 @@
     "A5078246897"
    ],
    "papers": [
+    "openalex/W3128912160",
     "openalex/W4285299244",
     "openalex/W4395665144",
-    "openalex/W4403678727"
+    "openalex/W4403678727",
+    "openalex/W7212229272"
    ]
   },
   "hidemasa-yamane": {
@@ -8097,6 +8216,7 @@
     "openalex/W4378842693",
     "openalex/W4410582515",
     "openalex/W4410583143",
+    "openalex/W4417132085",
     "openalex/W7202166167",
     "openalex/W7202204754",
     "openalex/W7225902384"
@@ -8555,7 +8675,8 @@
     "A5065191057"
    ],
    "papers": [
-    "openalex/W3159861811"
+    "openalex/W3159861811",
+    "openalex/W4402978508"
    ]
   },
   "iulia-dan": {
@@ -8671,6 +8792,7 @@
    ],
    "papers": [
     "openalex/W3040952639",
+    "openalex/W3130506375",
     "openalex/W4281381474"
    ]
   },
@@ -9341,10 +9463,14 @@
    "papers": [
     "openalex/W2969833124",
     "openalex/W2972315988",
+    "openalex/W2982433037",
+    "openalex/W2982689764",
     "openalex/W3006237619",
     "openalex/W3041945238",
+    "openalex/W3131627289",
     "openalex/W3163004904",
     "openalex/W4281389351",
+    "openalex/W4296913483",
     "openalex/W4378365145"
    ]
   },
@@ -9691,6 +9817,7 @@
    "papers": [
     "openalex/W2972137186",
     "openalex/W4225501696",
+    "openalex/W4296912510",
     "openalex/W4395664646",
     "openalex/W4410553044",
     "openalex/W7202196112"
@@ -9755,8 +9882,10 @@
     "openalex/W3046112191",
     "openalex/W3212365425",
     "openalex/W4206288952",
+    "openalex/W4213122637",
     "openalex/W4285192749",
     "openalex/W4292230723",
+    "openalex/W4296908371",
     "openalex/W4312566363",
     "openalex/W4317497221",
     "openalex/W4387870875",
@@ -9988,6 +10117,7 @@
    ],
    "papers": [
     "openalex/W3138551908",
+    "openalex/W4386524653",
     "openalex/W4399125982"
    ]
   },
@@ -10000,7 +10130,9 @@
    "papers": [
     "openalex/W4319990050",
     "openalex/W4395662028",
-    "openalex/W4405231811"
+    "openalex/W4405231811",
+    "openalex/W7212269737",
+    "openalex/W7212307244"
    ]
   },
   "junhao-zhang": {
@@ -10701,6 +10833,7 @@
     "A5082119521"
    ],
    "papers": [
+    "openalex/W4386494795",
     "openalex/W4393032816",
     "openalex/W4395662687",
     "openalex/W4409991080"
@@ -10912,7 +11045,8 @@
    ],
    "papers": [
     "openalex/W4386233291",
-    "openalex/W4408325873"
+    "openalex/W4408325873",
+    "openalex/W7139952349"
    ]
   },
   "li-jing-larry-cheng": {
@@ -11170,6 +11304,7 @@
     "A5101371683"
    ],
    "papers": [
+    "openalex/W4402979208",
     "openalex/W4406267108",
     "openalex/W7165360291"
    ]
@@ -11388,6 +11523,7 @@
     "A5082307219"
    ],
    "papers": [
+    "openalex/W2982476805",
     "openalex/W2991956142",
     "openalex/W3110173372"
    ]
@@ -11834,6 +11970,7 @@
    "papers": [
     "openalex/W3021244594",
     "openalex/W4412404068",
+    "openalex/W4417132169",
     "openalex/W7203918278"
    ]
   },
@@ -11972,6 +12109,7 @@
    ],
    "papers": [
     "openalex/W4293057524",
+    "openalex/W4296924723",
     "openalex/W4378842653",
     "openalex/W4391934449",
     "openalex/W4395663382",
@@ -12068,7 +12206,9 @@
     "openalex/W4391235297",
     "openalex/W4407450141",
     "openalex/W4408325873",
-    "openalex/W7136063838"
+    "openalex/W4417131332",
+    "openalex/W7136063838",
+    "openalex/W7139952349"
    ]
   },
   "mikel-celaya-echarri": {
@@ -12079,7 +12219,8 @@
    ],
    "papers": [
     "openalex/W4386233291",
-    "openalex/W4408325873"
+    "openalex/W4408325873",
+    "openalex/W7139952349"
    ]
   },
   "mikko-hietanen": {
@@ -12529,8 +12670,13 @@
     "A5100331811"
    ],
    "papers": [
+    "openalex/W2982478499",
+    "openalex/W4296910897",
     "openalex/W4378842392",
-    "openalex/W4395663825"
+    "openalex/W4386495496",
+    "openalex/W4395663825",
+    "openalex/W4402968236",
+    "openalex/W4402980207"
    ]
   },
   "muhammad-ismail": {
@@ -12724,6 +12870,7 @@
    ],
    "papers": [
     "openalex/W2969774384",
+    "openalex/W4386494908",
     "openalex/W4406728905"
    ]
   },
@@ -13533,6 +13680,7 @@
     "openalex/W4378841849",
     "openalex/W4381804327",
     "openalex/W4395685333",
+    "openalex/W4402979638",
     "openalex/W7202212496",
     "openalex/W7237261472"
    ]
@@ -13571,11 +13719,15 @@
     "openalex/W2969833124",
     "openalex/W2972315988",
     "openalex/W2973007429",
+    "openalex/W2982433037",
+    "openalex/W2982689764",
     "openalex/W3006237619",
     "openalex/W3041945238",
+    "openalex/W3131627289",
     "openalex/W3163004904",
     "openalex/W3200009960",
     "openalex/W4281389351",
+    "openalex/W4296913483",
     "openalex/W4378365145"
    ]
   },
@@ -13612,8 +13764,16 @@
     "A5047892843"
    ],
    "papers": [
+    "openalex/W2969187730",
+    "openalex/W2982478499",
+    "openalex/W4296910897",
+    "openalex/W4296911514",
     "openalex/W4378842392",
-    "openalex/W4395663825"
+    "openalex/W4386495496",
+    "openalex/W4386523515",
+    "openalex/W4395663825",
+    "openalex/W4402968236",
+    "openalex/W4402980207"
    ]
   },
   "qi-he": {
@@ -14319,6 +14479,7 @@
    ],
    "papers": [
     "openalex/W4412404068",
+    "openalex/W4417132169",
     "openalex/W7203918278"
    ]
   },
@@ -14412,6 +14573,17 @@
    "papers": [
     "openalex/W3154186608",
     "openalex/W4362683604"
+   ]
+  },
+  "safieddin-safavi-naeini": {
+   "name": "Safieddin Safavi‐Naeini",
+   "group": "safieddin-safavi-naeini",
+   "pids": [
+    "A5036749705"
+   ],
+   "papers": [
+    "openalex/W3121011180",
+    "openalex/W4213172527"
    ]
   },
   "safumi-suzuki": {
@@ -14815,7 +14987,10 @@
     "A5062897844"
    ],
    "papers": [
+    "openalex/W2982702576",
     "openalex/W3041796797",
+    "openalex/W4402979208",
+    "openalex/W4402979984",
     "openalex/W4406267108",
     "openalex/W7165360291"
    ]
@@ -15173,6 +15348,7 @@
     "openalex/W2944705661",
     "openalex/W2956550321",
     "openalex/W2972685470",
+    "openalex/W2982586408",
     "openalex/W3195688123",
     "openalex/W3210524622",
     "openalex/W4361801826",
@@ -15214,7 +15390,8 @@
    "papers": [
     "openalex/W3199840422",
     "openalex/W4285192749",
-    "openalex/W4414539023"
+    "openalex/W4414539023",
+    "openalex/W4417131239"
    ]
   },
   "shuai-zhang": {
@@ -15463,7 +15640,8 @@
    ],
    "papers": [
     "openalex/W4415481754",
-    "openalex/W7171866128"
+    "openalex/W7171866128",
+    "openalex/W7212304516"
    ]
   },
   "sixun-ma": {
@@ -15618,7 +15796,8 @@
    ],
    "papers": [
     "openalex/W4391235297",
-    "openalex/W4407450141"
+    "openalex/W4407450141",
+    "openalex/W4417131332"
    ]
   },
   "suheng-tian": {
@@ -15802,6 +15981,7 @@
    "papers": [
     "openalex/W4280546461",
     "openalex/W4395662687",
+    "openalex/W4402978539",
     "openalex/W4405974766",
     "openalex/W4405975069",
     "openalex/W4414499315",
@@ -15893,6 +16073,7 @@
     "openalex/W4378842693",
     "openalex/W4410582515",
     "openalex/W4410583143",
+    "openalex/W4417132085",
     "openalex/W7202166167",
     "openalex/W7202204754",
     "openalex/W7225902384"
@@ -15967,6 +16148,7 @@
     "A5028961241"
    ],
    "papers": [
+    "openalex/W4296924723",
     "openalex/W4378842653",
     "openalex/W4391934449",
     "openalex/W4395663382",
@@ -15982,6 +16164,7 @@
     "A5032098459"
    ],
    "papers": [
+    "openalex/W4296908487",
     "openalex/W4378841991",
     "openalex/W7138937957"
    ]
@@ -16095,10 +16278,16 @@
     "A5071644998"
    ],
    "papers": [
+    "openalex/W2969187730",
     "openalex/W2977706665",
+    "openalex/W2982353381",
     "openalex/W3041456013",
     "openalex/W3159861811",
+    "openalex/W4212764637",
     "openalex/W4281561037",
+    "openalex/W4296908405",
+    "openalex/W4386494794",
+    "openalex/W4386495554",
     "openalex/W4387869667"
    ]
   },
@@ -16170,6 +16359,7 @@
     "openalex/W4410584312",
     "openalex/W4412536520",
     "openalex/W4413156065",
+    "openalex/W4417131768",
     "openalex/W7202167129",
     "openalex/W7202180394",
     "openalex/W7202182230",
@@ -16754,6 +16944,7 @@
     "openalex/W4378805650",
     "openalex/W4395662366",
     "openalex/W4395662416",
+    "openalex/W4417131522",
     "openalex/W7133568521",
     "openalex/W7224341998"
    ]
@@ -17187,6 +17378,7 @@
    ],
    "papers": [
     "openalex/W4293057524",
+    "openalex/W4296924723",
     "openalex/W4378842653",
     "openalex/W4391934449",
     "openalex/W4395662012",
@@ -17260,9 +17452,11 @@
     "A5049430114"
    ],
    "papers": [
+    "openalex/W3133289841",
     "openalex/W4390204436",
     "openalex/W4415481754",
-    "openalex/W7171866128"
+    "openalex/W7171866128",
+    "openalex/W7212304516"
    ]
   },
   "wonkyoung-lee": {
@@ -18006,7 +18200,9 @@
    ],
    "papers": [
     "openalex/W3013925501",
+    "openalex/W4296913559",
     "openalex/W4410583272",
+    "openalex/W4417131476",
     "openalex/W7118750154"
    ]
   },
@@ -18028,7 +18224,8 @@
     "A5059025843"
    ],
    "papers": [
-    "openalex/W3159861811"
+    "openalex/W3159861811",
+    "openalex/W4212764637"
    ]
   },
   "yan-kyaw-tun": {
@@ -18772,6 +18969,7 @@
    ],
    "papers": [
     "openalex/W4293075259",
+    "openalex/W4296908487",
     "openalex/W4317419671"
    ]
   },
@@ -18816,6 +19014,7 @@
    ],
    "papers": [
     "openalex/W3013925501",
+    "openalex/W4296913559",
     "openalex/W4410583272"
    ]
   },
@@ -19672,7 +19871,8 @@
    ],
    "papers": [
     "openalex/W4294310794",
-    "openalex/W4391807642"
+    "openalex/W4391807642",
+    "openalex/W4417131655"
    ]
   },
   "zhongxia-simon-he": {
@@ -20293,6 +20493,7 @@
    "b": "duy-tung-phan",
    "papers": [
     "openalex/W7237261472",
+    "openalex/W4402979638",
     "openalex/W4395685333",
     "openalex/W4381804327",
     "openalex/W4378841849"
@@ -20443,6 +20644,7 @@
    "papers": [
     "openalex/W7237261472",
     "openalex/W7202212496",
+    "openalex/W4402979638",
     "openalex/W4395685333",
     "openalex/W4381804327",
     "openalex/W4378841849"
@@ -20491,6 +20693,7 @@
    "b": "alexandre-siligaris",
    "papers": [
     "openalex/W4395664646",
+    "openalex/W4296912510",
     "openalex/W4225501696"
    ]
   },
@@ -20499,6 +20702,7 @@
    "b": "antonio-clemente",
    "papers": [
     "openalex/W4395664646",
+    "openalex/W4296912510",
     "openalex/W4225501696"
    ]
   },
@@ -20507,6 +20711,7 @@
    "b": "francesco-foglia-manzillo",
    "papers": [
     "openalex/W4395664646",
+    "openalex/W4296912510",
     "openalex/W4225501696"
    ]
   },
@@ -20515,6 +20720,7 @@
    "b": "jose-luis-gonzalez",
    "papers": [
     "openalex/W4395664646",
+    "openalex/W4296912510",
     "openalex/W4225501696"
    ]
   },
@@ -20529,6 +20735,7 @@
    "a": "abdoalbaset-abohmra",
    "b": "akram-alomainy",
    "papers": [
+    "openalex/W4386495496",
     "openalex/W4378842392"
    ]
   },
@@ -20536,24 +20743,33 @@
    "a": "abdoalbaset-abohmra",
    "b": "hasan-tahir-abbas",
    "papers": [
+    "openalex/W4402968236",
     "openalex/W4395663825",
-    "openalex/W4378842392"
+    "openalex/W4378842392",
+    "openalex/W4296910897"
    ]
   },
   {
    "a": "abdoalbaset-abohmra",
    "b": "muhammad-ali-imran",
    "papers": [
+    "openalex/W4402968236",
     "openalex/W4395663825",
-    "openalex/W4378842392"
+    "openalex/W4386495496",
+    "openalex/W4378842392",
+    "openalex/W4296910897"
    ]
   },
   {
    "a": "abdoalbaset-abohmra",
    "b": "qammer-h-abbasi",
    "papers": [
+    "openalex/W4402968236",
     "openalex/W4395663825",
-    "openalex/W4378842392"
+    "openalex/W4386495496",
+    "openalex/W4386523515",
+    "openalex/W4378842392",
+    "openalex/W4296910897"
    ]
   },
   {
@@ -21300,14 +21516,18 @@
    "a": "akram-alomainy",
    "b": "muhammad-ali-imran",
    "papers": [
-    "openalex/W4378842392"
+    "openalex/W4386495496",
+    "openalex/W4378842392",
+    "openalex/W2982478499"
    ]
   },
   {
    "a": "akram-alomainy",
    "b": "qammer-h-abbasi",
    "papers": [
-    "openalex/W4378842392"
+    "openalex/W4386495496",
+    "openalex/W4378842392",
+    "openalex/W2982478499"
    ]
   },
   {
@@ -21521,6 +21741,7 @@
    "b": "chia-lin-cheng",
    "papers": [
     "openalex/W3041796797",
+    "openalex/W2982702576",
     "openalex/W2986285579",
     "openalex/W2952894823",
     "openalex/W2973007429"
@@ -21531,6 +21752,7 @@
    "b": "erik-j-jorgensen",
    "papers": [
     "openalex/W4378365145",
+    "openalex/W4296913483",
     "openalex/W4281389351"
    ]
   },
@@ -21539,10 +21761,14 @@
    "b": "jinbang-fu",
    "papers": [
     "openalex/W4378365145",
+    "openalex/W4296913483",
     "openalex/W4281389351",
     "openalex/W3163004904",
+    "openalex/W3131627289",
     "openalex/W3006237619",
     "openalex/W3041945238",
+    "openalex/W2982689764",
+    "openalex/W2982433037",
     "openalex/W2969833124",
     "openalex/W2972315988"
    ]
@@ -21552,11 +21778,15 @@
    "b": "prateek-juyal",
    "papers": [
     "openalex/W4378365145",
+    "openalex/W4296913483",
     "openalex/W4281389351",
     "openalex/W3200009960",
     "openalex/W3163004904",
+    "openalex/W3131627289",
     "openalex/W3006237619",
     "openalex/W3041945238",
+    "openalex/W2982689764",
+    "openalex/W2982433037",
     "openalex/W2952894823",
     "openalex/W2969833124",
     "openalex/W2972315988",
@@ -21567,7 +21797,8 @@
    "a": "alenka-g-zajic",
    "b": "seun-sangodoyin",
    "papers": [
-    "openalex/W3041796797"
+    "openalex/W3041796797",
+    "openalex/W2982702576"
    ]
   },
   {
@@ -21591,6 +21822,7 @@
    "b": "edoardo-negri",
    "papers": [
     "openalex/W7224341998",
+    "openalex/W4417131522",
     "openalex/W4395662416"
    ]
   },
@@ -21621,6 +21853,7 @@
    "b": "walter-fuscaldo",
    "papers": [
     "openalex/W7224341998",
+    "openalex/W4417131522",
     "openalex/W4395662416"
    ]
   },
@@ -21886,6 +22119,7 @@
    "papers": [
     "openalex/W4410553044",
     "openalex/W4395664646",
+    "openalex/W4296912510",
     "openalex/W4225501696"
    ]
   },
@@ -21894,6 +22128,7 @@
    "b": "francesco-foglia-manzillo",
    "papers": [
     "openalex/W4395664646",
+    "openalex/W4296912510",
     "openalex/W4225501696"
    ]
   },
@@ -21903,6 +22138,7 @@
    "papers": [
     "openalex/W4410553044",
     "openalex/W4395664646",
+    "openalex/W4296912510",
     "openalex/W4225501696"
    ]
   },
@@ -22013,6 +22249,7 @@
    "b": "james-churm",
    "papers": [
     "openalex/W4281381474",
+    "openalex/W3130506375",
     "openalex/W3040952639"
    ]
   },
@@ -22411,6 +22648,7 @@
    "a": "alper-schultze",
    "b": "fidel-alejandro-rodriguez-corbo",
    "papers": [
+    "openalex/W7139952349",
     "openalex/W4386233291"
    ]
   },
@@ -22418,6 +22656,7 @@
    "a": "alper-schultze",
    "b": "francisco-falcone",
    "papers": [
+    "openalex/W7139952349",
     "openalex/W4386233291"
    ]
   },
@@ -22432,6 +22671,7 @@
    "a": "alper-schultze",
    "b": "leyre-azpilicueta",
    "papers": [
+    "openalex/W7139952349",
     "openalex/W4408325873",
     "openalex/W4386233291"
    ]
@@ -22460,13 +22700,15 @@
     "openalex/W4391934449",
     "openalex/W4395663382",
     "openalex/W4378842653",
-    "openalex/W4293057524"
+    "openalex/W4293057524",
+    "openalex/W4296924723"
    ]
   },
   {
    "a": "alper-schultze",
    "b": "miguel-navarro-cia",
    "papers": [
+    "openalex/W7139952349",
     "openalex/W4408325873",
     "openalex/W4386233291"
    ]
@@ -22475,6 +22717,7 @@
    "a": "alper-schultze",
    "b": "mikel-celaya-echarri",
    "papers": [
+    "openalex/W7139952349",
     "openalex/W4408325873",
     "openalex/W4386233291"
    ]
@@ -22517,7 +22760,8 @@
     "openalex/W4410583697",
     "openalex/W4391934449",
     "openalex/W4395663382",
-    "openalex/W4378842653"
+    "openalex/W4378842653",
+    "openalex/W4296924723"
    ]
   },
   {
@@ -22528,7 +22772,8 @@
     "openalex/W4391934449",
     "openalex/W4395663382",
     "openalex/W4378842653",
-    "openalex/W4293057524"
+    "openalex/W4293057524",
+    "openalex/W4296924723"
    ]
   },
   {
@@ -22536,7 +22781,8 @@
    "b": "costas-constantinou",
    "papers": [
     "openalex/W7136063838",
-    "openalex/W4407450141"
+    "openalex/W4407450141",
+    "openalex/W4417131332"
    ]
   },
   {
@@ -22544,7 +22790,8 @@
    "b": "dou-feng",
    "papers": [
     "openalex/W7136063838",
-    "openalex/W4407450141"
+    "openalex/W4407450141",
+    "openalex/W4417131332"
    ]
   },
   {
@@ -22574,7 +22821,8 @@
    "b": "miguel-navarro-cia",
    "papers": [
     "openalex/W7136063838",
-    "openalex/W4407450141"
+    "openalex/W4407450141",
+    "openalex/W4417131332"
    ]
   },
   {
@@ -22602,7 +22850,8 @@
    "a": "alperen-sari",
    "b": "stephen-m-hanham",
    "papers": [
-    "openalex/W4407450141"
+    "openalex/W4407450141",
+    "openalex/W4417131332"
    ]
   },
   {
@@ -22718,9 +22967,25 @@
   },
   {
    "a": "aman-batra",
+   "b": "andreas-prokscha",
+   "papers": [
+    "openalex/W4386495554",
+    "openalex/W4386494794"
+   ]
+  },
+  {
+   "a": "aman-batra",
    "b": "diana-gohringer",
    "papers": [
     "openalex/W3041456013"
+   ]
+  },
+  {
+   "a": "aman-batra",
+   "b": "fawad-sheikh",
+   "papers": [
+    "openalex/W4386495554",
+    "openalex/W4386494794"
    ]
   },
   {
@@ -22734,6 +22999,8 @@
    "a": "aman-batra",
    "b": "thomas-kaiser",
    "papers": [
+    "openalex/W4386495554",
+    "openalex/W4386494794",
     "openalex/W3041456013"
    ]
   },
@@ -23373,14 +23640,28 @@
    "a": "andreas-prokscha",
    "b": "fawad-sheikh",
    "papers": [
-    "openalex/W4281561037"
+    "openalex/W4386495554",
+    "openalex/W4386494794",
+    "openalex/W4297878272",
+    "openalex/W4281561037",
+    "openalex/W4212764637"
    ]
   },
   {
    "a": "andreas-prokscha",
    "b": "thomas-kaiser",
    "papers": [
-    "openalex/W4281561037"
+    "openalex/W4386495554",
+    "openalex/W4386494794",
+    "openalex/W4281561037",
+    "openalex/W4212764637"
+   ]
+  },
+  {
+   "a": "andreas-prokscha",
+   "b": "yamen-zantah",
+   "papers": [
+    "openalex/W4212764637"
    ]
   },
   {
@@ -23869,6 +24150,7 @@
    "papers": [
     "openalex/W4395664646",
     "openalex/W4380839024",
+    "openalex/W4296912510",
     "openalex/W4225501696",
     "openalex/W2972137186"
    ]
@@ -23894,6 +24176,7 @@
     "openalex/W7202196112",
     "openalex/W4410553044",
     "openalex/W4395664646",
+    "openalex/W4296912510",
     "openalex/W4225501696",
     "openalex/W2972137186"
    ]
@@ -24097,6 +24380,8 @@
     "openalex/W4403678727",
     "openalex/W4392616888",
     "openalex/W4392158110",
+    "openalex/W4296908371",
+    "openalex/W4213122637",
     "openalex/W3035556200",
     "openalex/W3041972122"
    ]
@@ -24518,6 +24803,7 @@
    "papers": [
     "openalex/W7202166167",
     "openalex/W7202204754",
+    "openalex/W4417132085",
     "openalex/W4410582515",
     "openalex/W4410583143"
    ]
@@ -24542,6 +24828,7 @@
    "papers": [
     "openalex/W7202166167",
     "openalex/W7202204754",
+    "openalex/W4417132085",
     "openalex/W4410582515",
     "openalex/W4410583143"
    ]
@@ -27401,7 +27688,8 @@
    "a": "chia-lin-cheng",
    "b": "seun-sangodoyin",
    "papers": [
-    "openalex/W3041796797"
+    "openalex/W3041796797",
+    "openalex/W2982702576"
    ]
   },
   {
@@ -28516,6 +28804,7 @@
     "openalex/W7202213092",
     "openalex/W7202167129",
     "openalex/W7202182230",
+    "openalex/W4417131768",
     "openalex/W4410582323",
     "openalex/W4317604150",
     "openalex/W4281393092"
@@ -29169,7 +29458,8 @@
    "b": "dou-feng",
    "papers": [
     "openalex/W7136063838",
-    "openalex/W4407450141"
+    "openalex/W4407450141",
+    "openalex/W4417131332"
    ]
   },
   {
@@ -29242,6 +29532,7 @@
    "papers": [
     "openalex/W7136063838",
     "openalex/W4407450141",
+    "openalex/W4417131332",
     "openalex/W4386233291"
    ]
   },
@@ -29284,7 +29575,8 @@
    "a": "costas-constantinou",
    "b": "stephen-m-hanham",
    "papers": [
-    "openalex/W4407450141"
+    "openalex/W4407450141",
+    "openalex/W4417131332"
    ]
   },
   {
@@ -30676,7 +30968,9 @@
    "a": "dietmar-kissinger",
    "b": "herman-jalli-ng",
    "papers": [
+    "openalex/W4212895390",
     "openalex/W3110173372",
+    "openalex/W2982476805",
     "openalex/W2991956142"
    ]
   },
@@ -30707,6 +31001,7 @@
    "b": "maciej-kucharski",
    "papers": [
     "openalex/W3110173372",
+    "openalex/W2982476805",
     "openalex/W2991956142"
    ]
   },
@@ -31424,6 +31719,7 @@
    "a": "dongseop-lee",
    "b": "sirous-bahrami",
    "papers": [
+    "openalex/W7212304516",
     "openalex/W7171866128",
     "openalex/W4415481754"
    ]
@@ -31432,6 +31728,7 @@
    "a": "dongseop-lee",
    "b": "wonbin-hong",
    "papers": [
+    "openalex/W7212304516",
     "openalex/W7171866128",
     "openalex/W4415481754"
    ]
@@ -31489,7 +31786,8 @@
    "b": "miguel-navarro-cia",
    "papers": [
     "openalex/W7136063838",
-    "openalex/W4407450141"
+    "openalex/W4407450141",
+    "openalex/W4417131332"
    ]
   },
   {
@@ -31517,7 +31815,8 @@
    "a": "dou-feng",
    "b": "stephen-m-hanham",
    "papers": [
-    "openalex/W4407450141"
+    "openalex/W4407450141",
+    "openalex/W4417131332"
    ]
   },
   {
@@ -31744,6 +32043,7 @@
    "b": "ping-jack-soh",
    "papers": [
     "openalex/W7237261472",
+    "openalex/W4402979638",
     "openalex/W4395685333",
     "openalex/W4381804327",
     "openalex/W4378841849"
@@ -31878,6 +32178,7 @@
    "papers": [
     "openalex/W7224341998",
     "openalex/W7133568521",
+    "openalex/W4417131522",
     "openalex/W4395662416"
    ]
   },
@@ -32328,6 +32629,7 @@
    "b": "jinbang-fu",
    "papers": [
     "openalex/W4378365145",
+    "openalex/W4296913483",
     "openalex/W4281389351"
    ]
   },
@@ -32336,6 +32638,7 @@
    "b": "prateek-juyal",
    "papers": [
     "openalex/W4378365145",
+    "openalex/W4296913483",
     "openalex/W4281389351"
    ]
   },
@@ -32651,10 +32954,23 @@
   },
   {
    "a": "fawad-sheikh",
+   "b": "qammer-h-abbasi",
+   "papers": [
+    "openalex/W2969187730"
+   ]
+  },
+  {
+   "a": "fawad-sheikh",
    "b": "thomas-kaiser",
    "papers": [
+    "openalex/W4386495554",
+    "openalex/W4386494794",
+    "openalex/W4296908405",
     "openalex/W4281561037",
+    "openalex/W4212764637",
     "openalex/W3159861811",
+    "openalex/W2982353381",
+    "openalex/W2969187730",
     "openalex/W2977706665"
    ]
   },
@@ -32662,6 +32978,7 @@
    "a": "fawad-sheikh",
    "b": "yamen-zantah",
    "papers": [
+    "openalex/W4212764637",
     "openalex/W3159861811"
    ]
   },
@@ -33129,6 +33446,7 @@
    "a": "fidel-alejandro-rodriguez-corbo",
    "b": "francisco-falcone",
    "papers": [
+    "openalex/W7139952349",
     "openalex/W4386233291"
    ]
   },
@@ -33136,6 +33454,7 @@
    "a": "fidel-alejandro-rodriguez-corbo",
    "b": "leyre-azpilicueta",
    "papers": [
+    "openalex/W7139952349",
     "openalex/W4386233291"
    ]
   },
@@ -33143,6 +33462,7 @@
    "a": "fidel-alejandro-rodriguez-corbo",
    "b": "miguel-navarro-cia",
    "papers": [
+    "openalex/W7139952349",
     "openalex/W4386233291"
    ]
   },
@@ -33150,6 +33470,7 @@
    "a": "fidel-alejandro-rodriguez-corbo",
    "b": "mikel-celaya-echarri",
    "papers": [
+    "openalex/W7139952349",
     "openalex/W4386233291"
    ]
   },
@@ -33220,6 +33541,7 @@
    "b": "jose-luis-gonzalez",
    "papers": [
     "openalex/W4395664646",
+    "openalex/W4296912510",
     "openalex/W4225501696",
     "openalex/W2972137186"
    ]
@@ -33289,6 +33611,7 @@
    "a": "francisco-falcone",
    "b": "leyre-azpilicueta",
    "papers": [
+    "openalex/W7139952349",
     "openalex/W4386233291"
    ]
   },
@@ -33296,6 +33619,7 @@
    "a": "francisco-falcone",
    "b": "miguel-navarro-cia",
    "papers": [
+    "openalex/W7139952349",
     "openalex/W4386233291"
    ]
   },
@@ -33303,6 +33627,7 @@
    "a": "francisco-falcone",
    "b": "mikel-celaya-echarri",
    "papers": [
+    "openalex/W7139952349",
     "openalex/W4386233291"
    ]
   },
@@ -33507,7 +33832,8 @@
    "a": "gary-xu",
    "b": "navneet-sharma",
    "papers": [
-    "openalex/W4406728905"
+    "openalex/W4406728905",
+    "openalex/W4386494908"
    ]
   },
   {
@@ -36020,16 +36346,20 @@
    "a": "hasan-tahir-abbas",
    "b": "muhammad-ali-imran",
    "papers": [
+    "openalex/W4402968236",
     "openalex/W4395663825",
-    "openalex/W4378842392"
+    "openalex/W4378842392",
+    "openalex/W4296910897"
    ]
   },
   {
    "a": "hasan-tahir-abbas",
    "b": "qammer-h-abbasi",
    "papers": [
+    "openalex/W4402968236",
     "openalex/W4395663825",
-    "openalex/W4378842392"
+    "openalex/W4378842392",
+    "openalex/W4296910897"
    ]
   },
   {
@@ -36398,6 +36728,7 @@
    "b": "maciej-kucharski",
    "papers": [
     "openalex/W3110173372",
+    "openalex/W2982476805",
     "openalex/W2991956142"
    ]
   },
@@ -36725,6 +37056,7 @@
     "openalex/W7225902384",
     "openalex/W7202166167",
     "openalex/W7202204754",
+    "openalex/W4417132085",
     "openalex/W4410582515",
     "openalex/W4410583143",
     "openalex/W4378842693",
@@ -40677,10 +41009,14 @@
    "b": "prateek-juyal",
    "papers": [
     "openalex/W4378365145",
+    "openalex/W4296913483",
     "openalex/W4281389351",
     "openalex/W3163004904",
+    "openalex/W3131627289",
     "openalex/W3006237619",
     "openalex/W3041945238",
+    "openalex/W2982689764",
+    "openalex/W2982433037",
     "openalex/W2969833124",
     "openalex/W2972315988"
    ]
@@ -45076,6 +45412,7 @@
    "a": "leyre-azpilicueta",
    "b": "miguel-navarro-cia",
    "papers": [
+    "openalex/W7139952349",
     "openalex/W4408325873",
     "openalex/W4386233291"
    ]
@@ -45084,6 +45421,7 @@
    "a": "leyre-azpilicueta",
    "b": "mikel-celaya-echarri",
    "papers": [
+    "openalex/W7139952349",
     "openalex/W4408325873",
     "openalex/W4386233291"
    ]
@@ -45601,7 +45939,8 @@
    "b": "seun-sangodoyin",
    "papers": [
     "openalex/W7165360291",
-    "openalex/W4406267108"
+    "openalex/W4406267108",
+    "openalex/W4402979208"
    ]
   },
   {
@@ -47056,7 +47395,8 @@
    "b": "runzhou-chen",
    "papers": [
     "openalex/W7203918278",
-    "openalex/W4412404068"
+    "openalex/W4412404068",
+    "openalex/W4417132169"
    ]
   },
   {
@@ -47328,7 +47668,8 @@
     "openalex/W4410583697",
     "openalex/W4391934449",
     "openalex/W4395663382",
-    "openalex/W4378842653"
+    "openalex/W4378842653",
+    "openalex/W4296924723"
    ]
   },
   {
@@ -47346,7 +47687,8 @@
     "openalex/W4391934449",
     "openalex/W4395663382",
     "openalex/W4378842653",
-    "openalex/W4293057524"
+    "openalex/W4293057524",
+    "openalex/W4296924723"
    ]
   },
   {
@@ -47478,6 +47820,7 @@
    "a": "miguel-navarro-cia",
    "b": "mikel-celaya-echarri",
    "papers": [
+    "openalex/W7139952349",
     "openalex/W4408325873",
     "openalex/W4386233291"
    ]
@@ -47522,6 +47865,7 @@
    "b": "stephen-m-hanham",
    "papers": [
     "openalex/W4407450141",
+    "openalex/W4417131332",
     "openalex/W4391235297"
    ]
   },
@@ -48710,8 +49054,13 @@
    "a": "muhammad-ali-imran",
    "b": "qammer-h-abbasi",
    "papers": [
+    "openalex/W4402980207",
+    "openalex/W4402968236",
     "openalex/W4395663825",
-    "openalex/W4378842392"
+    "openalex/W4386495496",
+    "openalex/W4378842392",
+    "openalex/W4296910897",
+    "openalex/W2982478499"
    ]
   },
   {
@@ -50311,6 +50660,13 @@
    "b": "zahed-hossain",
    "papers": [
     "openalex/W4312566363"
+   ]
+  },
+  {
+   "a": "qammer-h-abbasi",
+   "b": "thomas-kaiser",
+   "papers": [
+    "openalex/W2969187730"
    ]
   },
   {
@@ -52750,6 +53106,7 @@
    "a": "sirous-bahrami",
    "b": "wonbin-hong",
    "papers": [
+    "openalex/W7212304516",
     "openalex/W7171866128",
     "openalex/W4415481754"
    ]
@@ -53136,7 +53493,15 @@
     "openalex/W4402834927",
     "openalex/W4391934449",
     "openalex/W4395663382",
-    "openalex/W4378842653"
+    "openalex/W4378842653",
+    "openalex/W4296924723"
+   ]
+  },
+  {
+   "a": "tatsuya-nagao",
+   "b": "yoshiaki-amano",
+   "papers": [
+    "openalex/W4296908487"
    ]
   },
   {
@@ -53201,6 +53566,7 @@
    "a": "thomas-kaiser",
    "b": "yamen-zantah",
    "papers": [
+    "openalex/W4212764637",
     "openalex/W3159861811"
    ]
   },
@@ -55096,6 +55462,7 @@
    "b": "yu-jian-cheng",
    "papers": [
     "openalex/W4410583272",
+    "openalex/W4296913559",
     "openalex/W3013925501"
    ]
   },

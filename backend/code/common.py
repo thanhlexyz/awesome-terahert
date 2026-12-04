@@ -60,6 +60,8 @@ VENUES = [
      "oa_id": "S4210205019", "kind": "conf"},
     {"key": "eucap", "name": "EuCAP", "full_name": "European Conference on Antennas and Propagation",
      "oa_id": "S4306418306", "kind": "conf"},
+    {"key": "aps", "name": "AP-S/URSI", "full_name": "IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting",
+     "oa_id": "S4210177825|S4306421132", "kind": "conf"},
     {"key": "vtc", "name": "VTC", "full_name": "IEEE Vehicular Technology Conference",
      "oa_id": "S4210185404", "kind": "conf"},
     {"key": "pimrc", "name": "PIMRC", "full_name": "IEEE International Symposium on Personal, Indoor and Mobile Radio Communications",
@@ -67,11 +69,11 @@ VENUES = [
 ]
 VENUE_KEYS = [v["key"] for v in VENUES]
 VENUE_NAME = {v["key"]: v["name"] for v in VENUES}
-VENUE_OA = {v["oa_id"]: v["key"] for v in VENUES}
+VENUE_OA = {s: v["key"] for v in VENUES for s in v["oa_id"].split("|")}
 
 VENUE_MONTH = {
     "ttst": 7, "jsac": 6, "twc": 6, "tcom": 6, "tap": 6, "tmtt": 6, "commag": 6,
-    "icc": 6, "globecom": 12, "eucap": 4, "vtc": 9, "pimrc": 9,
+    "icc": 6, "globecom": 12, "eucap": 4, "aps": 7, "vtc": 9, "pimrc": 9,
 }
 MONTH_EXCEPTIONS = {}
 
@@ -92,7 +94,7 @@ FIELDS = [
     {"key": "commc", "name": "Comms Conf.", "full_name": "Communications conferences",
      "venues": ["icc", "globecom", "vtc", "pimrc"]},
     {"key": "rfc", "name": "Ant. & Prop. Conf.", "full_name": "Antennas and propagation conferences",
-     "venues": ["eucap"]},
+     "venues": ["eucap", "aps"]},
 ]
 for _f in FIELDS:
     _f["names"] = [VENUE_NAME[k] for k in _f["venues"]]

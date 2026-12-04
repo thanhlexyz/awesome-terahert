@@ -1,4 +1,62 @@
 {
+ "aps": {
+  "2019": {
+   "papers": 25,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2020": {
+   "papers": 26,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2021": {
+   "papers": 24,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2022": {
+   "papers": 26,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2023": {
+   "papers": 26,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2024": {
+   "papers": 36,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2025": {
+   "papers": 29,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  },
+  "2026": {
+   "papers": 19,
+   "short": 0,
+   "tocs": [
+    "openalex.org"
+   ]
+  }
+ },
  "commag": {
   "2019": {
    "papers": 1,
@@ -211,57 +269,6 @@
   },
   "2026": {
    "papers": 22,
-   "short": 0,
-   "tocs": [
-    "openalex.org"
-   ]
-  }
- },
- "irmmw": {
-  "2019": {
-   "papers": 52,
-   "short": 0,
-   "tocs": [
-    "openalex.org"
-   ]
-  },
-  "2020": {
-   "papers": 36,
-   "short": 0,
-   "tocs": [
-    "openalex.org"
-   ]
-  },
-  "2021": {
-   "papers": 43,
-   "short": 0,
-   "tocs": [
-    "openalex.org"
-   ]
-  },
-  "2022": {
-   "papers": 52,
-   "short": 0,
-   "tocs": [
-    "openalex.org"
-   ]
-  },
-  "2023": {
-   "papers": 44,
-   "short": 0,
-   "tocs": [
-    "openalex.org"
-   ]
-  },
-  "2024": {
-   "papers": 43,
-   "short": 0,
-   "tocs": [
-    "openalex.org"
-   ]
-  },
-  "2025": {
-   "papers": 64,
    "short": 0,
    "tocs": [
     "openalex.org"
@@ -719,43 +726,6 @@
   },
   "2026": {
    "papers": 23,
-   "short": 0,
-   "tocs": [
-    "openalex.org"
-   ]
-  }
- },
- "wpmc": {
-  "2019": {
-   "papers": 2,
-   "short": 0,
-   "tocs": [
-    "openalex.org"
-   ]
-  },
-  "2021": {
-   "papers": 4,
-   "short": 0,
-   "tocs": [
-    "openalex.org"
-   ]
-  },
-  "2022": {
-   "papers": 4,
-   "short": 0,
-   "tocs": [
-    "openalex.org"
-   ]
-  },
-  "2024": {
-   "papers": 4,
-   "short": 0,
-   "tocs": [
-    "openalex.org"
-   ]
-  },
-  "2025": {
-   "papers": 6,
    "short": 0,
    "tocs": [
     "openalex.org"

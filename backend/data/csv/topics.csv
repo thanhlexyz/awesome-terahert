@@ -1,4 +1,23 @@
 key,venue,year,title,decision,area,topic,tags,screen,checked,note
+openalex/W7170120380,aps,2026,Plasma-Enabled Phase Control of Electromagnetically Induced Transparency in Terahertz Metasurfaces,no,,,,none,thz,off-topic
+openalex/W7204489449,aps,2026,Efficiency and Error Optimizations in ADI-FDTD-Particle-In-Cell Model for Wave-Particle Interactions and Slow-Wave Effects in THz Gap,no,,,,none,thz,off-topic
+openalex/W7212229272,aps,2026,Investigating OAM Scattered Fields Using a Scaled Terahertz Time-Domain Spectroscopy Radar System,yes,thz,thz-testbed,,thz,thz,openalex title+abstract
+openalex/W7212232138,aps,2026,Admittance Reshaping by Local Boundary Corrugation for Reflection Suppression in a 0.34 THz EIK Input Coupler,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W7212232834,aps,2026,Self-Consistent Simulation of Periodic Boundary Perturbations and Space Charge Limited Emission in THz Vacuum Electron Gun,no,,,,none,thz,off-topic
+openalex/W7212232879,aps,2026,Transient Maxwell-Quantum Transport Simulation of Nanoscale Devices in the THz Regime,no,,,,none,thz,off-topic
+openalex/W7212252626,aps,2026,A Broadband Efficient Single-Layer Reflectarray Based on Dual Arc Dipoles in the 300 GHz Band,no,,,,none,thz,off-topic
+openalex/W7212262550,aps,2026,Design of a Low-Cost Sub-THz Circular Polarizer,no,,,,none,thz,off-topic
+openalex/W7212269737,aps,2026,Experimental Demonstration of 2D Beam-Steerable Reconfigurable Transmissive Metasurface Using Polarization-Rotating Dual-Metal Single-LC Unit Cell for 6G Sub-THz Communication,yes,thz,thz-testbed,,thz,thz,openalex title+abstract
+openalex/W7212275129,aps,2026,Packaged Terahertz All-Dielectric Antenna Using Micromachined Silicon Slot Dipole Contact-Feed for 3D-Printed Quasi-Optic,no,,,,none,thz,off-topic
+openalex/W7212276180,aps,2026,A Sub-THz FMCW Radar Imager Using a Phased-Array-Fed Shaped-Reflector Antenna,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
+openalex/W7212281121,aps,2026,A 200-GHz BiCMOS Traveling-Wave Planar Beamforming Array,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
+openalex/W7212286437,aps,2026,A Compact D-Band eWLB Dual-Antenna Module for Sensing Applications,yes,thz,thz-testbed,,thz,thz,openalex title+abstract
+openalex/W7212291593,aps,2026,300-Ghz Interpolated and Extrapolated-Fed 2D Phased Arrays Using Parallel Differential Line-Fed Aperture Antennas,no,,,,none,thz,off-topic
+openalex/W7212304195,aps,2026,Generation of Asymmetric Terahertz Bessel Beams Using 3D Printed Spiral Zone Plates,no,,,,none,thz,off-topic
+openalex/W7212304516,aps,2026,A Flexible and Optically Transparent GRIN Metasurface Lens Platform for D-Band Beam Shaping and Steering,yes,thz,thz-isac,,thz,thz,openalex title+abstract
+openalex/W7212307244,aps,2026,High-Gain Beamforming-Capable Bi-Directional D-Band Transmitarray for FMCW Radar via Integrated Packaging-Aware Multi-Channel AoP,yes,thz,thz-isac,,thz,thz,openalex title+abstract
+openalex/W7212308387,aps,2026,A Terahertz Frequency Selective Surface Bandpass Filter for Early-Stage Cancer Detection,no,,,,none,thz,off-topic
+openalex/W7212317555,aps,2026,A Low-Cost Dielectric Grating Planar Array Antenna for Broadband Sub-THz Systems,yes,thz,thz-testbed,,thz,thz,openalex title+abstract
 openalex/W4417468088,eucap,2026,Terahertz Signal Coverage Enhancement in Hall Scenarios Based on Single-Hop and Dual-Hop Reconfigurable Intelligent Surfaces,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
 openalex/W7202155019,eucap,2026,A Comparison of EMF Exposure Prediction in Mmwave to Sub-THz Using XGBoost with SHAP and Deep Feedforward Neural Networks,yes,thz,thz-aiml,,thz,thz,openalex title+abstract
 openalex/W7202155825,eucap,2026,"Channel Measurement, Modeling, and Analysis for Terahertz Secure V2X Communications",yes,thz,thz-channel,,thz,thz,openalex title+abstract
@@ -347,6 +366,35 @@ openalex/W7226011387,vtc,2026,A D-band CMOS Beamforming Receiver Module with Lin
 openalex/W7226018582,vtc,2026,Learning Invariant Representations for Large-Scale Indoor Positioning: A Robust 5G Fingerprint Encoder via Contrastive Learning,no,,,,none,thz,off-topic
 openalex/W7226028172,vtc,2026,BeamSpaceNet: A Deep Learning Framework for RIS-Aided mmWave Indoor Localization with Continuous Orientation Estimation,no,,,,none,thz,off-topic
 openalex/W7226035748,vtc,2026,Robust Channel Charting for Large-Scale Indoor Localization: A Weakly Supervised Framework with Sparse Anchors,no,,,,none,thz,off-topic
+openalex/W4417131205,aps,2025,Linear Polarised D-Band Pickett-Potter Horn Antenna for Free-Space Material Characterization,no,,,,none,thz,off-topic
+openalex/W4417131239,aps,2025,Machine-Learning-Assisted Multi-Band Antenna Design in the D-Band,yes,thz,thz-isac,,thz,thz,openalex title+abstract
+openalex/W4417131267,aps,2025,Electrically Tunable Plasmonic Metasurfaces Utilizing Multiple Quantum Wells for Controllable Terahertz Radiation,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
+openalex/W4417131293,aps,2025,A T-Shaped Fractal Multi-Band THz Absorber for Skin Cancer Diagnostics,no,,,,none,thz,off-topic
+openalex/W4417131332,aps,2025,Effect of the Sample Thickness Uncertainty on Sub-THz Material Parameter Extraction with VNA Quasi-Optical Measurements,yes,thz,thz-testbed,,thz,thz,openalex title+abstract
+openalex/W4417131476,aps,2025,Terahertz Single-Layer Airy Beam Lens Based on Projection Micro Stereolithography 3D Printing,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W4417131507,aps,2025,High Gain D-Band Antenna in-Package with Surface Wave Supression,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
+openalex/W4417131522,aps,2025,Dielectric- and Air-Filled Resonant Bessel-Beam Launchers at Terahertz Frequencies,yes,thz,thz-other,,thz,thz,openalex title+abstract
+openalex/W4417131564,aps,2025,Plano-Convex Dielectric Lens Antenna Fed by Circular Waveguide for Multibeam Pattern at Low-THz,no,,,,none,thz,off-topic
+openalex/W4417131596,aps,2025,A Dual-Band Linear-To-Circular Polarization Converter for 5G (Mm-Wave) and 6G (Sub-Thz) Communication Devices,yes,thz,thz-mac,,thz,thz,openalex title+abstract
+openalex/W4417131620,aps,2025,Terahertz Metasurfaces with Inductive- and Capacitive-Like Behavior,no,,,,none,thz,off-topic
+openalex/W4417131655,aps,2025,Single Layer W/D-band Shared Aperture Reflectarray Antenna for Terahertz Communication,yes,thz,thz-testbed,,thz,thz,openalex title+abstract
+openalex/W4417131690,aps,2025,On-Chip Terahertz Multispectral Sensing Using Lithium Niobate Subwavelength Waveguides,yes,thz,thz-phy,,thz,thz,openalex title+abstract
+openalex/W4417131719,aps,2025,Design of Highly Sensitive Terahertz Metamaterial Sensor Based on Residual Neural Network,yes,thz,thz-aiml,,thz,thz,openalex title+abstract
+openalex/W4417131736,aps,2025,Dielectric Contrast Assessment for Skin Cancer Detection in the Terahertz Band,no,,,,none,thz,off-topic
+openalex/W4417131768,aps,2025,Ray-Tracing Based Study on the Application of Hierarchical Modulation for Wireless Thz-Links,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W4417131862,aps,2025,Advancing Photonic Topological Valley Antenna for Thz Communication in Future Wireless Systems,yes,thz,thz-testbed,,thz,thz,openalex title+abstract
+openalex/W4417132049,aps,2025,A Low Profile Shared Aperture Array Consists of 140 GHz Folded-Reflectarray and 220 GHz Wideband Dipole Array,no,,,,none,thz,off-topic
+openalex/W4417132085,aps,2025,Double-Directional Wideband Channel Measurements Using Phased-Array Antennas at 28 GHz in an Indoor Industrial Environment,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W4417132169,aps,2025,An On-Chip Ultra-Wideband Antenna with Area-Bandwidth Optimization for Sub-Terahertz Transceivers and Radars,yes,thz,thz-testbed,,thz,thz,openalex title+abstract
+openalex/W4417132387,aps,2025,Single Mode OAM Beam Generation Using Reflective Metasurface at 140 GHz,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
+openalex/W4417132662,aps,2025,Compact Design of Rotman Lens for Low-Loss Multibeam Microstrip Array in 300-GHz Band,no,,,,none,thz,off-topic
+openalex/W7110204090,aps,2025,Overcoming Bandwidth and Complexity Challenges: Broadband High-Gain 3-Bit (U)LTCC-Based Transmitarrays Using Three-Layer Via-Less Subwavelength Unit Cells in the D-Band,yes,thz,thz-other,,thz,thz,openalex title+abstract
+openalex/W7110236068,aps,2025,Comparison of Transmission Loss and Antenna Performance of Low Dk/Df and Low Df Dielectric Film Materials at 140 Ghz,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W7139926914,aps,2025,Design and Fabrication of a Frequency-Agile Quad-Beam Lens for Terahertz Applications Using Miniaturized-Element Frequency Selective Surfaces,no,,,,none,thz,off-topic
+openalex/W7139927754,aps,2025,High Efficiency Terahertz Beam Steering Metasurfaces Using Vanadium Dioxide-Based Cross-Polarization Converters,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
+openalex/W7139940876,aps,2025,Toward Accurate Indoor Localization: Validation and Optimization of Received Signal Strength Difference-Based Direction of Arrival Estimation,no,,,,none,thz,off-topic
+openalex/W7139941529,aps,2025,A Compact Metallic Module Packaging a D-Band 2D Beamforming Antenna System,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
+openalex/W7139952349,aps,2025,Deterministic Ray-Launching Tool for THz Propagation Modeling,yes,thz,thz-channel,,thz,thz,openalex title+abstract
 openalex/W4413156581,commag,2025,THz Channels for Short-Range Mobile Networks: Multipath Channel Behavior and Human Body Shadowing Effects,yes,thz,thz-channel,,thz,thz,openalex title+abstract
 openalex/W4410552818,eucap,2025,A Differential Series-Fed Dipole Array for D-Band Sensing in Wafer Level Package Technology,yes,thz,thz-channel,,thz,thz,openalex title+abstract
 openalex/W4410552941,eucap,2025,A Prototype of Sub-THz Communication Link for Immersive 6G XR Applications,yes,thz,thz-isac,,thz,thz,openalex title+abstract
@@ -695,6 +743,42 @@ openalex/W7118750154,vtc,2025,Near-Field THz Bending Beamforming: A Convex Optim
 openalex/W7118865140,vtc,2025,Near-field Channel Estimation of Extremely Large-Scale IRS-Aided THz Communications,yes,thz,thz-phy,,thz,thz,openalex title+abstract
 openalex/W7118944803,vtc,2025,Near/Far-Field Structured Channel Estimation For Terahertz ELAA Systems: An Algorithm Unrolling Approach,yes,thz,thz-aiml,thz-phy,thz,thz,openalex title+abstract
 openalex/W7119037078,vtc,2025,Indoor Coverage Experiment with Beam Steering and Hybrid-DNN demodulator on Sub-THz Transmission Under Hardware Impairment,yes,thz,thz-aiml,thz-mimo,thz,thz,openalex title+abstract
+openalex/W4401719048,aps,2024,Space-Frequency Imaging of a Terahertz Waveguide Using Synthetic Aperture Technique,no,,,,none,thz,off-topic
+openalex/W4401719974,aps,2024,Design of 200 GHz Reconfigurable Metasurface Reflect Array Antenna Based on Piezoelectric Crystal,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
+openalex/W4401720000,aps,2024,Indoor Surveillance with Opportunistic Sensors: The Effect of the Propagation Model in the Source Localization Problem,no,,,,none,thz,off-topic
+openalex/W4401720790,aps,2024,A Method for the Extraction of Frequency-Dependent Material Parameters of Multilayer Systems from Terahertz Spectroscopy Measurements,no,,,,none,thz,off-topic
+openalex/W4401723311,aps,2024,Design of Graphene-Based Reconfigurable Intelligent Surface for THz Applications,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
+openalex/W4401723487,aps,2024,Comparison of Scattering of E- and H-Polarized THz Waves from Graphene Strip Grating on Substrate,no,,,,none,thz,off-topic
+openalex/W4402968236,aps,2024,Hybrid Metal-Topological Insulator Terahertz Metasurface for Ultrasensitive Refractive Index Biosensing,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
+openalex/W4402978341,aps,2024,Terahertz Photoemitter Using Plasmonic Inter-combined Tooth Based on MoS2-GaAs Structure,no,,,,none,thz,off-topic
+openalex/W4402978382,aps,2024,Development of a Compact Terahertz Band Absorber with Enhanced Q-Factor for Biomedical Applications Requiring High Sensitivity,no,,,,none,thz,off-topic
+openalex/W4402978424,aps,2024,Propagation Path Analysis during Shadowing of a Human Body at 300 GHz,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W4402978508,aps,2024,300 GHz Stacked AFSIW LTCC Horn Array Antenna with Integrated Lenses for V2V,yes,thz,thz-other,,thz,thz,openalex title+abstract
+openalex/W4402978539,aps,2024,Scalability Analysis of Reflective Intelligent Surfaces at THz Frequencies,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
+openalex/W4402978628,aps,2024,Fast Multiphysics Simulation of Maxwell's and Drift-Diffusion Equations for Predictive Micro- and Nano-Device Simulation in the THz Regime,no,,,,none,thz,off-topic
+openalex/W4402978680,aps,2024,Polarization-Dependent Varifocal Metalens with Achromatic Focusing in THz Region,yes,thz,thz-other,,thz,thz,openalex title+abstract
+openalex/W4402978776,aps,2024,Multiphysics Topological Optimization of a 3D-Printable THz Polymer Leaky Wave Antenna,no,,,,none,thz,off-topic
+openalex/W4402978798,aps,2024,Photonic Temporal Differentiator Using Planar Resonator at Terahertz-Frequency,no,,,,none,thz,off-topic
+openalex/W4402978998,aps,2024,An Effective Technique for the Characterization of Dielectric Materials Through Terahertz Time-Domain Measurements in Reflection Mode,no,,,,none,thz,off-topic
+openalex/W4402979188,aps,2024,Silicon-Based Sub-Terahertz Suspended Whispering-Gallery-Mode Resonator Coupled to Strip Waveguide,no,,,,none,thz,off-topic
+openalex/W4402979208,aps,2024,Moisture Sensing in Cutaneous Tissues Using Terahertz and Millimeter-Wave Systems,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W4402979580,aps,2024,High Gain Elliptic Lens Antenna at D-Band for 6G Multi Gbps Data Transmission,yes,thz,thz-testbed,,thz,thz,openalex title+abstract
+openalex/W4402979582,aps,2024,An Integrated OAM Antenna at Sub-THz Frequencies using a Leaky Wave Ring Resonator,no,,,,none,thz,off-topic
+openalex/W4402979616,aps,2024,Design and Analysis of Terahertz Multi-Frequency Low-Profile Waveguide Antenna Based on Micro-Coaxial Feeding,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W4402979633,aps,2024,THz Characterization of Unconventional Materials,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W4402979638,aps,2024,Initial Study of a Sub-THz Reconfigurable Reflector Using Actuated Liquid Metal Droplet,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
+openalex/W4402979940,aps,2024,Electron Energy Loss Spectroscopy for Microwave Characterization of Plasmonic Antennas at 25 – 150 THz frequencies,no,,,,none,thz,off-topic
+openalex/W4402979984,aps,2024,Spatio-Temporal Cluster Characterization in a Terahertz Device-to-Device MIMO Channel,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
+openalex/W4402980155,aps,2024,Sub-THz Compact On-Chip Dipole Antennas for 6G Application,yes,thz,thz-isac,,thz,thz,openalex title+abstract
+openalex/W4402980207,aps,2024,Design of Efficient and High Gain Sub-THz Series-Fed Antenna Array for THz Communication,yes,thz,thz-other,,thz,thz,openalex title+abstract
+openalex/W4402980648,aps,2024,Thermally Tunable Terahertz Bifunctional Metasurface Based on Indium Antimonide,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
+openalex/W4402980654,aps,2024,140 GHz Small Horn-type Antenna with Sanchez's Ridge Waveguide,no,,,,none,thz,off-topic
+openalex/W4402980886,aps,2024,A Dual-Polarized Sub-THz Huygens' Metasurface with a Two-Layer Structure,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
+openalex/W4402981275,aps,2024,High Efficiency 140 GHz SIW Slot Array Antenna,yes,thz,thz-mac,,thz,thz,openalex title+abstract
+openalex/W4402981496,aps,2024,Highly Directional Scattering of Terahertz Radiation by Cylinders Using Complex-Frequency Waves,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W4402981517,aps,2024,D-Band On-Chip Endfire Quasi-Yagi Antenna in 130 nm SiGe BiCMOS Technology,no,,,,none,thz,off-topic
+openalex/W4402981685,aps,2024,Wideband and High-gain Rotman Lens-fed Yagi-Uda Antenna Array for Terahertz Applications,no,,,,none,thz,off-topic
+openalex/W4402982489,aps,2024,A Fresnel Elliptical Reflector for MMW and THz Near Field Imaging,no,,,,none,thz,off-topic
 openalex/W4322716251,commag,2024,Toward 6G with Terahertz Communications: Understanding the Propagation Channels,yes,thz,thz-channel,,thz,thz,openalex title+abstract
 openalex/W4391934413,commag,2024,Lessons Learned from a Decade of THz Channel Sounding,yes,thz,thz-channel,,thz,thz,openalex title+abstract
 openalex/W4391934430,commag,2024,THz ISAC: A Physical-Layer Perspective of Terahertz Integrated Sensing and Communication,yes,thz,thz-isac,,thz,thz,openalex title+abstract
@@ -1051,6 +1135,32 @@ openalex/W4406267395,vtc,2024,Sub-THz SC-FDE MIMO Systems with Deep Neural Netwo
 openalex/W4406267437,vtc,2024,Volterra-Based Machine Learning Compensation of Non-Linear Distortions in an Optoelectronic Terahertz Communication System,yes,thz,thz-aiml,,thz,thz,openalex title+abstract
 openalex/W4406267445,vtc,2024,WIFI Indoor Positioning Method Based on Global Search K-means Clustering and Improved WKNN Algorithm,no,,,,none,thz,off-topic
 openalex/W4406267582,vtc,2024,Occupancy-level-aware Indoor Terahertz Channel Prediction: A Robust Deep Learning Approach,yes,thz,thz-aiml,,thz,thz,openalex title+abstract
+openalex/W4386494720,aps,2023,Low-Cost Liquid Crystal Based Reflectarray Antenna for Indoor Wireless Localization Applications Operating in the Ka-Band,no,,,,none,thz,off-topic
+openalex/W4386494772,aps,2023,Power Distributed Network for THz Image System,yes,thz,thz-mac,,thz,thz,openalex title+abstract
+openalex/W4386494782,aps,2023,300 GHz On-Chip Horn Antenna with WR-03 to SIW Transition Using Integrated Passive Device,no,,,,none,thz,off-topic
+openalex/W4386494794,aps,2023,Reflection by Random Rough Surfaces at 300 GHz,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W4386494795,aps,2023,Quaternion-Neural-Networks-Based Decoder for RIS-Aided Polarization-Space Modulation,yes,thz,thz-phy,,thz,thz,openalex title+abstract
+openalex/W4386494799,aps,2023,A Flexible Measurement Setup for Far-Field Characterization of Reflectarrays Above 200 GHz,no,,,,none,thz,off-topic
+openalex/W4386494801,aps,2023,Dual-Band Metamaterial Absorber for Terahertz Sensitivity Applications,no,,,,none,thz,off-topic
+openalex/W4386494834,aps,2023,Measurement of 300 GHz Band Radio Propagation Characteristics in the Vicinity of Human Body using Terahertz Hemispheric Scanner,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W4386494843,aps,2023,Design of a Novel Sub-THz Dielectric Resonator Antenna Fed by Substrate Integrated Image Guide (SIIG) Technology,yes,thz,thz-other,,thz,thz,openalex title+abstract
+openalex/W4386494885,aps,2023,Characterization of Dielectric Materials Using Transmission Losses at W- and D-Bands for 6G,yes,thz,thz-mac,,thz,thz,openalex title+abstract
+openalex/W4386494908,aps,2023,A D-band Low-cost High-gain Phased Antenna Array for 6G Applications,yes,thz,thz-mac,,thz,thz,openalex title+abstract
+openalex/W4386495039,aps,2023,A Compact Dual-Polarized Antenna with Indoor/ Outdoor Localization for WPAN Applications,no,,,,none,thz,off-topic
+openalex/W4386495042,aps,2023,Polarimetric Terahertz Transmission Imaging of Crystal Quartz Sample,no,,,,none,thz,off-topic
+openalex/W4386495496,aps,2023,A Terahertz Photoconductive Antenna Design for Gain Enhancement Based on the Chinese Totem Tai-Chi,yes,thz,thz-testbed,,thz,thz,openalex title+abstract
+openalex/W4386495554,aps,2023,Peculiar Multipath Channels From THz Horn Antennas,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W4386523258,aps,2023,Broadband Transition from Waveguide to Substrate-Integrated Waveguide with Back-Short Structure in Multilayer Substrate at 300-GHz Band,no,,,,none,thz,off-topic
+openalex/W4386523371,aps,2023,Analysis and Design of Terahertz Elliptical Slot Antenna Based on Photonic Crystal Substrate,no,,,,none,thz,off-topic
+openalex/W4386523515,aps,2023,Terahertz Antenna Design Using Machine Learning Assisted Global Optimization Techniques,yes,thz,thz-aiml,,thz,thz,openalex title+abstract
+openalex/W4386523760,aps,2023,Wideband THz Yagi-Uda Bond Wire Antennas,no,,,,none,thz,off-topic
+openalex/W4386523816,aps,2023,Broadband Dielectric Characterization of Glasses and Other Silicates up to the THz Frequencies,no,,,,none,thz,off-topic
+openalex/W4386524405,aps,2023,Characteristics of Terahertz Low Profile Generalized Luneburg Lens Antenna,no,,,,none,thz,off-topic
+openalex/W4386524653,aps,2023,Design and Verification Methodologies of D-Band Antenna Modules for Security Imaging Applications,yes,thz,thz-testbed,,thz,thz,openalex title+abstract
+openalex/W4386524654,aps,2023,Analysis of AOA Estimation Error in UWB Indoor Positioning,no,,,,none,thz,off-topic
+openalex/W4386524873,aps,2023,VO2-Based Switchable Transmit-Reflect-Array for THz Applications,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W4387869897,aps,2023,A Sub-THz Micro-Doppler Radar for Counter-Surveillance Applications,yes,thz,thz-testbed,,thz,thz,openalex title+abstract
+openalex/W4387872926,aps,2023,An Efficient Indoor and Outdoor Localization Method Based on RSSI using Zigbee Modules,no,,,,none,thz,off-topic
 openalex/W4389297175,commag,2023,Centimeter-Level Indoor Visible Light Positioning,no,,,,none,thz,off-topic
 openalex/W4389633647,commag,2023,Understanding Privacy Risks of High-Accuracy Radio Positioning and Sensing in Wireless Networks,yes,thz,thz-indoor,,thz,thz,openalex title+abstract
 openalex/W4389890833,commag,2023,IEEE 802.11az Indoor Positioning with mmWave,no,,,,none,thz,off-topic
@@ -1360,6 +1470,32 @@ openalex/W4389545171,vtc,2023,Indoor 3D Adaptive Visible Light Positioning Frame
 openalex/W4389545213,vtc,2023,105 GHz Multipath Propagation Measurements and Path Loss Model for Sub-THz Indoor Short-Range Communications,yes,thz,thz-channel,,thz,thz,openalex title+abstract
 openalex/W4389545406,vtc,2023,Measurement-based Evaluation of Path Loss and Propagation Mechanisms in the 300 GHz band,yes,thz,thz-channel,,thz,thz,openalex title+abstract
 openalex/W4389545461,vtc,2023,Impact of UAV Failure and Severe Weather Conditions in mmWave and Terahertz Signals for AeriaL Edge Computing,yes,thz,thz-other,,thz,thz,openalex title+abstract
+openalex/W4296558937,aps,2022,Cloaking of Cylindrical Objects with Graphene-Metasurface Structures for Low-Terahertz Applications,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
+openalex/W4296908364,aps,2022,Characterization of Nematic Liquid Crystal using Complementary FSS in D-band,no,,,,none,thz,off-topic
+openalex/W4296908371,aps,2022,Compact Two-Stage Origami Horn Antenna for Terahertz CubeSat Networks,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W4296908405,aps,2022,Angle of Arrival and Angle of Departure Analysis in Scattering Environment for THz Wireless Links,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W4296908487,aps,2022,Angle Estimation of Wireless Device Using Power Weighted Average Angle for Virtulized Terminal Using THz Band,yes,thz,thz-other,,thz,thz,openalex title+abstract
+openalex/W4296908505,aps,2022,Graphene-Based Terahertz Holographic Conformal Antenna,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
+openalex/W4296910461,aps,2022,Multiphysics Analysis of Screening Effects on Terahertz Photoconductive Devices,no,,,,none,thz,off-topic
+openalex/W4296910535,aps,2022,Wideband High-Isolation Magneto-Electric Dipole MIMO Antenna for Terahertz Applications,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
+openalex/W4296910540,aps,2022,Terahertz Photomechanical Detector Based on Meta-surface Absorber and Enhanced Cantilevers,no,,,,none,thz,off-topic
+openalex/W4296910542,aps,2022,THz and IR Plasmonic Sources based on Drift-biased Nanostructures,yes,thz,thz-other,,thz,thz,openalex title+abstract
+openalex/W4296910779,aps,2022,Angular Stable Single/Dual/Triple Broadband Metamaterial-Based Reflection Type Polarization Converter For Terahertz Application,no,,,,none,thz,off-topic
+openalex/W4296910897,aps,2022,Flexible Antenna Arrays based on Graphene For High-speed THz Communications,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
+openalex/W4296910900,aps,2022,High-Resolution Quartz Transmitarray Antenna for Sub-THz Applications,no,,,,none,thz,off-topic
+openalex/W4296911186,aps,2022,Semantic Segmentation of Xenograft Tumor Tissues Imaged with Pulsed Terahertz Technology,no,,,,none,thz,off-topic
+openalex/W4296911192,aps,2022,Fabrication and Measurement of LT-GaAs Photoconductive THz Broadband Antennas,no,,,,none,thz,off-topic
+openalex/W4296911514,aps,2022,Design of Truncated Microstrip Square Patch Antenna for Terahertz Communication,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W4296911693,aps,2022,Applied Superconductivity and Graphene THz Photonics: S. (Ali) Safavi-Naeini’s Contributions and Perspectives,no,,,,none,thz,off-topic
+openalex/W4296912510,aps,2022,A Highly Directive D-Band Antenna Module comprising a Flat Discrete Lens and an Active Feed,yes,thz,thz-testbed,,thz,thz,openalex title+abstract
+openalex/W4296912597,aps,2022,Broadband Terahertz Meta-surface Absorber Based on Multi-layer Resonances,no,,,,none,thz,off-topic
+openalex/W4296913483,aps,2022,Deep Learning Modeling of Power Delay Profile in Motherboard Desktop Environment,yes,thz,thz-aiml,thz-channel,thz,thz,openalex title+abstract
+openalex/W4296913559,aps,2022,A 220 GHz Electronically-Scanning High-Gian Reflector Antenna with a Small-Scale Array Feeder,yes,thz,thz-other,,thz,thz,openalex title+abstract
+openalex/W4296913571,aps,2022,Aperture-Coupled Patch Antennas for UWB Indoor Localization Systems in the 4 and 6 GHz Bands,no,,,,none,thz,off-topic
+openalex/W4296913588,aps,2022,Safieddin (Ali) Safavi-Naeini—Advancing Fundamental Research and Industrial Impacts of Terahertz Technology,no,,,,none,thz,off-topic
+openalex/W4296913950,aps,2022,Photothermal Meta-surface Absorber with Ultra-low Profile Designed for Terahertz Micro-bolometer,no,,,,none,thz,off-topic
+openalex/W4296924723,aps,2022,Observations on the Angular Statistics of the Indoor Sub-THz Radio Channel at 158 GHz,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W4297878272,aps,2022,A Study of Reliable Short-Range Communication Systems for THz Frequencies,yes,thz,thz-channel,,thz,thz,openalex title+abstract
 openalex/W4210978891,commag,2022,Millimeter-Wave and Terahertz OAM Discrete-Lens Antennas for 5G and Beyond,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
 openalex/W4280546461,commag,2022,"THz-Empowered UAVs in 6G: Opportunities, Challenges, and Trade-offs",yes,thz,thz-mac,,thz,thz,openalex title+abstract
 openalex/W4312264612,commag,2022,Ray Tracing Meets Terahertz: Challenges and Opportunities,yes,thz,thz-channel,,thz,thz,openalex title+abstract
@@ -1605,6 +1741,30 @@ openalex/W4317419409,vtc,2022,An SBR Based Ray Tracing Channel Modeling Method f
 openalex/W4317419671,vtc,2022,Virtualized terminal utilizing terahertz band radio waves for Beyond 5G: Timing Synchronization Scheme of Relay Device,yes,thz,thz-testbed,,thz,thz,openalex title+abstract
 openalex/W4317419772,vtc,2022,NOMA based Terahertz Communication for High Altitude Platform System,yes,thz,thz-channel,,thz,thz,openalex title+abstract
 openalex/W4317419784,vtc,2022,OTFS Waveform with Phase Noise in sub-THz,yes,thz,thz-phy,,thz,thz,openalex title+abstract
+openalex/W3187010490,aps,2021,Folded Terahertz Antenna based on $MoS_{2}$ and Gold for Biomedical Imaging,no,,,,none,thz,off-topic
+openalex/W3203784439,aps,2021,"Rain Attenuation at THz Frequencies from Historical Data Collected in Brasilia, Brazil",no,,,,none,thz,off-topic
+openalex/W4212764637,aps,2021,A Study of Human Body Shadowing at 300 GHz in a Scattering Indoor Corridor Environment,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W4212811475,aps,2021,3D Model of Terahertz Photoconductive Antenna using COMSOL Multiphysics,no,,,,none,thz,off-topic
+openalex/W4212895390,aps,2021,A D-Band Stacked Patch Antenna with Air Trenches in BiCMOS Technology,yes,thz,thz-testbed,,thz,thz,openalex title+abstract
+openalex/W4212943703,aps,2021,Investigation of Photoconductive Antenna Electrodes on Terahertz Signal Generation,no,,,,none,thz,off-topic
+openalex/W4212947754,aps,2021,Deterministic Wireless Propagation Model Assisted Indoor Positioning,no,,,,none,thz,off-topic
+openalex/W4213024197,aps,2021,Hybrid Active-Passive Beamforming for Scalable sub-Terahertz Antenna Array,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
+openalex/W4213024795,aps,2021,Terahertz Signal Generation Measurements in Photoconductive Antennas using Time Domain Spectroscopy System,no,,,,none,thz,off-topic
+openalex/W4213039528,aps,2021,Compact and Wideband Terahertz Lens Integrated Bow-tie Antenna for detector,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W4213088131,aps,2021,Multipoles THz Metamaterial Biosensor for Low-Density Biomarker Detection,no,,,,none,thz,off-topic
+openalex/W4213089608,aps,2021,Physics-Informed Convolutional Neural Network for Indoor Localization,no,,,,none,thz,off-topic
+openalex/W4213118260,aps,2021,A Broadband High-Efficiency Electromagnetic Wave Mode Excitation for Terahertz Waveguide Using Tightly Coupled Stub-lines,no,,,,none,thz,off-topic
+openalex/W4213122637,aps,2021,Compact High-Gain Dual-Band Antenna for Full-Duplex Terahertz Communication in CubeSat Mega-Constellations,yes,thz,thz-other,,thz,thz,openalex title+abstract
+openalex/W4213127694,aps,2021,Compact Planar Design of 2-D Butler Matrix for Passive Beamforming of $2\times 2$ Patch Array in D-Band,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
+openalex/W4213172527,aps,2021,Terahertz Dielectric Waveguide based on Silicon-on-Insulator Technology,yes,thz,thz-other,,thz,thz,openalex title+abstract
+openalex/W4213230759,aps,2021,A Circular Reflectarray for OAM Generation at Terahertz Regime for 6G Applications,yes,thz,thz-mac,,thz,thz,openalex title+abstract
+openalex/W4213235359,aps,2021,Fan-Out Wafer-Level Package mm-Wave/Sub-THz LWA with Wide-Angle Scanning Capability,no,,,,none,thz,off-topic
+openalex/W4213235431,aps,2021,A Low-cost Sub-Terahertz Circularly Polarized Antenna for 6G Wireless Communications,yes,thz,thz-mac,,thz,thz,openalex title+abstract
+openalex/W4213292814,aps,2021,Analysis and Design of THz 1-Bit RRA Element with Series Inductance,no,,,,none,thz,off-topic
+openalex/W4213294931,aps,2021,Terahertz Imaging of ENU Injected Sprague Dawley Rat Breast Cancer Tumors,no,,,,none,thz,off-topic
+openalex/W4213298315,aps,2021,Enhancement of THz Photoconductive Antenna Gain based on a Photonic Crystal Fiber Substrate,no,,,,none,thz,off-topic
+openalex/W4213299186,aps,2021,Terahertz Valley Transport in Photonic Crystal Slab,yes,thz,thz-testbed,,thz,thz,openalex title+abstract
+openalex/W4213388963,aps,2021,Terahertz Scanning Leaky Wave Antenna,no,,,,none,thz,off-topic
 openalex/W3135388062,commag,2021,Sub-THz Wireless Transport Layer for Ubiquitous High Data Rate,yes,thz,thz-mac,,thz,thz,openalex title+abstract
 openalex/W3163598197,commag,2021,Terahertz Line-of-Sight MIMO Communication: Theory and Practical Challenges,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
 openalex/W4206478251,commag,2021,Terahertz Wireless Communications for 2030 and Beyond: A Cutting-Edge Frontier,yes,thz,thz-isac,,thz,thz,openalex title+abstract
@@ -1819,6 +1979,32 @@ openalex/W4200086577,vtc,2021,Demonstration of High-Speed 4096QAM Millimeter-Wav
 openalex/W4200168510,vtc,2021,Indoor 3D Visible Light Positioning With Millimeter Accuracy Based on Dual Cameras,no,,,,none,thz,off-topic
 openalex/W4200199928,vtc,2021,A Novel Waveform Scheme for THz Communications,yes,thz,thz-phy,,thz,thz,openalex title+abstract
 openalex/W4200498503,vtc,2021,Curve Fitting based CSI Compression and Reconstruction for Indoor Positioning,no,,,,none,thz,off-topic
+openalex/W3039242146,aps,2020,Sorting of Archaeological Samples in D-band,no,,,,none,thz,off-topic
+openalex/W3087786638,aps,2020,A Corrugated SIW Based Slot Antenna for Terahertz Application,no,,,,none,thz,off-topic
+openalex/W3088357883,aps,2020,Assessing the Salt Constituents Characteristics in Aqueous Solutions Using Terahertz Waves,no,,,,none,thz,off-topic
+openalex/W3089011753,aps,2020,Ultra-wideband Hybrid PICA Terahertz Antenna for High-Resolution Biomedical Imaging,no,,,,none,thz,off-topic
+openalex/W3128912160,aps,2020,Terahertz Communications using Subwavelength Solid Core Fibers,yes,thz,thz-testbed,,thz,thz,openalex title+abstract
+openalex/W3128938695,aps,2020,Supervised Statistical Learning for Cancer Detection in Dehydrated Excised Tissue with Terahertz Imaging,no,,,,none,thz,off-topic
+openalex/W3128989855,aps,2020,A Fast Method for Estimation of Terahertz Polarization in a Semiconductor Nanodimer,no,,,,none,thz,off-topic
+openalex/W3129187000,aps,2020,A terahertz photonic crystal wavelength division multiplexer based on graphene surface plasmon polaritons,no,,,,none,thz,off-topic
+openalex/W3129304664,aps,2020,3-D Printed Terahertz Lens with 2-D Near-Field Focus-Scanning Capability,no,,,,none,thz,off-topic
+openalex/W3129365331,aps,2020,Dehydration Approach for Enhancing Terahertz Detection of Cancer in Freshly Excised Breast Tumors,no,,,,none,thz,off-topic
+openalex/W3130506375,aps,2020,THz Leaky-Wave Antenna Beam Steering With Low Loss Dynamic Tuning,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
+openalex/W3131245671,aps,2020,Design of a 3-Bit Transmitarray Antenna at 300 GHz using Asymmetric Linear Polarizers,no,,,,none,thz,off-topic
+openalex/W3131251740,aps,2020,Evaluating the Properties of Millimeter- and THz Wave Scattering from Common Rough Surfaces,no,,,,none,thz,off-topic
+openalex/W3131263939,aps,2020,Analysis of Black Phosphorus Terahertz Photoconductive Antenna,no,,,,none,thz,off-topic
+openalex/W3131294188,aps,2020,Orthogonal Polarized Multi-beams with Shared Aperture Metasurface in Terahertz Regime,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
+openalex/W3131303684,aps,2020,Tunable Broadband Terahertz Metamaterial Absorbers Based on VO2,yes,thz,thz-phy,,thz,thz,openalex title+abstract
+openalex/W3131361875,aps,2020,A Novel G-Band E-plane Waveguide to Microstrip Transition for Sub-Millimeter-Wave/THz Application,no,,,,none,thz,off-topic
+openalex/W3131597031,aps,2020,A New Design Technique for Broadband Bull's Eye Antennas at low THz,no,,,,none,thz,off-topic
+openalex/W3131627289,aps,2020,The Parameters Determination of Path Loss Model for THz Chip-to-Chip Wireless Communications,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W3131655951,aps,2020,A Novel GNSS Repeater Architecture for Indoor Positioning Systems in ISM Band,no,,,,none,thz,off-topic
+openalex/W3132009075,aps,2020,Sub-Terahertz Wideband Array on Low-cost Organic Substrate,yes,thz,thz-testbed,,thz,thz,openalex title+abstract
+openalex/W3132357286,aps,2020,3D Indoor Localization of RFID Tags with Phased Array and Deep Neural Network,no,,,,none,thz,off-topic
+openalex/W3133033397,aps,2020,Direct dark mode excitation of electromagnetically induced reflection effect in enantiomer-based metasurface and its application in terahertz detection,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W3133289841,aps,2020,Machine Learning based Sub-wavelength Particle Detection Method,yes,thz,thz-aiml,,thz,thz,openalex title+abstract
+openalex/W3133390527,aps,2020,Spatial Image Segmentation for Breast Cancer Detection in Terahertz Imaging,no,,,,none,thz,off-topic
+openalex/W3133410031,aps,2020,Imaging Breast Ductal Carcinoma In Situ (DCIS) using Pulsed Terahertz Spectroscopy System,no,,,,none,thz,off-topic
 openalex/W2973423254,commag,2020,"Next Generation Terahertz Communications: A Rendezvous of Sensing, Imaging, and Localization",yes,thz,thz-indoor,thz-isac,thz,thz,openalex title+abstract
 openalex/W3024135895,commag,2020,"Toward End-to-End, Full-Stack 6G Terahertz Networks",yes,thz,thz-mac,,thz,thz,openalex title+abstract
 openalex/W3107252719,commag,2020,THz Communications: A Catalyst for the Wireless Future,yes,thz,thz-other,,thz,thz,openalex title+abstract
@@ -2000,6 +2186,31 @@ openalex/W3040600592,vtc,2020,Visible Light Indoor Positioning Algorithm Base on
 openalex/W3130014847,vtc,2020,SURF-LSTM: A Descriptor Enhanced Recurrent Neural Network For Indoor Localization,no,,,,none,thz,off-topic
 openalex/W3131608694,vtc,2020,Beam AoD-based Indoor Positioning for 60 GHz MmWave System,no,,,,none,thz,off-topic
 openalex/W3131974310,vtc,2020,Edge-Cloud Based Vehicle SLAM for Autonomous Indoor Map Updating,no,,,,none,thz,off-topic
+openalex/W2929303936,aps,2019,High Bandwidth Perovskite based Antenna for High-Resolution Biomedical Imaging at Terahertz,no,,,,none,thz,off-topic
+openalex/W2950872245,aps,2019,Monitoring Health Status and Quality Assessment of Leaves Using Terahertz Frequency,no,,,,none,thz,off-topic
+openalex/W2969187730,aps,2019,Atmospheric Attenuation Analysis in Indoor THz Communication Channels,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W2980250546,aps,2019,Terahertz Plasmonic Metamaterial Based Multi-band Band-Pass Filter Using Micro-Ring Resonator,no,,,,none,thz,off-topic
+openalex/W2982323247,aps,2019,On the Surface Roughness and Smoothing in the 3D Printed THz Reflectors,no,,,,none,thz,off-topic
+openalex/W2982353381,aps,2019,A Modified Beckmann-Kirchhoff Scattering Model for Slightly Rough Surfaces at Terahertz Frequencies,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W2982359839,aps,2019,Comparison of Propagation Losses in THz and Optical Non-Line-of-Sight Imaging,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W2982360449,aps,2019,Image Reconstruction of Freshly Excised Human Breast Tumors using Terahertz Electrical Properties,no,,,,none,thz,off-topic
+openalex/W2982433037,aps,2019,Path Loss Model as a Function of Antenna Height for 300 GHz Chip-to-Chip Communications,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W2982442373,aps,2019,Polarization-Independent and Broadband THz Coherent Perfect Absorber based on Black Phosphorus Bifacial Metasurfaces,yes,thz,thz-mimo,,thz,thz,openalex title+abstract
+openalex/W2982470582,aps,2019,A Quasi-optical Testbed for Terahertz On-Wafer Device and Circuit Characterization,yes,thz,thz-testbed,,thz,thz,openalex title+abstract
+openalex/W2982476805,aps,2019,A Compact Efficient D-Band Micromachined On-Chip Differential Patch Antenna for Radar Applications,yes,thz,thz-testbed,,thz,thz,openalex title+abstract
+openalex/W2982478499,aps,2019,Monitoring Quality Control of Fruits Using Terahertz Sensing,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W2982491884,aps,2019,Tunable Hybrid Terahertz Metamaterials Based on VO2 Phase Transition,no,,,,none,thz,off-topic
+openalex/W2982504590,aps,2019,High Gain Constrained Lens Antenna on BCB Substrate for 300-GHz Applications,no,,,,none,thz,off-topic
+openalex/W2982522738,aps,2019,VO2-based Active Terahertz Chiral Metamaterials,no,,,,none,thz,off-topic
+openalex/W2982553374,aps,2019,Analysis of a 200-GHz OAM Radio Link Using a Generalized Friis Transmission Equation,yes,thz,thz-other,,thz,thz,openalex title+abstract
+openalex/W2982561727,aps,2019,On-chip Slot Ring Antenna Integrated with Voltage Controlled Oscillator at 140 GHz in 40nm CMOS Technology,no,,,,none,thz,off-topic
+openalex/W2982586408,aps,2019,Design of a Terahertz Reconfigurable Reflectarray with Individually Controlled 1-bit Phasing Elements,yes,thz,thz-other,,thz,thz,openalex title+abstract
+openalex/W2982605066,aps,2019,Full D-band Coplanar to Rectangular Waveguide Transition for UTC-PD Application,no,,,,none,thz,off-topic
+openalex/W2982615837,aps,2019,Array Optimization for Maximum Realized Gain in Terahertz Antenna with Lens,no,,,,none,thz,off-topic
+openalex/W2982635041,aps,2019,Characterization of Oils and Oil Mixtures using Terahertz Time-Domain Spectroscopy,no,,,,none,thz,off-topic
+openalex/W2982689764,aps,2019,Modeling of Power Delay Profile in the Desktop Size Metal Cavity at 300 GHz,yes,thz,thz-channel,,thz,thz,openalex title+abstract
+openalex/W2982699516,aps,2019,A High Performance Terahertz Metalens,no,,,,none,thz,off-topic
+openalex/W2982702576,aps,2019,THz MIMO Channel Characterization for Wireless Data Center-Like Environment,yes,thz,thz-channel,,thz,thz,openalex title+abstract
 openalex/W2969774384,commag,2019,Opening Terahertz for Everyday Applications,yes,thz,thz-testbed,,thz,thz,openalex title+abstract
 openalex/W2941607035,eucap,2019,Generation of Broadband THz Airy Beams Applying 3D Printing Technique,yes,thz,thz-channel,,thz,thz,openalex title+abstract
 openalex/W2972315988,eucap,2019,300 GHz Channel Characterization of Chip-to-Chip Communication in Metal Enclosure,yes,thz,thz-channel,,thz,thz,openalex title+abstract

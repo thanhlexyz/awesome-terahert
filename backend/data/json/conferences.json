@@ -63,6 +63,27 @@
     "verified": true
   },
   {
+    "name": "AP-S/URSI",
+    "venueKeys": ["aps"],
+    "year": 2027,
+    "description": "IEEE International Symposium on Antennas and Propagation and JNC-USNC-URSI Radio Science Meeting",
+    "link": "https://2027.apsursi.org/",
+    "seriesLink": "https://ieeeaps.org/",
+    "date": "June 20–25, 2027",
+    "place": "Kyoto, Japan",
+    "abstractDeadline": null,
+    "deadline": "2027-01-11",
+    "rebuttalDate": null,
+    "notificationDate": null,
+    "note": null,
+    "generalChair": null,
+    "programChair": null,
+    "acceptanceRate": null,
+    "submissions": null,
+    "estimated": false,
+    "verified": true
+  },
+  {
     "name": "VTC",
     "venueKeys": ["vtc"],
     "year": 2027,

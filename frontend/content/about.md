@@ -9,14 +9,14 @@ Papers are grouped into [ten topics](../topics/): channel modeling & ray tracing
 
 ## Venues
 
-Twelve IEEE and flagship journals and conferences are tracked across four categories:
+Thirteen IEEE and flagship journals and conferences are tracked across four categories:
 
 | Category | Venues |
 |:---|:---|
 | Communications journals | IEEE JSAC, IEEE TWC, IEEE TCOM, IEEE ComMag |
 | THz & RF journals | IEEE T-TST, IEEE TAP, IEEE TMTT |
 | Communications conferences | IEEE ICC, IEEE GLOBECOM, IEEE VTC, IEEE PIMRC |
-| Antennas & propagation conferences | EuCAP |
+| Antennas & propagation conferences | EuCAP, IEEE AP-S/URSI |
 
 Coverage starts in **2019** (the modern 6G / 300 GHz sub-THz era). Bibliographic records, author IDs, affiliations, abstracts, and citation counts come from [OpenAlex](https://openalex.org/). Pure THz spectroscopy, biomedical imaging, astronomy, and laser physics without a wireless communication, propagation, localization, or sensing contribution are excluded.
 
