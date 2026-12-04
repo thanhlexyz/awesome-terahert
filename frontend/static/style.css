@@ -1206,3 +1206,7 @@ nav .area-view .chip[aria-disabled="true"] { cursor: default ; }
     :root:not([data-theme="light"]) .chart.pie .pie-thz-isac .slice { fill: #00a888 ; }
     :root:not([data-theme="light"]) .chart.pie .pie-thz-indoor .slice { fill: #b8954a ; }
 }
+
+.nation-split { display: grid ; grid-template-columns: repeat(2, minmax(0, 1fr)) ; gap: 1.5rem 2rem ; align-items: start ; }
+.nation-split section { min-width: 0 ; }
+@media (max-width: 960px) { .nation-split { grid-template-columns: 1fr ; } }

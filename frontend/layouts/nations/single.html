@@ -7,6 +7,7 @@
 {{- $n := index (where $d.nations "slug" .Params.key) 0 }}
 {{- $from := (time.AsTime (printf "%s-01" $d.meta.recent_from)).Format "January 2006" }}{{ $five := (time.AsTime (printf "%s-01" $d.meta.five_from)).Format "January 2006" }}
 {{- $gs := where $d.groups "country" $n.code }}
+{{- $rs := sort (where $d.researchers "country" $n.code) "recent_rank" }}
 <p>{{ $n.papers }} tracked paper{{ if ne (int $n.papers) 1 }}s{{ end }}, {{ len $gs }} research group{{ if ne (len $gs) 1 }}s{{ end }}, {{ $n.researchers }} listed researcher{{ if ne (int $n.researchers) 1 }}s{{ end }}, {{ $n.citations }} citations, and a score of {{ printf "%.2f" $n.score }}.</p>
 <div class="fig-row clear">
 <figure>
@@ -18,34 +19,31 @@
 <figcaption>Papers by primary topic, largest first (clockwise from the top).</figcaption>
 </figure>
 </div>
-<h2>Groups in {{ $n.name }}</h2>
+<div class="nation-split">
+<section>
+<h2>Groups</h2>
 {{- if $gs }}
 <div class="table-box">
-<p class="table-tools"><span class="graph-view period-view" role="group" aria-label="Papers counted" data-for="nation-groups"><button type="button" data-p="0" aria-pressed="true" title="Papers accepted since {{ $from }}">Last year</button><button type="button" data-p="1" aria-pressed="false" title="Papers accepted since {{ $five }}">Last 5 years</button><button type="button" data-p="2" aria-pressed="false" title="All tracked papers since {{ $d.meta.first_year }}">Total</button></span> <span class="table-search"><input type="search" data-search="nation-groups" placeholder="Search group, member, institution…" aria-label="Search groups in {{ $n.name }}" autocomplete="off"><span class="note search-count" aria-live="polite"></span></span> <button type="button" class="more-columns" aria-expanded="false" aria-controls="nation-groups" data-names="Hidden: {names}" data-show="Show {n} more columns" data-show-one="Show 1 more column" data-hide="Hide the field breakdown">Show the field breakdown</button></p>
-<div class="scroll pinned top">
-<table class="podium collapsed" id="nation-groups" data-collapsible data-page-size="20">
+<p class="table-tools"><span class="graph-view period-view" role="group" aria-label="Papers counted" data-for="nation-groups"><button type="button" data-p="0" aria-pressed="true" title="Papers accepted since {{ $from }}">Last year</button><button type="button" data-p="1" aria-pressed="false" title="Papers accepted since {{ $five }}">Last 5 years</button><button type="button" data-p="2" aria-pressed="false" title="All tracked papers since {{ $d.meta.first_year }}">Total</button></span></p>
+<div class="scroll">
+<table class="podium" id="nation-groups" data-page-size="10">
 	<thead>
 	<tr>
-		<th rowspan="2" class="pin0 rank" data-nosort>#</th>
-		<th rowspan="2" class="l pin1">Group</th>
-		<th rowspan="2" class="l members" title="Top three by score; the group page lists everyone">Researchers</th>
-		<th colspan="{{ len $d.meta.fields }}" data-extra>Papers by category</th>
+		<th rowspan="2" class="rank" data-nosort>#</th>
+		<th rowspan="2" class="l">Group</th>
 		<th colspan="2" class="period">Last year</th>
-		<th rowspan="2" title="OpenAlex citations of the group's tracked papers, all years">Citations</th>
+		<th rowspan="2" title="OpenAlex citations, all years">Citations</th>
 	</tr>
 	<tr>
-		{{ partial "field-heads.html" $d.meta.fields }}
-		<th class="good" title="Group's tracked papers in the period chosen above">Papers</th>
-		<th class="score" data-podium title="Geometric-mean adjusted author-credit count over venue categories. Ranked by score, then papers.">Score</th>
+		<th class="good">Papers</th>
+		<th class="score" data-podium title="Ranked by score, then papers">Score</th>
 	</tr>
 	</thead>
 	<tbody>
 	{{- range $k, $g := $gs }}
-	<tr{{ if ge $k 20 }} class="off-page"{{ end }} data-q="{{ .name }} {{ .label }} {{ .institution }} {{ range .members }}{{ .name }} {{ end }}">
-		<td class="pin0 rank"><span class="cup"></span><span class="n">{{ add $k 1 }}</span></td>
-		<td class="l pin1">{{ partial "swatch.html" . }} <a href="{{ printf "groups/%s/" .slug | relLangURL }}" title="{{ .name }}{{ with .topic | default .description }}: {{ . }}{{ end }}">{{ .label }}</a>{{ with .logo }} <img class="mini" src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}{{ with .institution }}<br><span class="group-home">{{ . }}</span>{{ end }}</td>
-		<td class="l members" data-sort="{{ len .members }}">{{ range $i, $m := first 3 .members }}{{ if $i }}, {{ end }}{{ partial "person.html" (dict "slug" $m.slug "name" $m.name) }}{{ end }}{{ with sub (len .members) 3 }}{{ if gt . 0 }}, <a class="more" href="{{ printf "groups/%s/" $g.slug | relLangURL }}">+{{ . }} more</a>{{ end }}{{ end }}</td>
-		{{ partial "field-cells.html" (dict "f" .fields "fl" $d.meta.fields) }}
+	<tr{{ if ge $k 10 }} class="off-page"{{ end }}>
+		<td class="rank"><span class="cup"></span><span class="n">{{ add $k 1 }}</span></td>
+		<td class="l">{{ partial "swatch.html" . }} <a href="{{ printf "groups/%s/" .slug | relLangURL }}" title="{{ .name }}">{{ .label }}</a>{{ with .logo }} <img class="mini" src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}{{ with .institution }}<br><span class="group-home">{{ . }}</span>{{ end }}</td>
 		<td class="total good" data-v0="{{ .recent_papers }}" data-v1="{{ .five_papers }}" data-v2="{{ .papers }}">{{ .recent_papers }}</td>
 		<td class="score" data-sort="{{ printf "%012.4f" (add (mul .recent_score 10000.0) .recent_papers) }}" data-v0="{{ printf "%.2f" .recent_score }}" data-v1="{{ printf "%.2f" .five_score }}" data-v2="{{ printf "%.2f" .score }}" data-s0="{{ printf "%012.4f" (add (mul .recent_score 10000.0) .recent_papers) }}" data-s1="{{ printf "%012.4f" (add (mul .five_score 10000.0) .five_papers) }}" data-s2="{{ printf "%012.4f" (add (mul .score 10000.0) .papers) }}">{{ printf "%.2f" .recent_score }}</td>
 		<td>{{ .citations }}</td>
@@ -55,16 +53,48 @@
 </table>
 </div>
 <nav class="pager" aria-controls="nation-groups" aria-label="Pages" data-prev="Previous" data-next="Next" hidden></nav>
-<noscript><style>#nation-groups tr.off-page { display: table-row ; }</style></noscript>
 </div>
 {{- else }}
-<p class="note">No research groups recorded in {{ $n.name }} yet.</p>
+<p class="note">No research groups recorded yet.</p>
 {{- end }}
-{{- $rs := sort (where $d.researchers "country" $n.code) "recent_rank" }}
-<h2>Leading researchers in {{ $n.name }}</h2>
+</section>
+<section>
+<h2>Researchers</h2>
 {{- if $rs }}
-{{ partial "researcher-table.html" (dict "rows" $rs "id" "nation-researchers" "page" 20 "collapse" true "search" true) }}
+<div class="table-box">
+<p class="table-tools"><span class="graph-view period-view" role="group" aria-label="Papers counted" data-for="nation-researchers"><button type="button" data-p="0" aria-pressed="true" title="Papers accepted since {{ $from }}">Last year</button><button type="button" data-p="1" aria-pressed="false" title="Papers accepted since {{ $five }}">Last 5 years</button><button type="button" data-p="2" aria-pressed="false" title="All tracked papers since {{ $d.meta.first_year }}">Total</button></span></p>
+<div class="scroll">
+<table class="podium" id="nation-researchers" data-page-size="10">
+	<thead>
+	<tr>
+		<th rowspan="2" class="rank" data-nosort>#</th>
+		<th rowspan="2" class="l">Researcher</th>
+		<th colspan="2" class="period">Last year</th>
+		<th rowspan="2" title="OpenAlex citations, all years">Citations</th>
+	</tr>
+	<tr>
+		<th class="good">Papers</th>
+		<th class="score" data-podium title="Ranked by score, then papers">Score</th>
+	</tr>
+	</thead>
+	<tbody>
+	{{- range $k, $r := $rs }}
+	<tr{{ if ge $k 10 }} class="off-page"{{ end }}>
+		<td class="rank"><span class="cup"></span><span class="n">{{ add $k 1 }}</span></td>
+		<td class="l">{{ partial "person.html" (dict "slug" .slug "name" .name) }}{{ with .institution_name }}<br><span class="group-home">{{ . }}</span>{{ end }}</td>
+		<td class="total good" data-v0="{{ .recent_papers }}" data-v1="{{ .five_papers }}" data-v2="{{ .papers }}">{{ .recent_papers }}</td>
+		<td class="score" data-sort="{{ printf "%012.4f" (add (mul .recent_score 10000.0) .recent_papers) }}" data-v0="{{ printf "%.2f" .recent_score }}" data-v1="{{ printf "%.2f" .five_score }}" data-v2="{{ printf "%.2f" .score }}" data-s0="{{ printf "%012.4f" (add (mul .recent_score 10000.0) .recent_papers) }}" data-s1="{{ printf "%012.4f" (add (mul .five_score 10000.0) .five_papers) }}" data-s2="{{ printf "%012.4f" (add (mul .score 10000.0) .papers) }}">{{ printf "%.2f" .recent_score }}</td>
+		<td>{{ .citations }}</td>
+	</tr>
+	{{- end }}
+	</tbody>
+</table>
+</div>
+<nav class="pager" aria-controls="nation-researchers" aria-label="Pages" data-prev="Previous" data-next="Next" hidden></nav>
+</div>
 {{- else }}
-<p class="note">No listed researchers in {{ $n.name }} yet.</p>
+<p class="note">No listed researchers recorded yet.</p>
 {{- end }}
+</section>
+</div>
 {{- end }}
