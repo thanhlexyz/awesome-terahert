@@ -12,7 +12,7 @@
 {{- range $.AllTranslations }}{{ if eq .Lang $tv }}{{ $target = .RelPermalink }}{{ end }}{{ end }}
 {{- if not $target }}{{ range hugo.Sites }}{{ if eq .Language.Lang $tv }}{{ with .GetPage $.Section }}{{ $target = .RelPermalink }}{{ end }}{{ if not $target }}{{ $target = .Home.RelPermalink }}{{ end }}{{ end }}{{ end }}{{ end }}
 {{- end }}
-{{- if $target }}<a class="chip" href="{{ $target }}" aria-pressed="{{ $on }}" title="{{ if $on }}Hide{{ else }}Show{{ end }} {{ .name }} attacks">{{ .name }}</a>
+{{- if $target }}<a class="chip" href="{{ $target }}" aria-pressed="{{ $on }}" title="{{ if $on }}Hide{{ else }}Show{{ end }} {{ .name }}">{{ .name }}</a>
 {{- else }}<span class="chip" aria-pressed="{{ $on }}" aria-disabled="true" title="At least one area stays on">{{ .name }}</span>{{ end }}
 {{- end }}
 </span>

@@ -1,5 +1,5 @@
 ---
-title: "Conferences"
+title: "Conferences & Journals"
 ---
 
-How many {{< v "short" >}} papers appeared at each conference by year, compared against all main-track papers indexed in dblp.
+Tracked {{< v "short" >}} papers by year across all 14 IEEE journals and conferences indexed in OpenAlex, with upcoming conference dates, locations, and submission deadlines maintained in this repository.

@@ -28,13 +28,13 @@ GIT_NAME := $(shell git config user.name)
 GIT_EMAIL := $(shell git config user.email)
 
 publish:
-	rm -rf frontend/public
-	cd frontend && hugo --config hugo.toml,publish.toml
-	touch frontend/public/.nojekyll
-	cd frontend/public && git init -q --object-format=sha256 -b gh-pages && git add -A \
+	rm -rf frontend/.publish
+	cd frontend && hugo --config hugo.toml,publish.toml -d .publish
+	touch frontend/.publish/.nojekyll
+	cd frontend/.publish && git init -q --object-format=sha256 -b gh-pages && git add -A \
 		&& TZ=UTC git -c user.name="$(GIT_NAME)" -c user.email="$(GIT_EMAIL)" commit -q -m "site of $$(date -u +%F)" \
 		&& git push -f $(PAGES_REMOTE) gh-pages
-	rm -rf frontend/public/.git
+	rm -rf frontend/.publish
 
 test:
 	cd backend/code && $(PYTHON) -m unittest discover -s tests

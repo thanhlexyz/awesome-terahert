@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "series": {
+    "VTC": {
+      "lastCheckedAt": "2026-12-04T02:56:38Z",
+      "outcome": "complete",
+      "summary": "VTC2027-Spring (Hamburg, Germany, June 20-23, 2027) and VTC2027-Fall (Osaka, Japan, Sept 27-30, 2027) verified directly from events.vtsociety.org. VTC2027-Fall regular paper deadline is 2027-02-01, acceptance notification 2027-04-14.",
+      "checkedUrls": [
+        "https://events.vtsociety.org/vtc2027-spring/",
+        "https://events.vtsociety.org/vtc2027-fall/"
+      ],
+      "deferredUntil": null
+    },
+    "IRMMW-THz": {
+      "lastCheckedAt": "2026-12-04T02:56:38Z",
+      "outcome": "complete",
+      "summary": "IRMMW-THz 2027 (Fukuoka, Japan, Sept 5-10, 2027) verified directly from irmmwthz2027.org. Paper submission deadline is 2027-02-28.",
+      "checkedUrls": [
+        "https://irmmwthz2027.org/",
+        "https://www.irmmw-thz.org/"
+      ],
+      "deferredUntil": null
+    },
+    "EuCAP": {
+      "lastCheckedAt": "2026-12-04T02:56:38Z",
+      "outcome": "complete",
+      "summary": "EuCAP 2027 (Düsseldorf, Germany, April 18-23, 2027) verified on eucap2027.org and IEEE APS announcement. Paper deadline 2026-10-16 (closed).",
+      "checkedUrls": [
+        "https://www.eucap2027.org/"
+      ],
+      "deferredUntil": null
+    },
+    "ICC": {
+      "lastCheckedAt": "2026-12-04T02:56:38Z",
+      "outcome": "complete",
+      "summary": "IEEE ICC 2027 (Washington, DC, USA, May 30-June 3, 2027): symposium deadline 2026-10-30 (closed), notification 2027-01-15. Direct HTTP request returned 418; confirmed via indexed ieee-icc.org pages.",
+      "checkedUrls": [
+        "https://icc2027.ieee-icc.org/"
+      ],
+      "deferredUntil": null
+    },
+    "GLOBECOM": {
+      "lastCheckedAt": "2026-12-04T02:57:00Z",
+      "outcome": "not_found",
+      "summary": "IEEE GLOBECOM 2027 (Abu Dhabi, UAE, Dec 6-10, 2027): official submission deadline not yet published; left null per unknown-beats-wrong rule.",
+      "checkedUrls": [
+        "https://globecom2027.ieee-globecom.org/"
+      ],
+      "deferredUntil": "2027-01-15T00:00:00Z"
+    },
+    "PIMRC": {
+      "lastCheckedAt": "2026-12-04T02:57:00Z",
+      "outcome": "not_found",
+      "summary": "IEEE PIMRC 2027 (Lisbon, Portugal, Sept 7-10, 2027): official paper deadline not confirmed on pimrc2027.ieee-pimrc.org; left null until official CFP.",
+      "checkedUrls": [
+        "https://pimrc2027.ieee-pimrc.org/"
+      ],
+      "deferredUntil": "2027-01-15T00:00:00Z"
+    },
+    "WPMC": {
+      "lastCheckedAt": "2026-12-04T02:56:38Z",
+      "outcome": "not_found",
+      "summary": "WPMC 2027 not yet announced on wpmc-home.com (WPMC 2026 was Nov 8-11, 2026 in Natal, Brazil).",
+      "checkedUrls": [
+        "https://wpmc-home.com/"
+      ],
+      "deferredUntil": "2027-02-01T00:00:00Z"
+    }
+  }
+}

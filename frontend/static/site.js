@@ -244,6 +244,27 @@
 		if (index >= 0) target.scrollIntoView({ block: "center" });
 	});
 
+	document.querySelectorAll("input[data-search]").forEach(function (inp) {
+		var t = document.getElementById(inp.dataset.search);
+		if (!t || !t.tBodies[0]) return;
+		var st = inp.parentNode.querySelector(".search-count");
+		function norm(s) { return (s || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
+		var rows = Array.prototype.map.call(t.tBodies[0].rows, function (tr) {
+			var txt = [tr.cells[1], tr.cells[2], tr.cells[3]].map(function (c) { return c ? c.textContent : ""; }).join(" ");
+			return [tr, norm(txt)];
+		});
+		inp.addEventListener("input", function () {
+			var q = norm(inp.value).trim(), hits = 0;
+			rows.forEach(function (r) {
+				var ok = !q || r[1].indexOf(q) >= 0;
+				r[0].classList.toggle("flt", !ok);
+				if (ok) hits += 1;
+			});
+			if (st) st.textContent = q ? (hits + (hits === 1 ? " match" : " matches")) : "";
+			if (t.paginate) t.paginate(0, false);
+		});
+	});
+
 	document.querySelectorAll(".aw-view").forEach(function (v) {
 		var t = document.getElementById(v.dataset.for);
 		var rs = function () { return Array.prototype.slice.call(t.tBodies ? t.tBodies[0].rows : t.children); };
@@ -682,6 +703,8 @@
 	}
 	function ok(u) { return /^https?:\/\//.test(u || "") ? u : null; }
 	function pick(cs, now) {
+		var rl = cs.filter(function (c) { return c.rolling; });
+		if (rl.length) return rl[0];
 		var f = cs.filter(function (c) { var p = pd(c.deadline); return p && aoe(p) >= now; })
 			.sort(function (a, b) { return aoe(pd(a.deadline)) - aoe(pd(b.deadline)); });
 		if (f.length) return f[0];
@@ -703,7 +726,14 @@
 				cd0.appendChild(el("span", "note", "–"));
 				return;
 			}
-			var h = ok(c.link) || ok(c.seriesLink), x = nm + " " + c.year;
+			var h = ok(c.link) || ok(c.seriesLink);
+			if (c.rolling) {
+				ce.appendChild(h ? Object.assign(el("a", "", "Submit"), { href: h }) : el("span", "note", "Journal"));
+				cl.appendChild(el("span", "note", "Journal"));
+				cd0.appendChild(el("span", "note", c.note || "Rolling submission"));
+				return;
+			}
+			var x = nm + " " + c.year;
 			ce.appendChild(h ? Object.assign(el("a", "", x), { href: h }) : document.createTextNode(x));
 			var r = /^(Round|Cycle) \d+\/\d+/.exec(c.note || "");
 			if (r) ce.appendChild(el("span", "note", " " + r[0].toLowerCase()));

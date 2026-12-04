@@ -756,6 +756,9 @@ def build(variant):
     write_json(DATA / "overview.json", {**overview(papers), "fields": field_charts(papers, venues)})
     if variant == "all":
         write_json(JSON_DIR / "coauthors.json", graph.coauthors(researchers, people, papers))
+        cf = read_json(JSON_DIR / "conferences.json")
+        if cf is not None:
+            write_json(FRONTEND / "static" / "data" / "conferences.json", cf)
     if "collaboration" in HIDDEN:
         write_json(DATA / "graph.json", {})
     else:

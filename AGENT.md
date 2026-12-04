@@ -24,6 +24,15 @@ You are maintaining an English-only Hugo site, **Awesome Terahertz**, that track
 - **Data source**: OpenAlex (`fetch_openalex.py`) provides works, DOIs, abstracts, OpenAlex author IDs (`A...`, stored in `dblp_pids` for pipeline compatibility), affiliations, countries, and citation counts.
 - **Views**: all views enabled (`HIDDEN = []`), including Researchers and Collaboration graph.
 
+## Conference & journal schedule (`csconfs` workflow)
+
+Since `roars.dev/csconfs` covers CS venues only, Awesome Terahertz maintains its own schedule in `backend/data/json/conferences.json` (synced to `frontend/static/data/conferences.json`) with an audit log in `backend/data/json/conference_checks.json`, following `../cspicks/MAINTENANCE.md`:
+
+- **Ground rule**: unknown beats wrong. Never fabricate a deadline, date, or location; leave unannounced fields `null`.
+- **Official-URL-first**: verify dates and deadlines on official IEEE / EurAAP / VTS / IRMMW-THz / WPMC sites (`link` -> `seriesLink` -> next-year URL pattern -> sponsor society). Aggregators are leads only, never evidence.
+- **Schema**: `ConferenceRecord` (`name`, `venueKeys`, `year`, `description`, `link`, `seriesLink`, `date`, `place`, `abstractDeadline`, `deadline`, `rebuttalDate`, `notificationDate`, `note`, `estimated`, `verified`, plus `rolling: true` for IEEE journals).
+- **Cadence**: weekly check for conferences with deadlines within ~2 months; monthly full audit across all 14 venues. Record every check in `conference_checks.json`.
+
 ## Cycle
 
 `make fetch`, `make topics`, `python3 find_candidates.py --promote`, `python3 find_candidates.py --regroup`, `make data`, `make build`, `make test`.

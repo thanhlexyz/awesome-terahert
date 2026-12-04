@@ -1147,3 +1147,7 @@ nav .area-view .chip[aria-disabled="true"] { cursor: default ; }
     :root:not([data-theme="light"]) .chart.pie .pie-isac-loc .slice { fill: #d28e05 ; }
     :root:not([data-theme="light"]) .chart.pie .pie-isac-other .slice { fill: #9887ef ; }
 }
+
+.table-search { display: inline-flex ; align-items: center ; gap: 0.45em ; }
+.table-search input { background: var(--bg) ; color: var(--fg) ; border: 1px solid var(--line) ; border-radius: 4px ; padding: 0.2em 0.55em ; font: inherit ; width: 17em ; max-width: 100% ; }
+.table-search input:focus { outline: 1px solid var(--link) ; border-color: var(--link) ; }

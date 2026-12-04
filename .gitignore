@@ -6,6 +6,7 @@ backend/work/*
 !backend/work/papers.jsonl.gz
 !backend/work/coverage.json
 frontend/public/
+frontend/.publish/
 frontend/resources/
 frontend/.hugo_build.lock
 backend/data/pdf/
